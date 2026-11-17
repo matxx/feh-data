@@ -46881,7 +46881,11 @@
           "Flying"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "can_not_use": [
+          "Colorless Staff"
+        ]
+      }
     },
     "release_date": "2026-11-16",
     "version": "10.11",
