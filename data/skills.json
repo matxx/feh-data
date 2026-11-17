@@ -9677,6 +9677,7 @@
   },
   {
     "id": "SID_攻撃守備の解放",
+    "game8_id": "637673",
     "fandom_id": "Atk_Def_Liberate",
     "name": "Atk/Def Liberate",
     "category": "passivec",
@@ -18689,6 +18690,24 @@
     "version": "5.11",
     "downgrade_ids": [
       "SID_封印の盾"
+    ]
+  },
+  {
+    "id": "SID_滅びの冬",
+    "game8_id": "638504",
+    "fandom_id": "Bitter_Winter",
+    "name": "Bitter Winter",
+    "category": "weapon",
+    "weapon_type": "Colorless Tome",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "release_date": "2026-11-16",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_アトラース"
     ]
   },
   {
@@ -28144,6 +28163,24 @@
     "version": "10.2",
     "downgrade_ids": [
       "SID_銀の槍"
+    ]
+  },
+  {
+    "id": "SID_死の救世の鎌",
+    "game8_id": "638503",
+    "fandom_id": "Chosen_Scythe",
+    "name": "Chosen Scythe",
+    "category": "weapon",
+    "weapon_type": "Green Axe",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 16,
+    "release_date": "2026-11-16",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_銀の斧"
     ]
   },
   {
@@ -46829,6 +46866,30 @@
     ]
   },
   {
+    "id": "SID_炎鋒",
+    "game8_id": "638505",
+    "fandom_id": "Fire_Edge",
+    "name": "Fire Edge",
+    "category": "special",
+    "sp": 500,
+    "tier": 3,
+    "cd": 5,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Cavalry",
+          "Flying"
+        ]
+      },
+      "weapons": null
+    },
+    "release_date": "2026-11-16",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_華炎"
+    ]
+  },
+  {
     "id": "SID_炎の紋章",
     "game8_id": "266026",
     "fandom_id": "Fire_Emblem",
@@ -63217,6 +63278,7 @@
       "SID_獅子紅蓮焔舞",
       "SID_竜炎",
       "SID_竜の炎茨",
+      "SID_炎鋒",
       "SID_壁炎",
       "SID_集いし炎",
       "SID_真肉体の咆哮",
@@ -63576,6 +63638,19 @@
     "downgrade_ids": [
       "SID_奏でる"
     ]
+  },
+  {
+    "id": "SID_死の王の名において",
+    "game8_id": "638507",
+    "fandom_id": "In_Hel%27s_Name",
+    "name": "In Hel's Name",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/53/In_Hels_Name.png/revision/latest?cb=20261116194333",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-11-16",
+    "version": "10.11"
   },
   {
     "id": "SID_グループ",
@@ -92021,6 +92096,7 @@
   },
   {
     "id": "SID_速守十牽制・術策",
+    "game8_id": "637674",
     "fandom_id": "S_D_Crux%3A_Con",
     "name": "S/D Crux: Con",
     "category": "passivec",
@@ -98358,7 +98434,8 @@
     "release_date": "2025-06-30",
     "version": "9.6",
     "upgrade_ids": [
-      "SID_サイレスガード4"
+      "SID_サイレスガード4",
+      "SID_サイレスガード・広"
     ],
     "downgrade_ids": [
       "SID_サイレスガード2"
@@ -98388,6 +98465,34 @@
     },
     "release_date": "2025-06-30",
     "version": "9.6",
+    "downgrade_ids": [
+      "SID_サイレスガード3"
+    ]
+  },
+  {
+    "id": "SID_サイレスガード・広",
+    "game8_id": "638508",
+    "fandom_id": "Silence_Ward",
+    "name": "Silence Ward L",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/96/Silence_Ward_L.png/revision/latest?cb=20261116194343",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_not_use": [
+          "Cavalry"
+        ]
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome",
+          "Colorless Staff"
+        ]
+      }
+    },
+    "release_date": "2026-11-16",
+    "version": "10.11",
     "downgrade_ids": [
       "SID_サイレスガード3"
     ]
@@ -114757,6 +114862,19 @@
     "tier": 1,
     "release_date": "2025-05-16",
     "version": "9.5"
+  },
+  {
+    "id": "SID_人の心を",
+    "game8_id": "638506",
+    "fandom_id": "The_Human_Heart",
+    "name": "The Human Heart",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/41/The_Human_Heart.png/revision/latest?cb=20261116194323",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-11-16",
+    "version": "10.11"
   },
   {
     "id": "SID_尽きざるもの",

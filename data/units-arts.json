@@ -3129,6 +3129,13 @@
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/34/Fernand_Traitorous_Knight_BtlFace_D.webp/revision/latest?cb=20210607061519"
   },
   {
+    "id": "PID_フィンブル味方",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Fimbulvetr_The_Bitter_End_Face.webp/revision/latest?cb=20251205044044",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a3/Fimbulvetr_The_Bitter_End_BtlFace.webp/revision/latest?cb=20251205044019",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Fimbulvetr_The_Bitter_End_BtlFace_C.webp/revision/latest?cb=20251205044034",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a6/Fimbulvetr_The_Bitter_End_BtlFace_D.webp/revision/latest?cb=20251205044039"
+  },
+  {
     "id": "PID_お茶会フィン",
     "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d6/Finn_Devoted_Service_Face.webp/revision/latest?cb=20250806042737",
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7c/Finn_Devoted_Service_BtlFace.webp/revision/latest?cb=20250806042712",
@@ -5656,6 +5663,13 @@
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b3/Lif_Arcane_Blade_BtlFace.webp/revision/latest?cb=20220906060937",
     "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0f/Lif_Arcane_Blade_BtlFace_C.webp/revision/latest?cb=20220906061046",
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e2/Lif_Arcane_Blade_BtlFace_D.webp/revision/latest?cb=20220906061100"
+  },
+  {
+    "id": "PID_救世リーヴ味方",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4d/Lif_Deadly_Miracle_Face.webp/revision/latest?cb=20260817042124",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/16/Lif_Deadly_Miracle_BtlFace.webp/revision/latest?cb=20260908025441",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/8/80/Lif_Deadly_Miracle_BtlFace_C.webp/revision/latest?cb=20260908025456",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e0/Lif_Deadly_Miracle_BtlFace_D.webp/revision/latest?cb=20260908025501"
   },
   {
     "id": "PID_リーヴ味方",
@@ -9847,7 +9861,11 @@
     "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Thea_Stormy_Flier_Face.webp/revision/latest?cb=20190920223428",
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/8/86/Thea_Stormy_Flier_BtlFace.webp/revision/latest?cb=20190920223433",
     "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/ce/Thea_Stormy_Flier_BtlFace_C.webp/revision/latest?cb=20190920223438",
-    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/94/Thea_Stormy_Flier_BtlFace_D.webp/revision/latest?cb=20190920223443"
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/94/Thea_Stormy_Flier_BtlFace_D.webp/revision/latest?cb=20190920223443",
+    "art_resp_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/8/81/Thea_Stormy_Flier_Resplendent_Face.webp/revision/latest?cb=20261116043420",
+    "art_resp_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/11/Thea_Stormy_Flier_Resplendent_BtlFace.webp/revision/latest?cb=20261116043355",
+    "art_resp_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d2/Thea_Stormy_Flier_Resplendent_BtlFace_C.webp/revision/latest?cb=20261116043410",
+    "art_resp_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/42/Thea_Stormy_Flier_Resplendent_BtlFace_D.webp/revision/latest?cb=20261116043414"
   },
   {
     "id": "PID_氷部族ティト",

@@ -163,11 +163,12 @@
       "hg": false,
       "dc": true,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 5,
-      "dc": 5
+      "dc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "normal": [
@@ -606,7 +607,8 @@
   {
     "id": "SID_攻撃守備の予知逆用",
     "owner_ids": [
-      "PID_浴衣クロム"
+      "PID_浴衣クロム",
+      "PID_救世リーヴ味方"
     ],
     "required_slots": {
       "g4": 4,
@@ -626,10 +628,11 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "foc": 5
     }
   },
   {
@@ -7613,6 +7616,7 @@
     "id": "SID_攻撃守備の攻城戦1",
     "owner_ids": [
       "PID_浴衣クロム",
+      "PID_救世リーヴ味方",
       "PID_行楽ルカ"
     ],
     "required_slots": {
@@ -7633,11 +7637,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -7654,6 +7659,7 @@
     "id": "SID_攻撃守備の攻城戦2",
     "owner_ids": [
       "PID_浴衣クロム",
+      "PID_救世リーヴ味方",
       "PID_行楽ルカ"
     ],
     "required_slots": {
@@ -7674,11 +7680,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -7695,6 +7702,7 @@
     "id": "SID_攻撃守備の攻城戦3",
     "owner_ids": [
       "PID_浴衣クロム",
+      "PID_救世リーヴ味方",
       "PID_行楽ルカ"
     ],
     "required_slots": {
@@ -7715,11 +7723,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -10931,7 +10940,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -13015,6 +13027,7 @@
       "PID_双界ティアモ",
       "PID_春祭アイト",
       "PID_エルム味方",
+      "PID_フィンブル味方",
       "PID_双界フィル",
       "PID_比翼フレイヤ",
       "PID_水着ガイア",
@@ -29935,6 +29948,7 @@
       "PID_双界セリカ",
       "PID_開花セリカ",
       "PID_エルフィン",
+      "PID_フィンブル味方",
       "PID_比翼フレイヤ",
       "PID_冬祭門番",
       "PID_神階ガトー",
@@ -36103,6 +36117,35 @@
     }
   },
   {
+    "id": "SID_滅びの冬",
+    "owner_ids": [
+      "PID_フィンブル味方"
+    ],
+    "required_slots": {
+      "g4": 2,
+      "hg": 1,
+      "hg4": 4,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_黒鷲の斧",
     "owner_ids": [
       "PID_紋章エーデル"
@@ -36154,7 +36197,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -39167,7 +39213,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -42599,6 +42648,7 @@
       "PID_カスパル",
       "PID_ハーケン",
       "PID_ヒナタ",
+      "PID_救世リーヴ味方",
       "PID_セリス",
       "PID_比翼シャミア",
       "PID_総選挙シグルド",
@@ -42622,13 +42672,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 5,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -42709,6 +42760,7 @@
       "PID_カスパル",
       "PID_ハーケン",
       "PID_ヒナタ",
+      "PID_救世リーヴ味方",
       "PID_セリス",
       "PID_比翼シャミア",
       "PID_総選挙シグルド",
@@ -42732,13 +42784,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 5,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -42819,6 +42872,7 @@
       "PID_カスパル",
       "PID_ハーケン",
       "PID_ヒナタ",
+      "PID_救世リーヴ味方",
       "PID_セリス",
       "PID_比翼シャミア",
       "PID_総選挙シグルド",
@@ -42842,13 +42896,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 5,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -53649,6 +53704,35 @@
     }
   },
   {
+    "id": "SID_死の救世の鎌",
+    "owner_ids": [
+      "PID_救世リーヴ味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_開かれし救世の剣",
     "owner_ids": [
       "PID_救世アルフォンス"
@@ -55306,6 +55390,7 @@
       "PID_お供忍者アンナ",
       "PID_比翼アシュ",
       "PID_魔器闇エルフ",
+      "PID_フィンブル味方",
       "PID_比翼フレイヤ",
       "PID_お供ルーテ",
       "PID_伝承リオン",
@@ -58527,7 +58612,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -64020,7 +64108,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -70866,6 +70957,7 @@
   {
     "id": "SID_全封じ・柵破",
     "owner_ids": [
+      "PID_フィンブル味方",
       "PID_セイズ2味方"
     ],
     "required_slots": {
@@ -79423,7 +79515,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -82046,6 +82141,7 @@
       "PID_双界セリカ",
       "PID_開花セリカ",
       "PID_エルフィン",
+      "PID_フィンブル味方",
       "PID_比翼フレイヤ",
       "PID_冬祭門番",
       "PID_神階ガトー",
@@ -91368,6 +91464,35 @@
           "cost": 300
         }
       ]
+    }
+  },
+  {
+    "id": "SID_炎鋒",
+    "owner_ids": [
+      "PID_救世リーヴ味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 3,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 3,
+      "shsr": 3,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -105316,6 +105441,7 @@
       "PID_風光レダ",
       "PID_レオ",
       "PID_リーヴ2味方",
+      "PID_救世リーヴ味方",
       "PID_リーヴ味方",
       "PID_幼少リズ",
       "PID_冬祭リズ",
@@ -122068,6 +122194,7 @@
       "PID_ハロカラム",
       "PID_風光レダ",
       "PID_レオ",
+      "PID_救世リーヴ味方",
       "PID_愛の祭ルイ",
       "PID_ロウエン",
       "PID_ルドベック",
@@ -123202,6 +123329,35 @@
       "shsr": 2,
       "g5": 2,
       "sh5": 2
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
+    "id": "SID_死の王の名において",
+    "owner_ids": [
+      "PID_救世リーヴ味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
@@ -126215,6 +126371,7 @@
       "PID_紋章リーフ",
       "PID_レックス",
       "PID_リベラ",
+      "PID_救世リーヴ味方",
       "PID_海賊リフィス",
       "PID_ライナス",
       "PID_闇ライナス",
@@ -150099,6 +150256,7 @@
       "PID_冬祭フェリクス",
       "PID_お茶会フェリクス",
       "PID_総選挙フェリクス",
+      "PID_フィンブル味方",
       "PID_双界フィル",
       "PID_開花フィル",
       "PID_水着フレイヤ",
@@ -151762,6 +151920,7 @@
   {
     "id": "SID_虎穴虎子",
     "owner_ids": [
+      "PID_救世リーヴ味方",
       "PID_総選挙シグルド"
     ],
     "required_slots": {
@@ -151782,10 +151941,11 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
-      "gsp": 5
+      "gsp": 5,
+      "foc": 5
     }
   },
   {
@@ -182105,7 +182265,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -187430,6 +187593,7 @@
     "id": "SID_守備魔防封じ1",
     "owner_ids": [
       "PID_アレス",
+      "PID_フィンブル味方",
       "PID_ニザヴェリル味方"
     ],
     "required_slots": {
@@ -187450,11 +187614,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -187471,6 +187636,7 @@
     "id": "SID_守備魔防封じ2",
     "owner_ids": [
       "PID_アレス",
+      "PID_フィンブル味方",
       "PID_ニザヴェリル味方"
     ],
     "required_slots": {
@@ -187491,11 +187657,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -187542,6 +187709,7 @@
     "owner_ids": [
       "PID_忍者カミラ",
       "PID_カムイ女",
+      "PID_フィンブル味方",
       "PID_水着レオン",
       "PID_春祭ルキナ",
       "PID_水着ルーテ",
@@ -187567,13 +187735,14 @@
       "hg": false,
       "dc": true,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 4,
       "dc": 5,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "normal": [
@@ -192078,6 +192247,7 @@
     "id": "SID_サイレスガード1",
     "owner_ids": [
       "PID_聖戦クロード",
+      "PID_フィンブル味方",
       "PID_紋章ミカヤ"
     ],
     "required_slots": {
@@ -192109,6 +192279,7 @@
     "id": "SID_サイレスガード2",
     "owner_ids": [
       "PID_聖戦クロード",
+      "PID_フィンブル味方",
       "PID_紋章ミカヤ"
     ],
     "required_slots": {
@@ -192140,6 +192311,7 @@
     "id": "SID_サイレスガード3",
     "owner_ids": [
       "PID_聖戦クロード",
+      "PID_フィンブル味方",
       "PID_紋章ミカヤ"
     ],
     "required_slots": {
@@ -192195,6 +192367,35 @@
     },
     "olrwo": {
       "gsp": 5,
+      "foc": 5
+    }
+  },
+  {
+    "id": "SID_サイレスガード・広",
+    "owner_ids": [
+      "PID_フィンブル味方"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 4,
+      "sh4": 4,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 1,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
       "foc": 5
     }
   },
@@ -192473,6 +192674,7 @@
       "PID_忍者レーヴァテイン",
       "PID_聖祭ラクチェ",
       "PID_紋章リーフ",
+      "PID_救世リーヴ味方",
       "PID_ライナス",
       "PID_闇ライナス",
       "PID_幼少リズ",
@@ -202657,13 +202859,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 4,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -202720,13 +202923,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 4,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -202783,13 +202987,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 4,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -215187,6 +215392,7 @@
       "PID_紋章リーフ",
       "PID_レックス",
       "PID_リベラ",
+      "PID_救世リーヴ味方",
       "PID_海賊リフィス",
       "PID_ライナス",
       "PID_闇ライナス",
@@ -219390,6 +219596,7 @@
       "PID_双界セリカ",
       "PID_開花セリカ",
       "PID_エルフィン",
+      "PID_フィンブル味方",
       "PID_比翼フレイヤ",
       "PID_冬祭門番",
       "PID_神階ガトー",
@@ -227371,6 +227578,35 @@
           "cost": 1200
         }
       ]
+    }
+  },
+  {
+    "id": "SID_人の心を",
+    "owner_ids": [
+      "PID_フィンブル味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -248805,7 +249041,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -248836,7 +249075,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {

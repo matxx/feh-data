@@ -10015,5 +10015,19 @@
     "recommended_boon": "spd",
     "recommended_bane": null,
     "recommended_plus10": null
+  },
+  {
+    "id": "PID_フィンブル味方",
+    "game8_rating": "9.9",
+    "recommended_boon": "def",
+    "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_救世リーヴ味方",
+    "game8_rating": "9.0",
+    "recommended_boon": "def",
+    "recommended_bane": "res",
+    "recommended_plus10": null
   }
 ]

@@ -10035,9 +10035,11 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
-    "lowest_rarity": {},
+    "lowest_rarity": {
+      "foc": 5
+    },
     "skill_ids": [
       "DUO_PID_比翼総選挙ディミ",
       "SID_伏竜",
@@ -11054,9 +11056,11 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
-    "lowest_rarity": {},
+    "lowest_rarity": {
+      "foc": 5
+    },
     "skill_ids": [
       "DUO_PID_比翼総選挙エーデル",
       "SID_真黒鷲の覇王",
@@ -14822,6 +14826,38 @@
       "SID_砕雷",
       "SID_鉄の槍",
       "SID_鋼の槍"
+    ]
+  },
+  {
+    "id": "PID_フィンブル味方",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "SID_アトラース",
+      "SID_エルロック",
+      "SID_サイレスガード1",
+      "SID_サイレスガード2",
+      "SID_サイレスガード3",
+      "SID_サイレスガード・広",
+      "SID_ロック",
+      "SID_人の心を",
+      "SID_全封じ・柵破",
+      "SID_守備魔防封じ1",
+      "SID_守備魔防封じ2",
+      "SID_彗星",
+      "SID_星影",
+      "SID_流星",
+      "SID_滅びの冬",
+      "SID_魔防封じ1"
     ]
   },
   {
@@ -27146,6 +27182,38 @@
       "SID_鋼の剣",
       "SID_開世",
       "SID_魔器エリューズニル"
+    ]
+  },
+  {
+    "id": "PID_救世リーヴ味方",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "SID_差し違え1",
+      "SID_差し違え2",
+      "SID_差し違え3",
+      "SID_攻撃守備の予知逆用",
+      "SID_攻撃守備の攻城戦1",
+      "SID_攻撃守備の攻城戦2",
+      "SID_攻撃守備の攻城戦3",
+      "SID_死の救世の鎌",
+      "SID_死の王の名において",
+      "SID_炎鋒",
+      "SID_華炎",
+      "SID_虎穴虎子",
+      "SID_蛍火",
+      "SID_鉄の斧",
+      "SID_銀の斧",
+      "SID_鋼の斧"
     ]
   },
   {

@@ -36594,6 +36594,102 @@
     "unlock": 1
   },
   {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_流星",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_アトラース",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_滅びの冬",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_彗星",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_全封じ・柵破",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_エルロック",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_星影",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_守備魔防封じ1",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_守備魔防封じ2",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_魔防封じ1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_サイレスガード1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_サイレスガード2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_サイレスガード3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_サイレスガード・広",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_ロック",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_フィンブル味方",
+    "skill_id": "SID_人の心を",
+    "default": 0,
+    "unlock": 5
+  },
+  {
     "unit_id": "PID_お茶会フィン",
     "skill_id": "SID_鉄の剣",
     "default": 1,
@@ -66165,6 +66261,102 @@
     "unit_id": "PID_リーヴ2味方",
     "skill_id": "SID_守備の威嚇1",
     "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_攻撃守備の予知逆用",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_攻撃守備の攻城戦1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_攻撃守備の攻城戦2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_攻撃守備の攻城戦3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_差し違え1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_差し違え2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_差し違え3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_死の救世の鎌",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_炎鋒",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_蛍火",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_華炎",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_死の王の名において",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_鉄の斧",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_虎穴虎子",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_銀の斧",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_救世リーヴ味方",
+    "skill_id": "SID_鋼の斧",
+    "default": 2,
     "unlock": 2
   },
   {

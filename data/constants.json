@@ -173,6 +173,7 @@
     "【Hush Spectrum】<br>Inflicts Atk/Spd/Def/Res-5 on unit during combat. If unit's attack can trigger unit's Special, inflicts Special cooldown count+1 on unit before unit's first attack during combat (cannot exceed the unit's maximum Special cooldown). If unit's maximum Special cooldown count is reduced (Special trigger is accelerated) and if foe's attack can trigger foe's Special, grants Special cooldown count-1 to foe before unit's first attack during combat.",
     "【Imbue】<br>Reduces the effect of【Deep Wounds】on unit by 50% during combat, and restores 40% of unit's maximum HP as unit's combat begins for 1 turn (triggers after effects that deal damage as combat begins; only highest value applied; does not stack).",
     "【Incited】<br>If unit initiates combat, grants bonus to unit's Atk/Spd/Def/Res = number of spaces from start position to end position of unit during combat (max 3; that turn only).",
+    "【Inevitable Death】<br>Foes within 5 spaces of unit can move to the nearest spaces that are within foe's range from unit (unless space is impassable terrain; not affected by movement obstruction effects from skills).<br><br>Inflicts Atk/Spd/Def/Res-5 on unit and unit suffers +10 damage during combat (excluding area-of-effect Specials).",
     "【Isolation】<br>Target cannot use or be the target of Assist skills through its next action. (Target can neither use nor be the target of skills like Dance and Sing, skills that neutralize penalties, like Restore and Harsh Command+, etc.)",
     "【Laws of Sacae】<br>Grants Atk/Spd/Def/Res+X × 2 to unit, unit deals +X × 3 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by X × 3 (excluding area-of-effect Specials) during combat (X = number of allies on the map with the Laws of Sacae effect active, including unit; max 3).<br><br>If unit initiates combat, inflicts【Share Spoils+】 on target and foes within 2 spaces of target through their next actions after combat.",
     "【Leap】<br>Unit can move through spaces that are normally impassable by unit and passable by flying units, as long as those spaces are not contiguous.",
@@ -251,15 +252,17 @@
     "【Vantage】<br>If foe initiates combat, unit can counterattack before foe's first attack for 1 turn.",
     "【Warp Bubble】<br>Foes cannot warp into spaces within 4 spaces of unit. (Does not affect foes with Pass skills or warp effects from structures, like camps and fortresses in Rival Domains.)"
   ],
-  "units_count": 1432,
+  "units_count": 1434,
   "units_max_hp": 60,
   "units_max_hp_ids": [
     "PID_アーダン"
   ],
   "units_max_atk": 50,
   "units_max_atk_ids": [
+    "PID_フィンブル味方",
     "PID_伝承ディアマンド",
     "PID_愛の祭エーデル",
+    "PID_救世リーヴ味方",
     "PID_比翼総選挙エーデル",
     "PID_比翼総選挙ディミ",
     "PID_紋章ヘクトル",
