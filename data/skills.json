@@ -45577,7 +45577,11 @@
       "moves": {
         "none": true
       },
-      "weapons": null
+      "weapons": {
+        "can_not_use": [
+          "Colorless Staff"
+        ]
+      }
     },
     "release_date": "2026-11-27",
     "version": "10.11"
@@ -106384,7 +106388,11 @@
       "moves": {
         "none": true
       },
-      "weapons": null
+      "weapons": {
+        "can_not_use": [
+          "Colorless Staff"
+        ]
+      }
     },
     "release_date": "2026-11-27",
     "version": "10.11",
