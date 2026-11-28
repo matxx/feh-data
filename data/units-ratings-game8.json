@@ -9996,6 +9996,13 @@
     "recommended_plus10": null
   },
   {
+    "id": "PID_忍者アイビー",
+    "game8_rating": "9.9",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
     "id": "PID_魔器忍者イオ",
     "game8_rating": "9.0",
     "recommended_boon": "atk",
@@ -10028,6 +10035,27 @@
     "game8_rating": "9.0",
     "recommended_boon": "def",
     "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_獣人ディミトリ",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_獣人エーデルガルト",
+    "game8_rating": "9.5",
+    "recommended_boon": "def",
+    "recommended_bane": "hp",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_アルヴィング味方",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
     "recommended_plus10": null
   }
 ]

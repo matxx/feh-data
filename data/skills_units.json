@@ -3408,6 +3408,126 @@
     "unlock": 5
   },
   {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_アルヴィング",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_竜穿",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_伏竜",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_響・共感",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_ノスフェラート",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_ミィル",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_未来の光の姫",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_指導1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_指導2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_指導3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_指導4",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_理路",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_攻撃速さの応援",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_攻撃速さの応援＋",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_速さの応援",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_魔防の共謀1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_魔防の共謀2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_魔防の共謀3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_ルイン",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_アルヴィング味方",
+    "skill_id": "SID_速さ魔防の団結",
+    "default": 0,
+    "unlock": 5
+  },
+  {
     "unit_id": "PID_開花アメリア",
     "skill_id": "SID_重装の聖炎",
     "default": 0,
@@ -25002,6 +25122,102 @@
     "unlock": 2
   },
   {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_成獣の化身・歩行",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_攻速吸収・初撃鼓動",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_流星",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_青き獅子の爪牙",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_無への暗闘1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_無への暗闘2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_無への暗闘3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_暗獣・敏捷",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_星影",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_爪牙一閃・疾風",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_速さの吸収1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_速さの吸収2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_速さの吸収3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_渦巻く復讐心",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_幼獣の化身・歩行",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_獣人ディミトリ",
+    "skill_id": "SID_若獣の化身・歩行",
+    "default": 2,
+    "unlock": 2
+  },
+  {
     "unit_id": "PID_総選挙ディミトリ",
     "skill_id": "SID_攻撃守備の絆1",
     "default": 0,
@@ -27736,6 +27952,102 @@
     "skill_id": "SID_正銘狂嵐",
     "default": 0,
     "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_成獣の化身・重装",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_流星",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_黒き鷲の鉤爪",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_無への暗闘1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_無への暗闘2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_無への暗闘3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_暗獣・攻守対抗",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_星影",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_後の先",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_切り返し1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_切り返し2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_切り返し3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_爪牙一閃・大地",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_幼獣の化身・重装",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_世界を変えるために",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_獣人エーデルガルト",
+    "skill_id": "SID_若獣の化身・重装",
+    "default": 2,
+    "unlock": 2
   },
   {
     "unit_id": "PID_冬祭エーデルガルト",

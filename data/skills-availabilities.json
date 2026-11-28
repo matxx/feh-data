@@ -3217,6 +3217,7 @@
     "id": "SID_攻速吸収・初撃鼓動",
     "owner_ids": [
       "PID_魔器リュール女",
+      "PID_獣人ディミトリ",
       "PID_サカシャミア",
       "PID_水着シャロン"
     ],
@@ -3833,6 +3834,7 @@
       "PID_カイネギス",
       "PID_魔器魔獣ドゥドゥー",
       "PID_覇骸エーデルガルト",
+      "PID_獣人エーデルガルト",
       "PID_総選挙エイクス",
       "PID_冬祭フォデス",
       "PID_神階フォデス",
@@ -4133,6 +4135,7 @@
       "PID_アシュ",
       "PID_神階アスク",
       "PID_ハロアスク",
+      "PID_獣人ディミトリ",
       "PID_神階ヘイズルーン",
       "PID_水着ヘイズルーン",
       "PID_フランネル",
@@ -6076,6 +6079,35 @@
     },
     "olrwo": {
       "hg": 4
+    }
+  },
+  {
+    "id": "SID_アルヴィング",
+    "owner_ids": [
+      "PID_アルヴィング味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 2,
+      "gsr": 4,
+      "shsr": 1,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -13025,6 +13057,8 @@
       "PID_魔器闇クロム",
       "PID_ティアモ",
       "PID_双界ティアモ",
+      "PID_獣人ディミトリ",
+      "PID_獣人エーデルガルト",
       "PID_春祭アイト",
       "PID_エルム味方",
       "PID_フィンブル味方",
@@ -36175,6 +36209,35 @@
     }
   },
   {
+    "id": "SID_黒き鷲の鉤爪",
+    "owner_ids": [
+      "PID_獣人エーデルガルト"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_真黒鷲の覇王",
     "owner_ids": [
       "PID_比翼総選挙エーデル"
@@ -39188,6 +39251,35 @@
           "cost": 300
         }
       ]
+    }
+  },
+  {
+    "id": "SID_青き獅子の爪牙",
+    "owner_ids": [
+      "PID_獣人ディミトリ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -48231,6 +48323,8 @@
     "id": "SID_無への暗闘1",
     "owner_ids": [
       "PID_花嫁アンナ覚醒",
+      "PID_獣人ディミトリ",
+      "PID_獣人エーデルガルト",
       "PID_運動着エイクス",
       "PID_年明エルム",
       "PID_エルム味方",
@@ -48289,6 +48383,8 @@
     "id": "SID_無への暗闘2",
     "owner_ids": [
       "PID_花嫁アンナ覚醒",
+      "PID_獣人ディミトリ",
+      "PID_獣人エーデルガルト",
       "PID_運動着エイクス",
       "PID_年明エルム",
       "PID_エルム味方",
@@ -48347,6 +48443,8 @@
     "id": "SID_無への暗闘3",
     "owner_ids": [
       "PID_花嫁アンナ覚醒",
+      "PID_獣人ディミトリ",
+      "PID_獣人エーデルガルト",
       "PID_運動着エイクス",
       "PID_年明エルム",
       "PID_エルム味方",
@@ -60377,6 +60475,35 @@
     }
   },
   {
+    "id": "SID_暗獣・攻守対抗",
+    "owner_ids": [
+      "PID_獣人エーデルガルト"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 1,
+      "hg4": 4,
+      "hg5": 1,
+      "dc": 4,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_オーラ外伝",
     "owner_ids": [
       "PID_デューテ"
@@ -60437,6 +60564,7 @@
   {
     "id": "SID_暗獣・敏捷",
     "owner_ids": [
+      "PID_獣人ディミトリ",
       "PID_魔器闇ティバーン"
     ],
     "required_slots": {
@@ -75406,6 +75534,7 @@
   {
     "id": "SID_竜穿",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_暴走アシュナード",
       "PID_インバース",
       "PID_比翼バルドル",
@@ -75710,6 +75839,7 @@
       "PID_リュール男",
       "PID_アルム",
       "PID_総選挙アルム",
+      "PID_アルヴィング味方",
       "PID_アレス",
       "PID_暴走アシュナード",
       "PID_インバース",
@@ -88160,6 +88290,35 @@
     }
   },
   {
+    "id": "SID_響・共感",
+    "owner_ids": [
+      "PID_アルヴィング味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_フィアー",
     "owner_ids": [
       "PID_クラリーネ",
@@ -89208,6 +89367,7 @@
   {
     "id": "SID_ノスフェラート",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_インバース",
       "PID_夢カミラ",
       "PID_忍者カミラ",
@@ -96258,6 +96418,7 @@
   {
     "id": "SID_ミィル",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_インバース",
       "PID_夢カミラ",
       "PID_忍者カミラ",
@@ -101074,6 +101235,35 @@
     },
     "olrwo": {
       "ssp": 5
+    }
+  },
+  {
+    "id": "SID_未来の光の姫",
+    "owner_ids": [
+      "PID_アルヴィング味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -125747,6 +125937,7 @@
   {
     "id": "SID_指導1",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_紋章ベレト"
     ],
     "required_slots": {
@@ -125776,6 +125967,7 @@
   {
     "id": "SID_指導2",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_紋章ベレト"
     ],
     "required_slots": {
@@ -125805,6 +125997,7 @@
   {
     "id": "SID_指導3",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_紋章ベレト"
     ],
     "required_slots": {
@@ -125834,6 +126027,7 @@
   {
     "id": "SID_指導4",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_紋章ベレト"
     ],
     "required_slots": {
@@ -138642,6 +138836,7 @@
   {
     "id": "SID_理路",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_双界エイリーク",
       "PID_グロア味方",
       "PID_闇アイビー",
@@ -150245,9 +150440,11 @@
       "PID_双界ティアモ",
       "PID_暴走カムイ男",
       "PID_春祭デューテ",
+      "PID_獣人ディミトリ",
       "PID_闇ディミトリ",
       "PID_水着ディミトリ",
       "PID_比翼ドーマ",
+      "PID_獣人エーデルガルト",
       "PID_双界エーデルガルト",
       "PID_響心エイリーク",
       "PID_春祭アイト",
@@ -159008,6 +159205,7 @@
     "id": "SID_後の先",
     "owner_ids": [
       "PID_紋章エーデル",
+      "PID_獣人エーデルガルト",
       "PID_双界総選挙ヘクトル",
       "PID_運動着アイク",
       "PID_紋章アイク",
@@ -165355,6 +165553,7 @@
       "PID_ディアドラ",
       "PID_ドルカス",
       "PID_紋章エーデル",
+      "PID_獣人エーデルガルト",
       "PID_フローラ",
       "PID_魔器ガングレト味方",
       "PID_双界総選挙ヘクトル",
@@ -165486,6 +165685,7 @@
       "PID_ディアドラ",
       "PID_ドルカス",
       "PID_紋章エーデル",
+      "PID_獣人エーデルガルト",
       "PID_フローラ",
       "PID_魔器ガングレト味方",
       "PID_双界総選挙ヘクトル",
@@ -165617,6 +165817,7 @@
       "PID_ディアドラ",
       "PID_ドルカス",
       "PID_紋章エーデル",
+      "PID_獣人エーデルガルト",
       "PID_フローラ",
       "PID_魔器ガングレト味方",
       "PID_双界総選挙ヘクトル",
@@ -167614,6 +167815,7 @@
   {
     "id": "SID_攻撃速さの応援",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_覚醒アンナ",
       "PID_アネット",
       "PID_花嫁ティアモ",
@@ -167734,6 +167936,7 @@
   {
     "id": "SID_攻撃速さの応援＋",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_覚醒アンナ",
       "PID_アネット",
       "PID_夢カムイ女",
@@ -167764,13 +167967,14 @@
       "hg": false,
       "dc": true,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4.5,
       "dc": 5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "normal": [
@@ -168735,6 +168939,7 @@
   {
     "id": "SID_速さの応援",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_春祭アッシュ",
       "PID_アゼル",
       "PID_シーダ",
@@ -174926,6 +175131,7 @@
   {
     "id": "SID_魔防の共謀1",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_愛の祭ミスト"
     ],
     "required_slots": {
@@ -174946,11 +175152,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -174966,6 +175173,7 @@
   {
     "id": "SID_魔防の共謀2",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_愛の祭ミスト"
     ],
     "required_slots": {
@@ -174986,11 +175194,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -175006,6 +175215,7 @@
   {
     "id": "SID_魔防の共謀3",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_愛の祭ミスト"
     ],
     "required_slots": {
@@ -175026,11 +175236,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -181182,6 +181393,7 @@
   {
     "id": "SID_ルイン",
     "owner_ids": [
+      "PID_アルヴィング味方",
       "PID_インバース",
       "PID_夢カミラ",
       "PID_忍者カミラ",
@@ -195450,6 +195662,64 @@
     }
   },
   {
+    "id": "SID_爪牙一閃・大地",
+    "owner_ids": [
+      "PID_獣人エーデルガルト"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 3,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 3,
+      "shsr": 3,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
+    "id": "SID_爪牙一閃・疾風",
+    "owner_ids": [
+      "PID_獣人ディミトリ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 3,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 3,
+      "shsr": 3,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_真鈍色の迷夢",
     "owner_ids": [
       "PID_伝承リオン"
@@ -207513,6 +207783,35 @@
     }
   },
   {
+    "id": "SID_速さ魔防の団結",
+    "owner_ids": [
+      "PID_アルヴィング味方"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 4,
+      "sh4": 4,
+      "gsr": 4,
+      "shsr": 1,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_速さ魔防の疑惧",
     "owner_ids": [
       "PID_魔器闇エルフ",
@@ -208642,6 +208941,7 @@
       "PID_響心アルム",
       "PID_伝承アイラ",
       "PID_総選挙バルドル",
+      "PID_獣人ディミトリ",
       "PID_伝承ヒノカ",
       "PID_ハロヤナフ",
       "PID_紋章リン",
@@ -208692,6 +208992,7 @@
       "PID_響心アルム",
       "PID_伝承アイラ",
       "PID_総選挙バルドル",
+      "PID_獣人ディミトリ",
       "PID_伝承ヒノカ",
       "PID_ハロヤナフ",
       "PID_紋章リン",
@@ -208742,6 +209043,7 @@
       "PID_響心アルム",
       "PID_伝承アイラ",
       "PID_総選挙バルドル",
+      "PID_獣人ディミトリ",
       "PID_伝承ヒノカ",
       "PID_ハロヤナフ",
       "PID_紋章リン",
@@ -237595,6 +237897,35 @@
     }
   },
   {
+    "id": "SID_渦巻く復讐心",
+    "owner_ids": [
+      "PID_獣人ディミトリ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_迎撃隊形1",
     "owner_ids": [
       "PID_伝承漆黒の騎士",
@@ -242129,6 +242460,7 @@
       "PID_カイネギス",
       "PID_魔器魔獣ドゥドゥー",
       "PID_覇骸エーデルガルト",
+      "PID_獣人エーデルガルト",
       "PID_総選挙エイクス",
       "PID_冬祭フォデス",
       "PID_神階フォデス",
@@ -242337,6 +242669,7 @@
       "PID_アシュ",
       "PID_神階アスク",
       "PID_ハロアスク",
+      "PID_獣人ディミトリ",
       "PID_神階ヘイズルーン",
       "PID_水着ヘイズルーン",
       "PID_フランネル",
@@ -246712,6 +247045,35 @@
     }
   },
   {
+    "id": "SID_世界を変えるために",
+    "owner_ids": [
+      "PID_獣人エーデルガルト"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_世界樹の栗鼠の尻尾",
     "owner_ids": [
       "PID_ラタトスク"
@@ -247911,6 +248273,7 @@
       "PID_カイネギス",
       "PID_魔器魔獣ドゥドゥー",
       "PID_覇骸エーデルガルト",
+      "PID_獣人エーデルガルト",
       "PID_総選挙エイクス",
       "PID_冬祭フォデス",
       "PID_神階フォデス",
@@ -248119,6 +248482,7 @@
       "PID_アシュ",
       "PID_神階アスク",
       "PID_ハロアスク",
+      "PID_獣人ディミトリ",
       "PID_神階ヘイズルーン",
       "PID_水着ヘイズルーン",
       "PID_フランネル",

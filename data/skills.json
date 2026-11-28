@@ -2504,6 +2504,7 @@
     "version": "3.4",
     "upgrade_ids": [
       "SID_魔器・紋章石",
+      "SID_黒き鷲の鉤爪",
       "SID_毒の葬り手の牙",
       "SID_毒の葬り手の妖牙",
       "SID_ゴーティエの紋章石",
@@ -2657,6 +2658,7 @@
     "release_date": "2019-01-11",
     "version": "3.1",
     "upgrade_ids": [
+      "SID_青き獅子の爪牙",
       "SID_狼花嫁の牙",
       "SID_結ぶ者の角",
       "SID_炎虎の爪牙",
@@ -3648,6 +3650,25 @@
     "release_date": "2026-01-05",
     "release_date_verified": "manually",
     "version": "10.1"
+  },
+  {
+    "id": "SID_アルヴィング",
+    "game8_id": "641185",
+    "fandom_id": "Alv%C3%ADg",
+    "name": "Alvíg",
+    "category": "weapon",
+    "weapon_type": "Red Tome",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_ボルガノン",
+      "SID_ノスフェラート"
+    ]
   },
   {
     "id": "SID_アマツ",
@@ -8008,6 +8029,8 @@
       "SID_ノヴァの聖戦士",
       "SID_テトラトリック",
       "SID_剣姫の流星",
+      "SID_爪牙一閃・大地",
+      "SID_爪牙一閃・疾風",
       "SID_無双の流星",
       "SID_真・ノヴァの聖戦士",
       "SID_心流星",
@@ -18729,6 +18752,24 @@
     ]
   },
   {
+    "id": "SID_黒き鷲の鉤爪",
+    "game8_id": "641186",
+    "fandom_id": "Black_Eagle_Claw",
+    "name": "Black Eagle Claw",
+    "category": "weapon",
+    "weapon_type": "All Beast",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 14,
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_成獣の化身・重装"
+    ]
+  },
+  {
     "id": "SID_真黒鷲の覇王",
     "game8_id": "632111",
     "fandom_id": "Black_Eagle_Reign",
@@ -20562,6 +20603,24 @@
     "version": "2.2",
     "downgrade_ids": [
       "SID_青のプレゼント箱"
+    ]
+  },
+  {
+    "id": "SID_青き獅子の爪牙",
+    "game8_id": "641187",
+    "fandom_id": "Blue_Lion_Fang",
+    "name": "Blue Lion Fang",
+    "category": "weapon",
+    "weapon_type": "All Beast",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 14,
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_成獣の化身・歩行"
     ]
   },
   {
@@ -25345,6 +25404,7 @@
     "release_date": "2021-12-16",
     "version": "6.0",
     "upgrade_ids": [
+      "SID_暗獣・攻守対抗",
       "SID_暗獣・敏捷",
       "SID_暗獣・不屈",
       "SID_暗獣・初撃の鼓動"
@@ -32131,6 +32191,31 @@
     "version": "4.0",
     "downgrade_ids": [
       "SID_急襲隊形2"
+    ]
+  },
+  {
+    "id": "SID_暗獣・攻守対抗",
+    "game8_id": "641194",
+    "fandom_id": "Dark_A_D_Rival",
+    "name": "Dark A/D Rival",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/ea/Dark_A_D_Rival.png/revision/latest?cb=20261127160319",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Beast"
+        ]
+      }
+    },
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_無への暗闘3"
     ]
   },
   {
@@ -45481,6 +45566,23 @@
     "version": "7.7"
   },
   {
+    "id": "SID_響・共感",
+    "game8_id": "641195",
+    "fandom_id": "Favor_Echo",
+    "name": "Favor Echo",
+    "category": "passivex",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/28/Favor_Echo.png/revision/latest?cb=20261127160329",
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": null
+    },
+    "release_date": "2026-11-27",
+    "version": "10.11"
+  },
+  {
     "id": "SID_フィアー",
     "game8_id": "265646",
     "fandom_id": "Fear",
@@ -52192,6 +52294,19 @@
     "tier": 1,
     "release_date": "2024-01-01",
     "version": "8.0"
+  },
+  {
+    "id": "SID_未来の光の姫",
+    "game8_id": "641192",
+    "fandom_id": "Future%27s_Light",
+    "name": "Future's Light",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/09/Futures_Light.png/revision/latest?cb=20261127160259",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-11-27",
+    "version": "10.11"
   },
   {
     "id": "SID_緑の死闘・騎馬1",
@@ -89005,6 +89120,9 @@
     },
     "release_date": "2019-02-08",
     "version": "3.2",
+    "upgrade_ids": [
+      "SID_速さ魔防の団結"
+    ],
     "downgrade_ids": [
       "SID_魔防の共謀2"
     ]
@@ -99940,6 +100058,56 @@
     ]
   },
   {
+    "id": "SID_爪牙一閃・大地",
+    "game8_id": "641189",
+    "fandom_id": "Slashing_Earth",
+    "name": "Slashing Earth",
+    "category": "special",
+    "sp": 500,
+    "tier": 3,
+    "cd": 5,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Beast"
+        ]
+      }
+    },
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_流星"
+    ]
+  },
+  {
+    "id": "SID_爪牙一閃・疾風",
+    "game8_id": "641188",
+    "fandom_id": "Slashing_Wind",
+    "name": "Slashing Wind",
+    "category": "special",
+    "sp": 500,
+    "tier": 3,
+    "cd": 5,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Beast"
+        ]
+      }
+    },
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_流星"
+    ]
+  },
+  {
     "id": "SID_真鈍色の迷夢",
     "game8_id": "597710",
     "fandom_id": "Slate_Illusion",
@@ -102175,7 +102343,8 @@
     "release_date": "2018-05-21",
     "version": "2.5",
     "upgrade_ids": [
-      "SID_速さ守備の団結"
+      "SID_速さ守備の団結",
+      "SID_速さ魔防の団結"
     ],
     "downgrade_ids": [
       "SID_速さの共謀2"
@@ -106200,6 +106369,28 @@
     "version": "8.11",
     "downgrade_ids": [
       "SID_速さ魔防の拍節3"
+    ]
+  },
+  {
+    "id": "SID_速さ魔防の団結",
+    "game8_id": "641193",
+    "fandom_id": "Spd_Res_Union",
+    "name": "Spd/Res Union",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/6/68/Spd_Res_Union.png/revision/latest?cb=20261127160308",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": null
+    },
+    "release_date": "2026-11-27",
+    "version": "10.11",
+    "downgrade_ids": [
+      "SID_速さの共謀3",
+      "SID_魔防の共謀3"
     ]
   },
   {
@@ -119778,6 +119969,19 @@
     ]
   },
   {
+    "id": "SID_渦巻く復讐心",
+    "game8_id": "641190",
+    "fandom_id": "Vengeful_Desire",
+    "name": "Vengeful Desire",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d1/Vengeful_Desire.png/revision/latest?cb=20261127160238",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-11-27",
+    "version": "10.11"
+  },
+  {
     "id": "SID_迎撃隊形1",
     "game8_id": "266530",
     "fandom_id": "Vengeful_Fighter",
@@ -124367,6 +124571,19 @@
     "tier": 1,
     "release_date": "2026-03-06",
     "version": "10.3"
+  },
+  {
+    "id": "SID_世界を変えるために",
+    "game8_id": "641191",
+    "fandom_id": "World-Changer",
+    "name": "World-Changer",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f9/World-Changer.png/revision/latest?cb=20261127160248",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-11-27",
+    "version": "10.11"
   },
   {
     "id": "SID_世界樹の栗鼠の尻尾",

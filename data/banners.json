@@ -13532,6 +13532,10 @@
       {
         "start_time": "2026-02-01 07:00:00",
         "end_time": "2026-02-08 06:59:59"
+      },
+      {
+        "start_time": "2026-11-29 07:00:00",
+        "end_time": "2026-12-06 06:59:59"
       }
     ],
     "unit_ids": [
@@ -13634,6 +13638,10 @@
       {
         "start_time": "2026-02-08 07:00:00",
         "end_time": "2026-02-15 06:59:59"
+      },
+      {
+        "start_time": "2026-12-06 07:00:00",
+        "end_time": "2026-12-13 06:59:59"
       }
     ],
     "unit_ids": [
@@ -20741,6 +20749,10 @@
       {
         "start_time": "2025-10-12 07:00:00",
         "end_time": "2025-10-19 06:59:59"
+      },
+      {
+        "start_time": "2026-11-29 07:00:00",
+        "end_time": "2026-12-06 06:59:59"
       }
     ],
     "unit_ids": [
@@ -20892,6 +20904,10 @@
       {
         "start_time": "2025-10-19 07:00:00",
         "end_time": "2025-10-26 06:59:59"
+      },
+      {
+        "start_time": "2026-12-06 07:00:00",
+        "end_time": "2026-12-13 06:59:59"
       }
     ],
     "unit_ids": [
@@ -22421,6 +22437,12 @@
     "fandom_id": "Focus%3A_Hall_of_Forms_%28Mar_2025%29",
     "start_time": "2025-03-24 07:00:00",
     "end_time": "2025-04-14 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-05 07:00:00",
+        "end_time": "2026-12-20 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_伝承ルフレ男",
       "PID_年明ベルベット",
@@ -26655,6 +26677,12 @@
     "fandom_id": "Focus%3A_Weekly_Revival_132",
     "start_time": "2026-09-20 07:00:00",
     "end_time": "2026-09-27 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-06 07:00:00",
+        "end_time": "2026-12-13 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_イサドラ",
       "PID_ニザヴェリル味方",
@@ -27050,6 +27078,17 @@
     ]
   },
   {
+    "name": "Focus: Chosen Heroes",
+    "fandom_id": "Focus%3A_Chosen_Heroes",
+    "start_time": "2026-11-20 07:00:00",
+    "end_time": "2026-12-25 06:59:59",
+    "unit_ids": [
+      "PID_救世アルフォンス",
+      "PID_救世フィヨルム",
+      "PID_救世レーギャルン"
+    ]
+  },
+  {
     "name": "Focus: Hall of Forms (Nov 2026)",
     "fandom_id": "Focus%3A_Hall_of_Forms_%28Nov_2026%29",
     "start_time": "2026-11-21 07:00:00",
@@ -27059,6 +27098,44 @@
       "PID_春祭メイ",
       "PID_水着外伝パオラ",
       "PID_紋章セリカ"
+    ]
+  },
+  {
+    "name": "Focus: Double Special Heroes (Nov 2026)",
+    "fandom_id": "Focus%3A_Double_Special_Heroes_%28Nov_2026%29",
+    "start_time": "2026-11-24 07:00:00",
+    "end_time": "2026-12-08 06:59:59",
+    "unit_ids": [
+      "PID_双界ベレス",
+      "PID_愛の祭ルイ",
+      "PID_春祭トール",
+      "PID_春祭ドロテア",
+      "PID_比翼バルドル2",
+      "PID_水着シャロン",
+      "PID_運動着サーリャ",
+      "PID_魔器水着ヘズ"
+    ]
+  },
+  {
+    "name": "Double Legends: Dimitri & Edelgard",
+    "fandom_id": "Double_Legends%3A_Dimitri_%26_Edelgard",
+    "start_time": "2026-11-27 07:00:00",
+    "end_time": "2026-12-22 06:59:59",
+    "unit_ids": [
+      "PID_アルヴィング味方",
+      "PID_獣人エーデルガルト",
+      "PID_獣人ディミトリ"
+    ]
+  },
+  {
+    "name": "Focus: Weekly Revival 137",
+    "fandom_id": "Focus%3A_Weekly_Revival_137",
+    "start_time": "2026-11-29 07:00:00",
+    "end_time": "2026-12-06 06:59:59",
+    "unit_ids": [
+      "PID_セレナ",
+      "PID_魔器プルメリア味方",
+      "PID_魔器ルキナ"
     ]
   }
 ]

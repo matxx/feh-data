@@ -1253,6 +1253,42 @@
     }
   },
   {
+    "id": "PID_アルヴィング味方",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "SID_アルヴィング",
+      "SID_ノスフェラート",
+      "SID_ミィル",
+      "SID_ルイン",
+      "SID_伏竜",
+      "SID_指導1",
+      "SID_指導2",
+      "SID_指導3",
+      "SID_指導4",
+      "SID_攻撃速さの応援",
+      "SID_攻撃速さの応援＋",
+      "SID_未来の光の姫",
+      "SID_理路",
+      "SID_竜穿",
+      "SID_速さの応援",
+      "SID_速さ魔防の団結",
+      "SID_響・共感",
+      "SID_魔防の共謀1",
+      "SID_魔防の共謀2",
+      "SID_魔防の共謀3"
+    ]
+  },
+  {
     "id": "PID_開花アメリア",
     "is_in": {
       "gsp": true,
@@ -10064,6 +10100,38 @@
     ]
   },
   {
+    "id": "PID_獣人ディミトリ",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "SID_幼獣の化身・歩行",
+      "SID_成獣の化身・歩行",
+      "SID_攻速吸収・初撃鼓動",
+      "SID_星影",
+      "SID_暗獣・敏捷",
+      "SID_流星",
+      "SID_渦巻く復讐心",
+      "SID_無への暗闘1",
+      "SID_無への暗闘2",
+      "SID_無への暗闘3",
+      "SID_爪牙一閃・疾風",
+      "SID_若獣の化身・歩行",
+      "SID_速さの吸収1",
+      "SID_速さの吸収2",
+      "SID_速さの吸収3",
+      "SID_青き獅子の爪牙"
+    ]
+  },
+  {
     "id": "PID_総選挙ディミトリ",
     "is_in": {
       "gsp": true,
@@ -11212,6 +11280,38 @@
       "SID_露払い2",
       "SID_露払い3",
       "SID_露払い・突貫"
+    ]
+  },
+  {
+    "id": "PID_獣人エーデルガルト",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "SID_世界を変えるために",
+      "SID_切り返し1",
+      "SID_切り返し2",
+      "SID_切り返し3",
+      "SID_幼獣の化身・重装",
+      "SID_後の先",
+      "SID_成獣の化身・重装",
+      "SID_星影",
+      "SID_暗獣・攻守対抗",
+      "SID_流星",
+      "SID_無への暗闘1",
+      "SID_無への暗闘2",
+      "SID_無への暗闘3",
+      "SID_爪牙一閃・大地",
+      "SID_若獣の化身・重装",
+      "SID_黒き鷲の鉤爪"
     ]
   },
   {
