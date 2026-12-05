@@ -441,19 +441,22 @@
     "unit_id": "PID_伝承リュール女",
     "skill_id": "SID_攻撃速さの万全1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_伝承リュール女",
     "skill_id": "SID_攻撃速さの万全2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_伝承リュール女",
     "skill_id": "SID_攻撃速さの万全3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_伝承リュール女",
@@ -489,7 +492,8 @@
     "unit_id": "PID_伝承リュール女",
     "skill_id": "SID_神竜破・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_伝承リュール女",
@@ -555,7 +559,8 @@
     "unit_id": "PID_伝承リュール女",
     "skill_id": "SID_攻速無欠・鬼没",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_魔器リュール女",
@@ -2925,7 +2930,8 @@
     "unit_id": "PID_伝承アルム",
     "skill_id": "SID_月光閃・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_伝承アルム",
@@ -2991,19 +2997,22 @@
     "unit_id": "PID_伝承アルム",
     "skill_id": "SID_始まりの鼓動1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_伝承アルム",
     "skill_id": "SID_始まりの鼓動2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_伝承アルム",
     "skill_id": "SID_始まりの鼓動3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_アルテナ",
@@ -3189,13 +3198,15 @@
     "unit_id": "PID_神階オルティナ",
     "skill_id": "SID_女神の三雄・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_神階オルティナ",
     "skill_id": "SID_攻撃守備の大牽制",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_神階オルティナ",
@@ -3219,19 +3230,22 @@
     "unit_id": "PID_神階オルティナ",
     "skill_id": "SID_攻撃守備の牽制1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_神階オルティナ",
     "skill_id": "SID_攻撃守備の牽制2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_神階オルティナ",
     "skill_id": "SID_攻撃守備の牽制3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_神階オルティナ",
@@ -5181,7 +5195,8 @@
     "unit_id": "PID_神階ラルヴァ",
     "skill_id": "SID_攻撃魔防の大混乱",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_神階ラルヴァ",
@@ -5247,7 +5262,8 @@
     "unit_id": "PID_神階ラルヴァ",
     "skill_id": "SID_陰陽の法則・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_神階ラルヴァ",
@@ -5271,19 +5287,22 @@
     "unit_id": "PID_神階ラルヴァ",
     "skill_id": "SID_魔防の混乱1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_神階ラルヴァ",
     "skill_id": "SID_魔防の混乱2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_神階ラルヴァ",
     "skill_id": "SID_魔防の混乱3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_神階ラルヴァ",
@@ -5691,7 +5710,8 @@
     "unit_id": "PID_アシュ",
     "skill_id": "SID_攻撃守備の刃壁",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_アシュ",
@@ -5721,19 +5741,22 @@
     "unit_id": "PID_アシュ",
     "skill_id": "SID_攻撃守備の防壁1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_アシュ",
     "skill_id": "SID_攻撃守備の防壁2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_アシュ",
     "skill_id": "SID_攻撃守備の防壁3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_アシュ",
@@ -5781,7 +5804,8 @@
     "unit_id": "PID_アシュ",
     "skill_id": "SID_開神の眷属・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_アシュ",
@@ -6165,7 +6189,8 @@
     "unit_id": "PID_神階アスタルテ",
     "skill_id": "SID_速さ魔防の凪4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-07-04"
   },
   {
     "unit_id": "PID_神階アスタルテ",
@@ -6177,7 +6202,8 @@
     "unit_id": "PID_神階アスタルテ",
     "skill_id": "SID_束縛、秩序、…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-07-04"
   },
   {
     "unit_id": "PID_神階アスタルテ",
@@ -6267,7 +6293,8 @@
     "unit_id": "PID_神階アスク",
     "skill_id": "SID_攻撃守備の刃壁",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-09-04"
   },
   {
     "unit_id": "PID_神階アスク",
@@ -6345,7 +6372,8 @@
     "unit_id": "PID_神階アスク",
     "skill_id": "SID_みんなが繋がる・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-09-04"
   },
   {
     "unit_id": "PID_神階アスク",
@@ -8253,25 +8281,29 @@
     "unit_id": "PID_伝承アクア",
     "skill_id": "SID_攻撃速さの渾身1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-03-07"
   },
   {
     "unit_id": "PID_伝承アクア",
     "skill_id": "SID_攻撃速さの渾身2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2022-03-07"
   },
   {
     "unit_id": "PID_伝承アクア",
     "skill_id": "SID_攻撃速さの渾身3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-03-07"
   },
   {
     "unit_id": "PID_伝承アクア",
     "skill_id": "SID_攻撃速さの渾身4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-03-07"
   },
   {
     "unit_id": "PID_伝承アクア",
@@ -8307,7 +8339,8 @@
     "unit_id": "PID_伝承アクア",
     "skill_id": "SID_ユラリユルレリ・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-03-07"
   },
   {
     "unit_id": "PID_伝承アクア",
@@ -10935,19 +10968,22 @@
     "unit_id": "PID_神階ブラミモンド",
     "skill_id": "SID_攻撃魔防の拍節1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_神階ブラミモンド",
     "skill_id": "SID_攻撃魔防の拍節2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_神階ブラミモンド",
     "skill_id": "SID_攻撃魔防の拍節3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_神階ブラミモンド",
@@ -10971,7 +11007,8 @@
     "unit_id": "PID_神階ブラミモンド",
     "skill_id": "SID_見通せぬ深き…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_神階ブラミモンド",
@@ -12603,25 +12640,29 @@
     "unit_id": "PID_伝承ベレス",
     "skill_id": "SID_攻撃速さの秘奥1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_伝承ベレス",
     "skill_id": "SID_攻撃速さの秘奥2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_伝承ベレス",
     "skill_id": "SID_攻撃速さの秘奥3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_伝承ベレス",
     "skill_id": "SID_攻撃速さの秘奥4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_伝承ベレス",
@@ -12675,7 +12716,8 @@
     "unit_id": "PID_伝承ベレス",
     "skill_id": "SID_女神を宿せし者・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_伝承ベレス",
@@ -12747,25 +12789,29 @@
     "unit_id": "PID_伝承ベレト",
     "skill_id": "SID_攻撃速さの信義1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承ベレト",
     "skill_id": "SID_攻撃速さの信義2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承ベレト",
     "skill_id": "SID_攻撃速さの信義3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承ベレト",
     "skill_id": "SID_攻撃速さの信義4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承ベレト",
@@ -12825,7 +12871,8 @@
     "unit_id": "PID_伝承ベレト",
     "skill_id": "SID_覇天・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承ベレト",
@@ -12957,7 +13004,8 @@
     "unit_id": "PID_伝承シーダ",
     "skill_id": "SID_攻速牽制・運び手",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_伝承シーダ",
@@ -12981,19 +13029,22 @@
     "unit_id": "PID_伝承シーダ",
     "skill_id": "SID_攻撃速さの牽制1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_伝承シーダ",
     "skill_id": "SID_攻撃速さの牽制2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_伝承シーダ",
     "skill_id": "SID_攻撃速さの牽制3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_伝承シーダ",
@@ -13017,7 +13068,8 @@
     "unit_id": "PID_伝承シーダ",
     "skill_id": "SID_信じつづける…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_伝承シーダ",
@@ -16599,7 +16651,8 @@
     "unit_id": "PID_伝承セリカ",
     "skill_id": "SID_攻撃速さの脅嚇3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_伝承セリカ",
@@ -16659,7 +16712,8 @@
     "unit_id": "PID_伝承セリカ",
     "skill_id": "SID_ソフィアの魂・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_伝承セリカ",
@@ -16683,19 +16737,22 @@
     "unit_id": "PID_伝承セリカ",
     "skill_id": "SID_攻撃速さの威嚇1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_伝承セリカ",
     "skill_id": "SID_攻撃速さの威嚇2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_伝承セリカ",
     "skill_id": "SID_速さの威嚇1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_伝承セリカ",
@@ -18075,19 +18132,22 @@
     "unit_id": "PID_伝承クロム",
     "skill_id": "SID_青への暗闘1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_伝承クロム",
     "skill_id": "SID_青への暗闘2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_伝承クロム",
     "skill_id": "SID_青への暗闘3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_伝承クロム",
@@ -18171,7 +18231,8 @@
     "unit_id": "PID_伝承クロム",
     "skill_id": "SID_運命を変える！・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-07-06"
   },
   {
     "unit_id": "PID_クロム",
@@ -20049,31 +20110,36 @@
     "unit_id": "PID_伝承クロード",
     "skill_id": "SID_落星・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_伝承クロード",
     "skill_id": "SID_空からの先導1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_伝承クロード",
     "skill_id": "SID_空からの先導2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_伝承クロード",
     "skill_id": "SID_空からの先導3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_伝承クロード",
     "skill_id": "SID_空からの先導4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_伝承クロード",
@@ -21543,25 +21609,29 @@
     "unit_id": "PID_伝承カムイ女",
     "skill_id": "SID_キャンセル1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承カムイ女",
     "skill_id": "SID_キャンセル2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承カムイ女",
     "skill_id": "SID_キャンセル3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承カムイ女",
     "skill_id": "SID_キャンセル4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承カムイ女",
@@ -21579,7 +21649,8 @@
     "unit_id": "PID_伝承カムイ女",
     "skill_id": "SID_反竜穿・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承カムイ女",
@@ -23163,7 +23234,8 @@
     "unit_id": "PID_ダグ味方",
     "skill_id": "SID_攻撃速さの魔刃4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_ダグ味方",
@@ -23241,19 +23313,22 @@
     "unit_id": "PID_ダグ味方",
     "skill_id": "SID_魔道の刃1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_ダグ味方",
     "skill_id": "SID_魔道の刃2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_ダグ味方",
     "skill_id": "SID_魔道の刃3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_ダグ味方",
@@ -23271,7 +23346,8 @@
     "unit_id": "PID_ダグ味方",
     "skill_id": "SID_双姫の陽翼・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_ダグ2味方",
@@ -23823,7 +23899,8 @@
     "unit_id": "PID_伝承ディアドラ",
     "skill_id": "SID_攻撃魔防の不和",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ディアドラ",
@@ -23853,7 +23930,8 @@
     "unit_id": "PID_伝承ディアドラ",
     "skill_id": "SID_聖神と暗黒神…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ディアドラ",
@@ -23889,19 +23967,22 @@
     "unit_id": "PID_伝承ディアドラ",
     "skill_id": "SID_魔防の混乱1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ディアドラ",
     "skill_id": "SID_魔防の混乱2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ディアドラ",
     "skill_id": "SID_魔防の混乱3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ディアドラ",
@@ -25401,25 +25482,29 @@
     "unit_id": "PID_伝承ディミトリ",
     "skill_id": "SID_攻撃速さの激突1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_伝承ディミトリ",
     "skill_id": "SID_攻撃速さの激突2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_伝承ディミトリ",
     "skill_id": "SID_攻撃速さの激突3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_伝承ディミトリ",
     "skill_id": "SID_攻撃速さの激突4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_伝承ディミトリ",
@@ -25431,7 +25516,8 @@
     "unit_id": "PID_伝承ディミトリ",
     "skill_id": "SID_無惨・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_伝承ディミトリ",
@@ -26889,25 +26975,29 @@
     "unit_id": "PID_神階ドーマ",
     "skill_id": "SID_獅子奮迅1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-05-09"
   },
   {
     "unit_id": "PID_神階ドーマ",
     "skill_id": "SID_獅子奮迅2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-05-09"
   },
   {
     "unit_id": "PID_神階ドーマ",
     "skill_id": "SID_獅子奮迅3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-05-09"
   },
   {
     "unit_id": "PID_神階ドーマ",
     "skill_id": "SID_獅子奮迅4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-05-09"
   },
   {
     "unit_id": "PID_神階ドーマ",
@@ -26919,7 +27009,8 @@
     "unit_id": "PID_神階ドーマ",
     "skill_id": "SID_メガクェイク・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-05-09"
   },
   {
     "unit_id": "PID_比翼ドーマ",
@@ -27573,25 +27664,29 @@
     "unit_id": "PID_伝承エーデルガルト",
     "skill_id": "SID_攻撃魔防の万全1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_伝承エーデルガルト",
     "skill_id": "SID_攻撃魔防の万全2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_伝承エーデルガルト",
     "skill_id": "SID_攻撃魔防の万全3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_伝承エーデルガルト",
     "skill_id": "SID_攻撃魔防の万全4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_伝承エーデルガルト",
@@ -27645,7 +27740,8 @@
     "unit_id": "PID_伝承エーデルガルト",
     "skill_id": "SID_狂嵐・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_伝承エーデルガルト",
@@ -29079,25 +29175,29 @@
     "unit_id": "PID_神階エイル",
     "skill_id": "SID_攻撃魔防の絆1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_神階エイル",
     "skill_id": "SID_攻撃魔防の絆2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_神階エイル",
     "skill_id": "SID_攻撃魔防の絆3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_神階エイル",
     "skill_id": "SID_攻撃魔防の連帯4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_神階エイル",
@@ -29163,7 +29263,8 @@
     "unit_id": "PID_神階エイル",
     "skill_id": "SID_生命の輝き・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_神階エイル",
@@ -29601,7 +29702,8 @@
     "unit_id": "PID_伝承エイリーク",
     "skill_id": "SID_攻撃速さの孤軍4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-01-06"
   },
   {
     "unit_id": "PID_伝承エイリーク",
@@ -29619,7 +29721,8 @@
     "unit_id": "PID_伝承エイリーク",
     "skill_id": "SID_月の腕輪・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-01-06"
   },
   {
     "unit_id": "PID_伝承エイリーク",
@@ -30405,13 +30508,15 @@
     "unit_id": "PID_エイトリ味方",
     "skill_id": "SID_死の瘴気",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_エイトリ味方",
     "skill_id": "SID_それは興味深…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_エイトリ味方",
@@ -30453,19 +30558,22 @@
     "unit_id": "PID_エイトリ味方",
     "skill_id": "SID_死の吐息1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_エイトリ味方",
     "skill_id": "SID_死の吐息2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_エイトリ味方",
     "skill_id": "SID_死の吐息3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-09-05"
   },
   {
     "unit_id": "PID_エイトリ味方",
@@ -30915,7 +31023,8 @@
     "unit_id": "PID_神階エリミーヌ",
     "skill_id": "SID_地上の最後の…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_神階エリミーヌ",
@@ -30939,25 +31048,29 @@
     "unit_id": "PID_神階エリミーヌ",
     "skill_id": "SID_速さの混乱1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_神階エリミーヌ",
     "skill_id": "SID_速さの混乱2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_神階エリミーヌ",
     "skill_id": "SID_速さの混乱3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_神階エリミーヌ",
     "skill_id": "SID_速さ魔防の不和",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-03-06"
   },
   {
     "unit_id": "PID_神階エリミーヌ",
@@ -31455,19 +31568,22 @@
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_編隊飛行1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_編隊飛行2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_編隊飛行3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_伝承エリンシア",
@@ -31479,13 +31595,15 @@
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_クリミアの心・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_天舞い立つ",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_伝承エリンシア",
@@ -32133,19 +32251,22 @@
     "unit_id": "PID_伝承エリウッド",
     "skill_id": "SID_怒涛・再起1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_伝承エリウッド",
     "skill_id": "SID_怒涛・再起2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_伝承エリウッド",
     "skill_id": "SID_怒涛・再起3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_伝承エリウッド",
@@ -32193,7 +32314,8 @@
     "unit_id": "PID_伝承エリウッド",
     "skill_id": "SID_理想郷となる…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_愛の祭エリウッド",
@@ -32955,7 +33077,8 @@
     "unit_id": "PID_エンブラ味方",
     "skill_id": "SID_獣影・強襲",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_エンブラ味方",
@@ -32997,7 +33120,8 @@
     "unit_id": "PID_エンブラ味方",
     "skill_id": "SID_すべてが閉じ…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_エメリナ",
@@ -33447,25 +33571,29 @@
     "unit_id": "PID_伝承エフラム",
     "skill_id": "SID_攻撃守備の孤軍1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承エフラム",
     "skill_id": "SID_攻撃守備の孤軍2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承エフラム",
     "skill_id": "SID_攻撃守備の孤軍3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承エフラム",
     "skill_id": "SID_攻撃守備の孤軍4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承エフラム",
@@ -33531,7 +33659,8 @@
     "unit_id": "PID_伝承エフラム",
     "skill_id": "SID_太陽の腕輪・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承エフラム",
@@ -35061,7 +35190,8 @@
     "unit_id": "PID_伝承ファ",
     "skill_id": "SID_竜の堅鱗",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ファ",
@@ -35091,7 +35221,8 @@
     "unit_id": "PID_伝承ファ",
     "skill_id": "SID_永遠を生きる…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ファ",
@@ -38175,7 +38306,8 @@
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_攻撃守備の連帯4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_フィヨルム",
@@ -38205,7 +38337,8 @@
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_氷の聖鏡・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_フィヨルム",
@@ -38223,19 +38356,22 @@
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_鬼神明鏡の構え1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-08-04"
   },
   {
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_鬼神明鏡の構え2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-08-04"
   },
   {
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_鬼神明鏡の構え3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-08-04"
   },
   {
     "unit_id": "PID_フィヨルム",
@@ -38283,7 +38419,8 @@
     "unit_id": "PID_フィヨルム",
     "skill_id": "SID_明鏡の構え1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2021-08-04"
   },
   {
     "unit_id": "PID_水着フィヨルム",
@@ -39525,7 +39662,8 @@
     "unit_id": "PID_神階フォデス",
     "skill_id": "SID_強襲隊形",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_神階フォデス",
@@ -39549,19 +39687,22 @@
     "unit_id": "PID_神階フォデス",
     "skill_id": "SID_攻撃隊形1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_神階フォデス",
     "skill_id": "SID_攻撃隊形2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_神階フォデス",
     "skill_id": "SID_攻撃隊形3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_神階フォデス",
@@ -39585,7 +39726,8 @@
     "unit_id": "PID_神階フォデス",
     "skill_id": "SID_漆黒の悪夢・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_神階フォデス",
@@ -40389,7 +40531,8 @@
     "unit_id": "PID_フレイヤ味方",
     "skill_id": "SID_束縛の首飾り・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_フレイヤ味方",
@@ -40431,25 +40574,29 @@
     "unit_id": "PID_フレイヤ味方",
     "skill_id": "SID_速さの紫煙1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_フレイヤ味方",
     "skill_id": "SID_速さの紫煙2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_フレイヤ味方",
     "skill_id": "SID_速さの紫煙3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_フレイヤ味方",
     "skill_id": "SID_速さの紫煙4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_フレイヤ味方",
@@ -40593,25 +40740,29 @@
     "unit_id": "PID_フロージ味方",
     "skill_id": "SID_守備魔防の密集1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_フロージ味方",
     "skill_id": "SID_守備魔防の密集2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_フロージ味方",
     "skill_id": "SID_守備魔防の密集3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_フロージ味方",
     "skill_id": "SID_守備魔防の共栄",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_フロージ味方",
@@ -40623,7 +40774,8 @@
     "unit_id": "PID_フロージ味方",
     "skill_id": "SID_人に安らかな…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_フロージ味方",
@@ -43035,7 +43187,8 @@
     "unit_id": "PID_神階ガトー",
     "skill_id": "SID_人に魔道を授…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_神階ガトー",
@@ -43077,7 +43230,8 @@
     "unit_id": "PID_神階ガトー",
     "skill_id": "SID_初撃の鼓動・謀策",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_神階ガトー",
@@ -43089,19 +43243,22 @@
     "unit_id": "PID_神階ガトー",
     "skill_id": "SID_始まりの鼓動1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_神階ガトー",
     "skill_id": "SID_始まりの鼓動2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_神階ガトー",
     "skill_id": "SID_始まりの鼓動3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-05-07"
   },
   {
     "unit_id": "PID_グレイ",
@@ -43923,7 +44080,8 @@
     "unit_id": "PID_伝承ギネヴィア",
     "skill_id": "SID_新たなるベル…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_伝承ギネヴィア",
@@ -43959,19 +44117,22 @@
     "unit_id": "PID_伝承ギネヴィア",
     "skill_id": "SID_魔防の混乱1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_伝承ギネヴィア",
     "skill_id": "SID_魔防の混乱2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_伝承ギネヴィア",
     "skill_id": "SID_魔防の混乱3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_伝承ギネヴィア",
@@ -44001,7 +44162,8 @@
     "unit_id": "PID_伝承ギネヴィア",
     "skill_id": "SID_速さ魔防の疑惧",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_伝承ギネヴィア",
@@ -44127,25 +44289,29 @@
     "unit_id": "PID_グルヴェイグ味方",
     "skill_id": "SID_攻撃速さの大開放1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_グルヴェイグ味方",
     "skill_id": "SID_攻撃速さの大開放2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_グルヴェイグ味方",
     "skill_id": "SID_攻撃速さの大開放3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_グルヴェイグ味方",
     "skill_id": "SID_攻撃速さの解放",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_グルヴェイグ味方",
@@ -44259,7 +44425,8 @@
     "unit_id": "PID_グルヴェイグ味方",
     "skill_id": "SID_時は光・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_グルヴェイグ味方",
@@ -44667,25 +44834,29 @@
     "unit_id": "PID_スリーズ",
     "skill_id": "SID_攻撃魔防の孤軍1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_スリーズ",
     "skill_id": "SID_攻撃魔防の孤軍2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_スリーズ",
     "skill_id": "SID_攻撃魔防の孤軍3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_スリーズ",
     "skill_id": "SID_攻撃魔防の孤軍4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_スリーズ",
@@ -44703,7 +44874,8 @@
     "unit_id": "PID_スリーズ",
     "skill_id": "SID_氷の封印・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_スリーズ",
@@ -47031,19 +47203,22 @@
     "unit_id": "PID_伝承ヘクトル",
     "skill_id": "SID_抑止隊形1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承ヘクトル",
     "skill_id": "SID_抑止隊形2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承ヘクトル",
     "skill_id": "SID_抑止隊形3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承ヘクトル",
@@ -47079,7 +47254,8 @@
     "unit_id": "PID_伝承ヘクトル",
     "skill_id": "SID_盟主の鼓動・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-09-06"
   },
   {
     "unit_id": "PID_伝承ヘクトル",
@@ -47427,25 +47603,29 @@
     "unit_id": "PID_神階ヘイズ",
     "skill_id": "SID_攻撃速さの共感",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_神階ヘイズ",
     "skill_id": "SID_攻撃速さの連携1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_神階ヘイズ",
     "skill_id": "SID_攻撃速さの連携2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_神階ヘイズ",
     "skill_id": "SID_攻撃速さの連携3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_神階ヘイズ",
@@ -47469,7 +47649,8 @@
     "unit_id": "PID_神階ヘイズ",
     "skill_id": "SID_黄金の蛇・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-07-06"
   },
   {
     "unit_id": "PID_神階ヘイズ",
@@ -48045,7 +48226,8 @@
     "unit_id": "PID_ヘル味方",
     "skill_id": "SID_遠反・速さの渾身",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_ヘル味方",
@@ -48081,7 +48263,8 @@
     "unit_id": "PID_ヘル味方",
     "skill_id": "SID_死からは逃れ…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_ヘル味方",
@@ -49701,7 +49884,8 @@
     "unit_id": "PID_伝承ヒノカ",
     "skill_id": "SID_叱咤激励・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ヒノカ",
@@ -49713,25 +49897,29 @@
     "unit_id": "PID_伝承ヒノカ",
     "skill_id": "SID_速さの吸収1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ヒノカ",
     "skill_id": "SID_速さの吸収2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ヒノカ",
     "skill_id": "SID_速さの吸収3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ヒノカ",
     "skill_id": "SID_速さの吸収4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ヒノカ",
@@ -50877,7 +51065,8 @@
     "unit_id": "PID_フリーズ",
     "skill_id": "SID_攻撃守備の脅嚇3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_フリーズ",
@@ -50895,7 +51084,8 @@
     "unit_id": "PID_フリーズ",
     "skill_id": "SID_凍結の封印・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_フリーズ",
@@ -50937,19 +51127,22 @@
     "unit_id": "PID_フリーズ",
     "skill_id": "SID_攻撃守備の威嚇1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_フリーズ",
     "skill_id": "SID_攻撃守備の威嚇2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_フリーズ",
     "skill_id": "SID_攻撃の威嚇1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-02-07"
   },
   {
     "unit_id": "PID_水着フリーズ",
@@ -52599,7 +52792,8 @@
     "unit_id": "PID_紋章アイク",
     "skill_id": "SID_覇克・天空・紋",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_紋章アイク",
@@ -52635,25 +52829,29 @@
     "unit_id": "PID_紋章アイク",
     "skill_id": "SID_後の先",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_紋章アイク",
     "skill_id": "SID_切り返し1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_紋章アイク",
     "skill_id": "SID_切り返し2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_紋章アイク",
     "skill_id": "SID_切り返し3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-10-06"
   },
   {
     "unit_id": "PID_紋章アイク",
@@ -52785,13 +52983,15 @@
     "unit_id": "PID_伝承アイク",
     "skill_id": "SID_魔防の大紋章1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_伝承アイク",
     "skill_id": "SID_魔防の大紋章2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_伝承アイク",
@@ -52803,7 +53003,8 @@
     "unit_id": "PID_伝承アイク",
     "skill_id": "SID_魔防の相互大紋章",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_伝承アイク",
@@ -52815,7 +53016,8 @@
     "unit_id": "PID_伝承アイク",
     "skill_id": "SID_蒼の天空・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_伝承アイク",
@@ -52857,7 +53059,8 @@
     "unit_id": "PID_伝承アイク",
     "skill_id": "SID_魔防の紋章1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2021-02-04"
   },
   {
     "unit_id": "PID_伝承アイク",
@@ -56979,7 +57182,8 @@
     "unit_id": "PID_伝承ユリア",
     "skill_id": "SID_攻撃魔防の脅嚇3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_伝承ユリア",
@@ -57033,7 +57237,8 @@
     "unit_id": "PID_伝承ユリア",
     "skill_id": "SID_光と闇と・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_伝承ユリア",
@@ -57063,19 +57268,22 @@
     "unit_id": "PID_伝承ユリア",
     "skill_id": "SID_攻撃魔防の威嚇1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_伝承ユリア",
     "skill_id": "SID_攻撃魔防の威嚇2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_伝承ユリア",
     "skill_id": "SID_魔防の威嚇1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_伝承ユリア",
@@ -64527,13 +64735,15 @@
     "unit_id": "PID_伝承リーフ",
     "skill_id": "SID_攻撃の大紋章1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_伝承リーフ",
     "skill_id": "SID_攻撃の大紋章2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_伝承リーフ",
@@ -64545,7 +64755,8 @@
     "unit_id": "PID_伝承リーフ",
     "skill_id": "SID_攻撃の相互大紋章",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_伝承リーフ",
@@ -64569,7 +64780,8 @@
     "unit_id": "PID_伝承リーフ",
     "skill_id": "SID_ノヴァの聖戦士・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_伝承リーフ",
@@ -64587,7 +64799,8 @@
     "unit_id": "PID_伝承リーフ",
     "skill_id": "SID_攻撃の紋章1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-01-10"
   },
   {
     "unit_id": "PID_伝承リーフ",
@@ -66687,7 +66900,8 @@
     "unit_id": "PID_リーヴ味方",
     "skill_id": "SID_死者の帳尻を・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_リーヴ味方",
@@ -66699,19 +66913,22 @@
     "unit_id": "PID_リーヴ味方",
     "skill_id": "SID_迅雷風烈・偶数1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_リーヴ味方",
     "skill_id": "SID_迅雷風烈・偶数2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_リーヴ味方",
     "skill_id": "SID_迅雷風烈・偶数3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-05-08"
   },
   {
     "unit_id": "PID_リーヴ味方",
@@ -67455,7 +67672,8 @@
     "unit_id": "PID_伝承リリーナ",
     "skill_id": "SID_天与の魔道・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承リリーナ",
@@ -67485,7 +67703,8 @@
     "unit_id": "PID_伝承リリーナ",
     "skill_id": "SID_攻撃魔防の混乱3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-01-09"
   },
   {
     "unit_id": "PID_伝承リリーナ",
@@ -70341,7 +70560,8 @@
     "unit_id": "PID_伝承ルキナ",
     "skill_id": "SID_未来を映す瞳・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-01-06"
   },
   {
     "unit_id": "PID_伝承ルキナ",
@@ -70383,7 +70603,8 @@
     "unit_id": "PID_伝承ルキナ",
     "skill_id": "SID_鬼神飛燕の一撃3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-01-06"
   },
   {
     "unit_id": "PID_伝承ルキナ",
@@ -72513,13 +72734,15 @@
     "unit_id": "PID_伝承リン",
     "skill_id": "SID_速さの大紋章1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承リン",
     "skill_id": "SID_速さの大紋章2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承リン",
@@ -72531,7 +72754,8 @@
     "unit_id": "PID_伝承リン",
     "skill_id": "SID_速さの相互大紋章",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承リン",
@@ -72543,7 +72767,8 @@
     "unit_id": "PID_伝承リン",
     "skill_id": "SID_サカの掟・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承リン",
@@ -72585,7 +72810,8 @@
     "unit_id": "PID_伝承リン",
     "skill_id": "SID_速さの紋章1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承リン",
@@ -76371,7 +76597,8 @@
     "unit_id": "PID_伝承マルス",
     "skill_id": "SID_封印の盾・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_伝承マルス",
@@ -76425,7 +76652,8 @@
     "unit_id": "PID_伝承マルス",
     "skill_id": "SID_光炎の紋章",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_伝承マルス",
@@ -77409,7 +77637,8 @@
     "unit_id": "PID_神階メディウス",
     "skill_id": "SID_我が復活は成…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_神階メディウス",
@@ -77475,7 +77704,8 @@
     "unit_id": "PID_神階メディウス",
     "skill_id": "SID_再移動制限・不惑",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_神階メディウス",
@@ -79695,7 +79925,8 @@
     "unit_id": "PID_伝承ミカヤ",
     "skill_id": "SID_未来を知る力・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ミカヤ",
@@ -79707,25 +79938,29 @@
     "unit_id": "PID_伝承ミカヤ",
     "skill_id": "SID_始まりの鼓動1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ミカヤ",
     "skill_id": "SID_始まりの鼓動2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ミカヤ",
     "skill_id": "SID_始まりの鼓動3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_伝承ミカヤ",
     "skill_id": "SID_始まりの鼓動4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-01-06"
   },
   {
     "unit_id": "PID_夏祭ミカヤ",
@@ -80349,19 +80584,22 @@
     "unit_id": "PID_神階ミラ",
     "skill_id": "SID_竜鱗障壁1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_神階ミラ",
     "skill_id": "SID_竜鱗障壁2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_神階ミラ",
     "skill_id": "SID_竜鱗障壁3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_神階ミラ",
@@ -80391,7 +80629,8 @@
     "unit_id": "PID_神階ミラ",
     "skill_id": "SID_ミラの歯車・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-03-06"
   },
   {
     "unit_id": "PID_神階ミラ",
@@ -80715,25 +80954,29 @@
     "unit_id": "PID_神階ルピナス",
     "skill_id": "SID_守備の封印1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_神階ルピナス",
     "skill_id": "SID_守備魔防の封印1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_神階ルピナス",
     "skill_id": "SID_守備魔防の封印2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_神階ルピナス",
     "skill_id": "SID_守備魔防の封印3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_神階ルピナス",
@@ -80835,7 +81078,8 @@
     "unit_id": "PID_神階ルピナス",
     "skill_id": "SID_しろいゆめ・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-09-06"
   },
   {
     "unit_id": "PID_春祭ルピナス",
@@ -82767,7 +83011,8 @@
     "unit_id": "PID_伝承ミルラ",
     "skill_id": "SID_闇の樹海の守…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ミルラ",
@@ -82821,25 +83066,29 @@
     "unit_id": "PID_伝承ミルラ",
     "skill_id": "SID_竜の逆鱗1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ミルラ",
     "skill_id": "SID_竜の逆鱗2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ミルラ",
     "skill_id": "SID_竜の逆鱗3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ミルラ",
     "skill_id": "SID_竜の堅鱗",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-05-07"
   },
   {
     "unit_id": "PID_伝承ミルラ",
@@ -83247,19 +83496,22 @@
     "unit_id": "PID_神階ナーガ",
     "skill_id": "SID_空からの急襲1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_神階ナーガ",
     "skill_id": "SID_空からの急襲2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_神階ナーガ",
     "skill_id": "SID_空からの急襲3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_神階ナーガ",
@@ -83277,7 +83529,8 @@
     "unit_id": "PID_神階ナーガ",
     "skill_id": "SID_神竜王の牙・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-08-08"
   },
   {
     "unit_id": "PID_神階ナーガ",
@@ -84147,25 +84400,29 @@
     "unit_id": "PID_伝承ナンナ",
     "skill_id": "SID_攻撃の波・偶数1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_伝承ナンナ",
     "skill_id": "SID_攻撃の波・偶数2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_伝承ナンナ",
     "skill_id": "SID_攻撃の波・偶数3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_伝承ナンナ",
     "skill_id": "SID_近間の攻撃の波・偶",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_伝承ナンナ",
@@ -84177,7 +84434,8 @@
     "unit_id": "PID_伝承ナンナ",
     "skill_id": "SID_ヘズルの聖戦士・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-07-07"
   },
   {
     "unit_id": "PID_伝承ナンナ",
@@ -85773,25 +86031,29 @@
     "unit_id": "PID_ネルトゥス味方",
     "skill_id": "SID_無への暗闘1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_ネルトゥス味方",
     "skill_id": "SID_無への暗闘2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_ネルトゥス味方",
     "skill_id": "SID_無への暗闘3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_ネルトゥス味方",
     "skill_id": "SID_暗獣・不屈",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_ネルトゥス味方",
@@ -85803,7 +86065,8 @@
     "unit_id": "PID_ネルトゥス味方",
     "skill_id": "SID_地に生まれ地…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_ネルトゥス味方",
@@ -87351,7 +87614,8 @@
     "unit_id": "PID_伝承ニニアン",
     "skill_id": "SID_攻撃魔防の魅了3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_伝承ニニアン",
@@ -87411,7 +87675,8 @@
     "unit_id": "PID_伝承ニニアン",
     "skill_id": "SID_尊き竜の血を…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_伝承ニニアン",
@@ -87441,19 +87706,22 @@
     "unit_id": "PID_伝承ニニアン",
     "skill_id": "SID_魔防の魅了1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_伝承ニニアン",
     "skill_id": "SID_魔防の魅了2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_伝承ニニアン",
     "skill_id": "SID_魔防の魅了3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-10-06"
   },
   {
     "unit_id": "PID_伝承ニニアン",
@@ -88641,7 +88909,8 @@
     "unit_id": "PID_ノート味方",
     "skill_id": "SID_遠反・飛燕の構え",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-07-04"
   },
   {
     "unit_id": "PID_ノート味方",
@@ -88677,7 +88946,8 @@
     "unit_id": "PID_ノート味方",
     "skill_id": "SID_双姫の月翼・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-07-04"
   },
   {
     "unit_id": "PID_ノート味方",
@@ -90717,25 +90987,29 @@
     "unit_id": "PID_オッテル味方",
     "skill_id": "SID_攻撃守備の激突1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_オッテル味方",
     "skill_id": "SID_攻撃守備の激突2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_オッテル味方",
     "skill_id": "SID_攻撃守備の激突3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_オッテル味方",
     "skill_id": "SID_攻撃守備の突破",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_オッテル味方",
@@ -90759,7 +91033,8 @@
     "unit_id": "PID_オッテル味方",
     "skill_id": "SID_凶弾・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_オッテル味方",
@@ -92493,7 +92768,8 @@
     "unit_id": "PID_神階ピアニー",
     "skill_id": "SID_魔防の十字紋章",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_神階ピアニー",
@@ -92547,7 +92823,8 @@
     "unit_id": "PID_神階ピアニー",
     "skill_id": "SID_やさしいゆめ・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_神階ピアニー",
@@ -92565,19 +92842,22 @@
     "unit_id": "PID_神階ピアニー",
     "skill_id": "SID_魔防の紋章1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_神階ピアニー",
     "skill_id": "SID_魔防の紋章2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_神階ピアニー",
     "skill_id": "SID_魔防の紋章3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_パーシバル",
@@ -93213,7 +93493,8 @@
     "unit_id": "PID_プルメリア味方",
     "skill_id": "SID_攻撃魔防の大牽制",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_プルメリア味方",
@@ -93315,7 +93596,8 @@
     "unit_id": "PID_プルメリア味方",
     "skill_id": "SID_あまいゆめ・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-11-06"
   },
   {
     "unit_id": "PID_魔器プルメリア味方",
@@ -94599,7 +94881,8 @@
     "unit_id": "PID_ラタトスク",
     "skill_id": "SID_助走・青への分断",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_ラタトスク",
@@ -94641,25 +94924,29 @@
     "unit_id": "PID_ラタトスク",
     "skill_id": "SID_癒し手の心・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_ラタトスク",
     "skill_id": "SID_助走1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_ラタトスク",
     "skill_id": "SID_助走2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_ラタトスク",
     "skill_id": "SID_助走3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-11-05"
   },
   {
     "unit_id": "PID_ラタトスク",
@@ -95223,7 +95510,8 @@
     "unit_id": "PID_レギン",
     "skill_id": "SID_恐慌の幻煙4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_レギン",
@@ -95235,7 +95523,8 @@
     "unit_id": "PID_レギン",
     "skill_id": "SID_魔弾・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_レギン",
@@ -97179,7 +97468,8 @@
     "unit_id": "PID_伝承ルフレ男",
     "skill_id": "SID_秘奥・攻魔凪",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ルフレ男",
@@ -97221,19 +97511,22 @@
     "unit_id": "PID_伝承ルフレ男",
     "skill_id": "SID_攻撃魔防の凪1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ルフレ男",
     "skill_id": "SID_攻撃魔防の凪2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ルフレ男",
     "skill_id": "SID_攻撃魔防の凪3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ルフレ男",
@@ -97281,7 +97574,8 @@
     "unit_id": "PID_伝承ルフレ男",
     "skill_id": "SID_これも策のう…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-03-05"
   },
   {
     "unit_id": "PID_伝承ルフレ男",
@@ -97833,7 +98127,8 @@
     "unit_id": "PID_伝承ルフレ女",
     "skill_id": "SID_邪竜の鱗・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承ルフレ女",
@@ -97887,19 +98182,22 @@
     "unit_id": "PID_伝承ルフレ女",
     "skill_id": "SID_速さ魔防の牽制1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承ルフレ女",
     "skill_id": "SID_速さ魔防の牽制2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_伝承ルフレ女",
     "skill_id": "SID_速さ魔防の牽制3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-07-06"
   },
   {
     "unit_id": "PID_冬祭ルフレ男",
@@ -99195,7 +99493,8 @@
     "unit_id": "PID_伝承ロイ",
     "skill_id": "SID_人の可能性を！・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-07-05"
   },
   {
     "unit_id": "PID_伝承ロイ",
@@ -99231,19 +99530,22 @@
     "unit_id": "PID_伝承ロイ",
     "skill_id": "SID_回避・怒り1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2022-07-05"
   },
   {
     "unit_id": "PID_伝承ロイ",
     "skill_id": "SID_回避・怒り2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2022-07-05"
   },
   {
     "unit_id": "PID_伝承ロイ",
     "skill_id": "SID_回避・怒り3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-07-05"
   },
   {
     "unit_id": "PID_伝承ロイ",
@@ -100077,19 +100379,22 @@
     "unit_id": "PID_伝承リョウマ",
     "skill_id": "SID_攻撃速さの牽制1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_伝承リョウマ",
     "skill_id": "SID_攻撃速さの牽制2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_伝承リョウマ",
     "skill_id": "SID_攻撃速さの牽制3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_伝承リョウマ",
@@ -100101,7 +100406,8 @@
     "unit_id": "PID_伝承リョウマ",
     "skill_id": "SID_武士道・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-05-06"
   },
   {
     "unit_id": "PID_伝承リョウマ",
@@ -102525,13 +102831,15 @@
     "unit_id": "PID_セイズ",
     "skill_id": "SID_守備魔防の封印1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_セイズ",
     "skill_id": "SID_守備魔防の封印2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_セイズ",
@@ -102549,7 +102857,8 @@
     "unit_id": "PID_セイズ",
     "skill_id": "SID_守備魔防の枷",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_セイズ",
@@ -102567,7 +102876,8 @@
     "unit_id": "PID_セイズ",
     "skill_id": "SID_共に未来を見…・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-01-05"
   },
   {
     "unit_id": "PID_セイズ",
@@ -102801,25 +103111,29 @@
     "unit_id": "PID_神階セイロス",
     "skill_id": "SID_攻撃魔防の竜眼1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_神階セイロス",
     "skill_id": "SID_攻撃魔防の竜眼2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_神階セイロス",
     "skill_id": "SID_攻撃魔防の竜眼3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_神階セイロス",
     "skill_id": "SID_攻撃魔防の竜眼4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_神階セイロス",
@@ -102909,7 +103223,8 @@
     "unit_id": "PID_神階セイロス",
     "skill_id": "SID_光輝く翼・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-03-06"
   },
   {
     "unit_id": "PID_愛の祭セライナ",
@@ -103473,7 +103788,8 @@
     "unit_id": "PID_伝承セリス",
     "skill_id": "SID_遠反・鬼神の構え",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_伝承セリス",
@@ -103509,7 +103825,8 @@
     "unit_id": "PID_伝承セリス",
     "skill_id": "SID_最後の聖戦・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-08-07"
   },
   {
     "unit_id": "PID_伝承セリス",
@@ -106353,19 +106670,22 @@
     "unit_id": "PID_伝承シェズ女",
     "skill_id": "SID_速さ守備封じ1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_伝承シェズ女",
     "skill_id": "SID_速さ守備封じ2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_伝承シェズ女",
     "skill_id": "SID_速さ守備封じ3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_伝承シェズ女",
@@ -106389,7 +106709,8 @@
     "unit_id": "PID_伝承シェズ女",
     "skill_id": "SID_連閃・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-11-05"
   },
   {
     "unit_id": "PID_冬祭シェズ女",
@@ -107331,7 +107652,8 @@
     "unit_id": "PID_伝承シグルド",
     "skill_id": "SID_グランベルの…・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承シグルド",
@@ -107343,25 +107665,29 @@
     "unit_id": "PID_伝承シグルド",
     "skill_id": "SID_守備封じ1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承シグルド",
     "skill_id": "SID_守備封じ2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承シグルド",
     "skill_id": "SID_守備封じ3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承シグルド",
     "skill_id": "SID_守備封じ4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-05-07"
   },
   {
     "unit_id": "PID_伝承シグルド",
@@ -110229,19 +110555,22 @@
     "unit_id": "PID_神階ソティス",
     "skill_id": "SID_見切り・反撃不可1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_神階ソティス",
     "skill_id": "SID_見切り・反撃不可2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_神階ソティス",
     "skill_id": "SID_見切り・反撃不可3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_神階ソティス",
@@ -110253,7 +110582,8 @@
     "unit_id": "PID_神階ソティス",
     "skill_id": "SID_天狼・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-09-06"
   },
   {
     "unit_id": "PID_神階ソティス",
@@ -114309,25 +114639,29 @@
     "unit_id": "PID_トール味方",
     "skill_id": "SID_警戒姿勢1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_トール味方",
     "skill_id": "SID_警戒姿勢2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_トール味方",
     "skill_id": "SID_警戒姿勢3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_トール味方",
     "skill_id": "SID_警戒姿勢4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_トール味方",
@@ -114363,31 +114697,36 @@
     "unit_id": "PID_トール味方",
     "skill_id": "SID_神槌大地を穿つ・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-11-05"
   },
   {
     "unit_id": "PID_スラシル味方",
     "skill_id": "SID_攻撃速さの万全1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_スラシル味方",
     "skill_id": "SID_攻撃速さの万全2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_スラシル味方",
     "skill_id": "SID_攻撃速さの万全3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_スラシル味方",
     "skill_id": "SID_攻撃速さの万全4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_スラシル味方",
@@ -114435,7 +114774,8 @@
     "unit_id": "PID_スラシル味方",
     "skill_id": "SID_死んでほしいの・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2023-02-06"
   },
   {
     "unit_id": "PID_スラシル味方",
@@ -115545,19 +115885,22 @@
     "unit_id": "PID_伝承チキ",
     "skill_id": "SID_正面隊形・自己1",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_伝承チキ",
     "skill_id": "SID_正面隊形・自己2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_伝承チキ",
     "skill_id": "SID_正面隊形・自己3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_伝承チキ",
@@ -115569,7 +115912,8 @@
     "unit_id": "PID_伝承チキ",
     "skill_id": "SID_みんなと一緒に・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2021-11-04"
   },
   {
     "unit_id": "PID_チキ覚醒",
@@ -116751,19 +117095,22 @@
     "unit_id": "PID_スカビオサ味方",
     "skill_id": "SID_業火疾風の舞い1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_スカビオサ味方",
     "skill_id": "SID_業火疾風の舞い2",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_スカビオサ味方",
     "skill_id": "SID_業火疾風の舞い3",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_スカビオサ味方",
@@ -116781,13 +117128,15 @@
     "unit_id": "PID_スカビオサ味方",
     "skill_id": "SID_こわいゆめ・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_スカビオサ味方",
     "skill_id": "SID_疾風の舞い1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2024-02-06"
   },
   {
     "unit_id": "PID_スカビオサ味方",
@@ -117207,25 +117556,29 @@
     "unit_id": "PID_神階ウル",
     "skill_id": "SID_攻撃速さの信義1",
     "default": 0,
-    "unlock": 1
+    "unlock": 1,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_神階ウル",
     "skill_id": "SID_攻撃速さの信義2",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_神階ウル",
     "skill_id": "SID_攻撃速さの信義3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_神階ウル",
     "skill_id": "SID_攻撃速さの信義4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_神階ウル",
@@ -117321,7 +117674,8 @@
     "unit_id": "PID_神階ウル",
     "skill_id": "SID_ユングヴィの祖・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2024-08-06"
   },
   {
     "unit_id": "PID_闇ウルスラ",
@@ -118995,7 +119349,8 @@
     "unit_id": "PID_ヴェロニカ2味方",
     "skill_id": "SID_閉界・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-09-04"
   },
   {
     "unit_id": "PID_ヴェロニカ2味方",
@@ -119055,7 +119410,8 @@
     "unit_id": "PID_ヴェロニカ2味方",
     "skill_id": "SID_共鳴・速魔遠影",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-09-04"
   },
   {
     "unit_id": "PID_ヴェロニカ2味方",
@@ -119409,7 +119765,8 @@
     "unit_id": "PID_神階ヴェイル",
     "skill_id": "SID_攻撃魔防の疑惧",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_神階ヴェイル",
@@ -119433,7 +119790,8 @@
     "unit_id": "PID_神階ヴェイル",
     "skill_id": "SID_邪竜の救済・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_神階ヴェイル",
@@ -119451,19 +119809,22 @@
     "unit_id": "PID_神階ヴェイル",
     "skill_id": "SID_魔防の混乱1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_神階ヴェイル",
     "skill_id": "SID_魔防の混乱2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_神階ヴェイル",
     "skill_id": "SID_魔防の混乱3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2026-09-08"
   },
   {
     "unit_id": "PID_神階ヴェイル",
@@ -120741,25 +121102,29 @@
     "unit_id": "PID_伝承マークス",
     "skill_id": "SID_攻撃速さの激突1",
     "default": 0,
-    "unlock": 2
+    "unlock": 2,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_伝承マークス",
     "skill_id": "SID_攻撃速さの激突2",
     "default": 0,
-    "unlock": 3
+    "unlock": 3,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_伝承マークス",
     "skill_id": "SID_攻撃速さの激突3",
     "default": 0,
-    "unlock": 4
+    "unlock": 4,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_伝承マークス",
     "skill_id": "SID_攻撃速さの突破",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_伝承マークス",
@@ -120789,7 +121154,8 @@
     "unit_id": "PID_伝承マークス",
     "skill_id": "SID_騎士道・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2025-02-06"
   },
   {
     "unit_id": "PID_伝承マークス",
@@ -122421,7 +122787,8 @@
     "unit_id": "PID_神階ユンヌ",
     "skill_id": "SID_攻撃魔防の連帯4",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_神階ユンヌ",
@@ -122439,7 +122806,8 @@
     "unit_id": "PID_神階ユンヌ",
     "skill_id": "SID_我が名は混沌・神",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2022-11-07"
   },
   {
     "unit_id": "PID_神階ユンヌ",
@@ -122685,13 +123053,15 @@
     "unit_id": "PID_伝承ユーリス",
     "skill_id": "SID_攻撃速さの呪刃",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_伝承ユーリス",
     "skill_id": "SID_ドローミの鎖環・承",
     "default": 0,
-    "unlock": 5
+    "unlock": 5,
+    "addition_date": "2026-02-04"
   },
   {
     "unit_id": "PID_伝承ユーリス",

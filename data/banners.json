@@ -27137,5 +27137,32 @@
       "PID_魔器プルメリア味方",
       "PID_魔器ルキナ"
     ]
+  },
+  {
+    "name": "New Heroes Return (Dec 2026)",
+    "fandom_id": "New_Heroes_Return_%28Dec_2026%29",
+    "start_time": "2026-12-02 07:00:00",
+    "end_time": "2026-12-16 06:59:59",
+    "unit_ids": [
+      "PID_お供ルーテ",
+      "PID_つながりニニアン",
+      "PID_双界総選挙ヘクトル",
+      "PID_双界総選挙ミカヤ",
+      "PID_双界総選挙リン",
+      "PID_比翼シグルド2",
+      "PID_響心ラケシス",
+      "PID_魔器セネリオ"
+    ]
+  },
+  {
+    "name": "Focus: Heroes with Rein Skills (Dec 2026)",
+    "fandom_id": "Focus%3A_Heroes_with_Rein_Skills_%28Dec_2026%29",
+    "start_time": "2026-12-04 07:00:00",
+    "end_time": "2026-12-09 06:59:59",
+    "unit_ids": [
+      "PID_イリアアクア",
+      "PID_ムルヴァ",
+      "PID_闇アイビー"
+    ]
   }
 ]
