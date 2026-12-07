@@ -38505,6 +38505,7 @@
     "origin": "140000500200",
     "book": 7,
     "max_df": 20,
+    "is_tt": true,
     "is_special": true,
     "release_date": "2023-10-05",
     "version": "7.10",
