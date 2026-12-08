@@ -118718,7 +118718,11 @@
           "Flying"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "can_not_use": [
+          "Colorless Staff"
+        ]
+      }
     },
     "release_date": "2026-12-08",
     "version": "11.0",
@@ -131730,7 +131734,9 @@
       "moves": {
         "none": true
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "upgrade_ids": [
       "SSID_第113迷宮の覇者2"
@@ -131748,7 +131754,9 @@
       "moves": {
         "none": true
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "upgrade_ids": [
       "SSID_第113迷宮の覇者3"
@@ -131769,7 +131777,9 @@
       "moves": {
         "none": true
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "downgrade_ids": [
       "SSID_第113迷宮の覇者2"
