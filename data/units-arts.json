@@ -961,6 +961,13 @@
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Bruno_Masked_Reveler_BtlFace_D.webp/revision/latest?cb=20221216044406"
   },
   {
+    "id": "PID_バッカニア",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4b/Buccar_Demon_Bear_Face.webp/revision/latest?cb=20261207163420",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ad/Buccar_Demon_Bear_BtlFace.webp/revision/latest?cb=20261207163356",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/30/Buccar_Demon_Bear_BtlFace_C.webp/revision/latest?cb=20261207163410",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/37/Buccar_Demon_Bear_BtlFace_D.webp/revision/latest?cb=20261207163416"
+  },
+  {
     "id": "PID_総選挙ベレト",
     "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/ca/Byleth_Anchor_of_Hope_Face.webp/revision/latest?cb=20250815053638",
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/ed/Byleth_Anchor_of_Hope_BtlFace.webp/revision/latest?cb=20250815053614",
@@ -6470,7 +6477,11 @@
     "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Marianne_Serene_Adherent_Face.webp/revision/latest?cb=20210817061619",
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/76/Marianne_Serene_Adherent_BtlFace.webp/revision/latest?cb=20210817061546",
     "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0e/Marianne_Serene_Adherent_BtlFace_C.webp/revision/latest?cb=20210817061602",
-    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Marianne_Serene_Adherent_BtlFace_D.webp/revision/latest?cb=20210817061611"
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Marianne_Serene_Adherent_BtlFace_D.webp/revision/latest?cb=20210817061611",
+    "art_resp_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/aa/Marianne_Serene_Adherent_Resplendent_Face.webp/revision/latest?cb=20261207163346",
+    "art_resp_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e3/Marianne_Serene_Adherent_Resplendent_BtlFace.webp/revision/latest?cb=20261207163308",
+    "art_resp_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b4/Marianne_Serene_Adherent_Resplendent_BtlFace_C.webp/revision/latest?cb=20261207163330",
+    "art_resp_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2f/Marianne_Serene_Adherent_Resplendent_BtlFace_D.webp/revision/latest?cb=20261207163343"
   },
   {
     "id": "PID_マリアベル",
@@ -7047,6 +7058,13 @@
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3b/Mozu_Tragic_Start_BtlFace.webp/revision/latest?cb=20240415042829",
     "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b1/Mozu_Tragic_Start_BtlFace_C.webp/revision/latest?cb=20240415042844",
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Mozu_Tragic_Start_BtlFace_D.webp/revision/latest?cb=20240415042849"
+  },
+  {
+    "id": "PID_ムウ",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Mu_Young_Seeker_Face.webp/revision/latest?cb=20261207163531",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/53/Mu_Young_Seeker_BtlFace.webp/revision/latest?cb=20261207163509",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/8/80/Mu_Young_Seeker_BtlFace_C.webp/revision/latest?cb=20261207163524",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3b/Mu_Young_Seeker_BtlFace_D.webp/revision/latest?cb=20261207163526"
   },
   {
     "id": "PID_闇ムワリム",
@@ -7760,6 +7778,13 @@
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f4/Olwen_Righteous_Knight_BtlFace.webp/revision/latest?cb=20190920214232",
     "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a9/Olwen_Righteous_Knight_BtlFace_C.webp/revision/latest?cb=20190920214238",
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b4/Olwen_Righteous_Knight_BtlFace_D.webp/revision/latest?cb=20190920214243"
+  },
+  {
+    "id": "PID_響心オリンピア",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Olympia_Bluest_of_Roses_Face.webp/revision/latest?cb=20261207163607",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2f/Olympia_Bluest_of_Roses_BtlFace.webp/revision/latest?cb=20261207163542",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/6/63/Olympia_Bluest_of_Roses_BtlFace_C.webp/revision/latest?cb=20261207163557",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/ea/Olympia_Bluest_of_Roses_BtlFace_D.webp/revision/latest?cb=20261207163601"
   },
   {
     "id": "PID_オフェリア",
@@ -9376,6 +9401,13 @@
     "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d4/Sirius_Mysterious_Knight_BtlFace_D.webp/revision/latest?cb=20190920230217"
   },
   {
+    "id": "PID_魔器シロッコ",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/22/Sirocco_The_Fiery_Wind_Face.webp/revision/latest?cb=20261207163458",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/00/Sirocco_The_Fiery_Wind_BtlFace.webp/revision/latest?cb=20261207163434",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c3/Sirocco_The_Fiery_Wind_BtlFace_C.webp/revision/latest?cb=20261207163449",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/6/69/Sirocco_The_Fiery_Wind_BtlFace_D.webp/revision/latest?cb=20261207163452"
+  },
+  {
     "id": "PID_ハロスクリミル",
     "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/48/Skrimir_Echoing_Howl_Face.webp/revision/latest?cb=20251006042002",
     "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/39/Skrimir_Echoing_Howl_BtlFace.webp/revision/latest?cb=20251006041937",
@@ -10307,6 +10339,13 @@
     "art_resp_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/00/Veronica_Brave_Princess_Resplendent_BtlFace.webp/revision/latest?cb=20240119043216",
     "art_resp_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4c/Veronica_Brave_Princess_Resplendent_BtlFace_C.webp/revision/latest?cb=20240119043231",
     "art_resp_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d1/Veronica_Brave_Princess_Resplendent_BtlFace_D.webp/revision/latest?cb=20240119043237"
+  },
+  {
+    "id": "PID_救世ヴェロニカ",
+    "art_a": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Veronica_Closing_Miracle_Face.webp/revision/latest?cb=20261207162526",
+    "art_b": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9a/Veronica_Closing_Miracle_BtlFace.webp/revision/latest?cb=20261207162854",
+    "art_c": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d0/Veronica_Closing_Miracle_BtlFace_C.webp/revision/latest?cb=20261207162908",
+    "art_d": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e8/Veronica_Closing_Miracle_BtlFace_D.webp/revision/latest?cb=20261207162913"
   },
   {
     "id": "PID_双界ヴェロニカ",

@@ -3755,6 +3755,32 @@
     "skills_max_sp": 2550
   },
   {
+    "id": "PID_バッカニア",
+    "fandom_id": "Buccar%3A_Demon_Bear",
+    "name": "Buccar",
+    "title": "Demon Bear",
+    "full_name": "Buccar: Demon Bear",
+    "abbreviated_name": "Buccar",
+    "gender": "M",
+    "move_type": "Infantry",
+    "weapon_type": "Green Axe",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1442,
+    "origin": "160000500200",
+    "book": 10,
+    "max_df": 5,
+    "is_ghb": true,
+    "release_date": "2026-12-09",
+    "version": "11.0",
+    "guide_id": "16005002001442-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/8/89/Buccar_Demon_Bear_Face_FC.webp/revision/latest?cb=20261207163426",
+    "bst": 209,
+    "max_score": 772,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_総選挙ベレト",
     "fandom_id": "Byleth%3A_Anchor_of_Hope",
     "name": "Byleth",
@@ -24901,6 +24927,7 @@
     "origin": "120000400600",
     "book": 5,
     "max_df": 30,
+    "has_respl": true,
     "is_brave": true,
     "is_generic_pool": true,
     "release_date": "2021-08-17",
@@ -24908,6 +24935,7 @@
     "version": "5.8",
     "game8_id": "339575",
     "guide_id": "12004006000697-2",
+    "fehpass_id": "00004006000697",
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/51/Marianne_Serene_Adherent_Face_FC.webp/revision/latest?cb=20210817061621",
     "bst": 171,
     "max_score": 760,
@@ -25517,8 +25545,8 @@
     "guide_id": "01004010000879-2",
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/34/Matthis_Brother_to_Lena_Face_FC.webp/revision/latest?cb=20221118055159",
     "bst": 179,
-    "max_score": 758,
-    "skills_max_sp": 2550
+    "max_score": 760,
+    "skills_max_sp": 2600
   },
   {
     "id": "PID_モーヴ",
@@ -27091,6 +27119,31 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/6/6b/Mozu_Tragic_Start_Face_FC.webp/revision/latest?cb=20240415042859",
     "bst": 198,
     "max_score": 768,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_ムウ",
+    "fandom_id": "Mu%3A_Young_Seeker",
+    "name": "Mu",
+    "title": "Young Seeker",
+    "full_name": "Mu: Young Seeker",
+    "abbreviated_name": "Mu",
+    "gender": "F",
+    "move_type": "Infantry",
+    "weapon_type": "Green Axe",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1441,
+    "origin": "160000500500",
+    "book": 10,
+    "max_df": 5,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "guide_id": "16005005001441-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/df/Mu_Young_Seeker_Face_FC.webp/revision/latest?cb=20261207163536",
+    "bst": 214,
+    "max_score": 774,
     "skills_max_sp": 2600
   },
   {
@@ -29806,6 +29859,32 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a3/Olwen_Righteous_Knight_Face_FC.webp/revision/latest?cb=20190920214221",
     "bst": 145,
     "max_score": 760,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_響心オリンピア",
+    "fandom_id": "Olympia%3A_Bluest_of_Roses",
+    "name": "Olympia",
+    "title": "Bluest of Roses",
+    "full_name": "Olympia: Bluest of Roses",
+    "abbreviated_name": "At!Olympia",
+    "gender": "F",
+    "move_type": "Infantry",
+    "weapon_type": "Colorless Tome",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1439,
+    "origin": "160000500400",
+    "book": 10,
+    "max_df": 5,
+    "is_attuned": true,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "guide_id": "16005004001439-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/98/Olympia_Bluest_of_Roses_Face_FC.webp/revision/latest?cb=20261207163611",
+    "bst": 199,
+    "max_score": 768,
     "skills_max_sp": 2600
   },
   {
@@ -35937,6 +36016,32 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_魔器シロッコ",
+    "fandom_id": "Sirocco%3A_The_Fiery_Wind",
+    "name": "Sirocco",
+    "title": "The Fiery Wind",
+    "full_name": "Sirocco: The Fiery Wind",
+    "abbreviated_name": "R!Sirocco",
+    "gender": "M",
+    "move_type": "Infantry",
+    "weapon_type": "Blue Tome",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1440,
+    "origin": "160000500300",
+    "book": 10,
+    "max_df": 5,
+    "is_rearmed": true,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "guide_id": "16005003001440-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/26/Sirocco_The_Fiery_Wind_Face_FC.webp/revision/latest?cb=20261207163501",
+    "bst": 199,
+    "max_score": 766,
+    "skills_max_sp": 2550
+  },
+  {
     "id": "PID_ハロスクリミル",
     "fandom_id": "Skrimir%3A_Echoing_Howl",
     "name": "Skrimir",
@@ -39449,6 +39554,35 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3e/Veronica_Brave_Princess_Face_FC.webp/revision/latest?cb=20190920220312",
     "bst": 144,
     "max_score": 760,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_救世ヴェロニカ",
+    "fandom_id": "Veronica%3A_Closing_Miracle",
+    "name": "Veronica",
+    "title": "Closing Miracle",
+    "full_name": "Veronica: Closing Miracle",
+    "abbreviated_name": "C!Veronica",
+    "gender": "F",
+    "move_type": "Cavalry",
+    "weapon_type": "Blue Tome",
+    "games": [
+      "Fire Emblem Heroes"
+    ],
+    "id_int": 1438,
+    "origin": "000000100500",
+    "book": 10,
+    "max_df": 5,
+    "is_chosen": true,
+    "element": "Wind",
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "guide_id": "00001005001438-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/6/6a/Veronica_Closing_Miracle_Face_FC.webp/revision/latest?cb=20261207162948",
+    "image_url_for_icon_chosen": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/05/Chosen_Effect_Wind.png/revision/latest?cb=20260330031116",
+    "bst": 190,
+    "clash_score": 225,
+    "max_score": 778,
     "skills_max_sp": 2600
   },
   {

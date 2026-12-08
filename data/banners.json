@@ -13896,6 +13896,10 @@
       {
         "start_time": "2026-02-15 07:00:00",
         "end_time": "2026-02-22 06:59:59"
+      },
+      {
+        "start_time": "2026-12-13 07:00:00",
+        "end_time": "2026-12-20 06:59:59"
       }
     ],
     "unit_ids": [
@@ -21029,6 +21033,10 @@
       {
         "start_time": "2025-10-26 07:00:00",
         "end_time": "2025-11-02 06:59:59"
+      },
+      {
+        "start_time": "2026-12-13 07:00:00",
+        "end_time": "2026-12-20 06:59:59"
       }
     ],
     "unit_ids": [
@@ -25215,6 +25223,12 @@
     "fandom_id": "Focus%3A_Legendary_Revival_6",
     "start_time": "2026-03-08 07:00:00",
     "end_time": "2026-04-12 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-13 07:00:00",
+        "end_time": "2027-01-10 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_伝承ユリア",
       "PID_伝承リーフ",
@@ -27163,6 +27177,52 @@
       "PID_イリアアクア",
       "PID_ムルヴァ",
       "PID_闇アイビー"
+    ]
+  },
+  {
+    "name": "New Heroes: Chosen Veronica, Att. & Rea. Heroes",
+    "fandom_id": "New_Heroes%3A_Chosen_Veronica%2C_Att._%26_Rea._Heroes",
+    "start_time": "2026-12-08 07:00:00",
+    "end_time": "2026-12-25 06:59:59",
+    "unit_ids": [
+      "PID_ムウ",
+      "PID_救世ヴェロニカ",
+      "PID_響心オリンピア",
+      "PID_魔器シロッコ"
+    ]
+  },
+  {
+    "name": "Focus: New Power (Dec 2026)",
+    "fandom_id": "Focus%3A_New_Power_%28Dec_2026%29",
+    "start_time": "2026-12-09 07:00:00",
+    "end_time": "2026-12-24 06:59:59",
+    "unit_ids": [
+      "PID_アウグスト",
+      "PID_グスタフ味方",
+      "PID_水着フロージ",
+      "PID_開花イシュタル"
+    ]
+  },
+  {
+    "name": "Focus: Mythic Revival 6",
+    "fandom_id": "Focus%3A_Mythic_Revival_6",
+    "start_time": "2026-12-13 07:00:00",
+    "end_time": "2027-01-10 06:59:59",
+    "unit_ids": [
+      "PID_フレイヤ味方",
+      "PID_レギン",
+      "PID_神階ミラ"
+    ]
+  },
+  {
+    "name": "Focus: Weekly Revival 138",
+    "fandom_id": "Focus%3A_Weekly_Revival_138",
+    "start_time": "2026-12-13 07:00:00",
+    "end_time": "2026-12-20 06:59:59",
+    "unit_ids": [
+      "PID_スカビオサ2",
+      "PID_響心アクア",
+      "PID_魔器オルテンシア"
     ]
   }
 ]

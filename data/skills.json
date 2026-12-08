@@ -2503,6 +2503,7 @@
     "release_date": "2019-04-10",
     "version": "3.4",
     "upgrade_ids": [
+      "SID_食の連鎖の顎",
       "SID_魔器・紋章石",
       "SID_黒き鷲の鉤爪",
       "SID_毒の葬り手の牙",
@@ -5892,6 +5893,36 @@
     },
     "release_date": "2025-10-17",
     "version": "9.10",
+    "downgrade_ids": [
+      "SID_トロン",
+      "SID_シャイン"
+    ]
+  },
+  {
+    "id": "SID_魔器・銀雹の書",
+    "fandom_id": "Arcane_Silverhail",
+    "name": "Arcane Silverhail",
+    "category": "weapon",
+    "weapon_type": "Blue Tome",
+    "is_arcane": true,
+    "sp": 300,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 350,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "Blue Tome"
+        ]
+      }
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_トロン",
       "SID_シャイン"
@@ -10891,7 +10922,8 @@
     "upgrade_ids": [
       "SID_攻撃魔防の詠唱",
       "SID_攻撃魔防の絆4",
-      "SID_攻撃魔防の連帯4"
+      "SID_攻撃魔防の連帯4",
+      "SID_攻撃魔防の吟詠"
     ],
     "downgrade_ids": [
       "SID_攻撃魔防の絆2"
@@ -12617,6 +12649,31 @@
     "downgrade_ids": [
       "SID_攻撃の混乱3",
       "SID_魔防の混乱3"
+    ]
+  },
+  {
+    "id": "SID_攻撃魔防の吟詠",
+    "fandom_id": "Atk_Res_Verse",
+    "name": "Atk/Res Verse",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/47/Atk_Res_Verse.png/revision/latest?cb=20261208011332",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome",
+          "Colorless Staff"
+        ]
+      }
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_攻撃魔防の絆3"
     ]
   },
   {
@@ -14972,6 +15029,7 @@
       "SID_アトラース＋",
       "SID_美味しい焼き菓子",
       "SID_滅びの冬",
+      "SID_碧き薔薇のビウエラ",
       "SID_聖光スターライト",
       "SID_物陰からのバトン",
       "SID_開神と閉神の祭器",
@@ -20887,6 +20945,23 @@
     ]
   },
   {
+    "id": "SID_碧き薔薇のビウエラ",
+    "fandom_id": "Bluest_Vihuela",
+    "name": "Bluest Vihuela",
+    "category": "weapon",
+    "weapon_type": "Colorless Tome",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_アトラース"
+    ]
+  },
+  {
     "id": "SID_攻撃隊形1",
     "game8_id": "266357",
     "fandom_id": "Bold_Fighter",
@@ -26517,6 +26592,39 @@
     ]
   },
   {
+    "id": "SID_妹思いの兄の槍",
+    "fandom_id": "Caring_Lance",
+    "name": "Caring Lance",
+    "category": "weapon",
+    "weapon_type": "Blue Lance",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 1,
+    "might": 16,
+    "has_refine": true,
+    "refines_max_sp": 400,
+    "release_date": "2022-11-19",
+    "version": "6.11"
+  },
+  {
+    "id": "SID_妹思いの兄の槍_一",
+    "base_id": "SID_妹思いの兄の槍",
+    "fandom_id": "Caring_Lance",
+    "name": "Caring Lance",
+    "category": "weapon",
+    "weapon_type": "Blue Lance",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f1/Caring_Lance_W.png/revision/latest?cb=20261208011518",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 1,
+    "might": 16,
+    "refine_kind": "skill1",
+    "release_date": "2022-11-19",
+    "version": "6.11"
+  },
+  {
     "id": "SID_慈愛の王女の魔力",
     "game8_id": "459763",
     "fandom_id": "Caring_Magic",
@@ -28262,6 +28370,24 @@
     ]
   },
   {
+    "id": "SID_閉ざせし救世の書",
+    "fandom_id": "Chosen_Tome",
+    "name": "Chosen Tome",
+    "category": "weapon",
+    "weapon_type": "Blue Tome",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_トロン",
+      "SID_シャイン"
+    ]
+  },
+  {
     "id": "SID_聖神と暗黒神の冠",
     "game8_id": "387452",
     "fandom_id": "Circlet_of_Balance",
@@ -29210,6 +29336,18 @@
     "downgrade_ids": [
       "SID_銀の暗器"
     ]
+  },
+  {
+    "id": "SID_負けず嫌い",
+    "fandom_id": "Competitive_Zeal",
+    "name": "Competitive Zeal",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/31/Competitive_Zeal.png/revision/latest?cb=20261208011342",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "release_date": "2026-12-08",
+    "version": "11.0"
   },
   {
     "id": "SID_戦友との絆の斧",
@@ -36956,6 +37094,26 @@
     "version": "6.5"
   },
   {
+    "id": "SID_響・魔の神髄・枷",
+    "fandom_id": "Demonic_Echo",
+    "name": "Demonic Echo",
+    "category": "passivex",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b2/Demonic_Echo.png/revision/latest?cb=20261208011425",
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome"
+        ]
+      }
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0"
+  },
+  {
     "id": "SID_魔の神髄・不屈",
     "game8_id": "598799",
     "fandom_id": "Demonic_Force",
@@ -37655,11 +37813,31 @@
     "tier": 2,
     "range": 2,
     "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 400,
     "release_date": "2022-03-18",
     "version": "6.3",
     "downgrade_ids": [
       "SID_アサルト"
     ]
+  },
+  {
+    "id": "SID_軍師の諫言の杖_一",
+    "base_id": "SID_軍師の諫言の杖",
+    "game8_id": "371677",
+    "fandom_id": "Diplomacy_Staff",
+    "name": "Diplomacy Staff",
+    "category": "weapon",
+    "weapon_type": "Colorless Staff",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/76/Diplomacy_Staff_W.png/revision/latest?cb=20261208011507",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 2,
+    "might": 14,
+    "refine_kind": "skill1",
+    "release_date": "2022-03-18",
+    "version": "6.3"
   },
   {
     "id": "SID_ダイムサンダ",
@@ -37876,6 +38054,23 @@
     "version": "9.9",
     "downgrade_ids": [
       "SID_不和の弓"
+    ]
+  },
+  {
+    "id": "SID_男装の闘士の斧",
+    "fandom_id": "Disguise_Axe",
+    "name": "Disguise Axe",
+    "category": "weapon",
+    "weapon_type": "Green Axe",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 16,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_銀の斧"
     ]
   },
   {
@@ -43408,6 +43603,21 @@
     ]
   },
   {
+    "id": "SID_正真・閉界",
+    "fandom_id": "Entombment",
+    "name": "Entombment",
+    "category": "special",
+    "is_prf": true,
+    "sp": 500,
+    "tier": 3,
+    "cd": 5,
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_血讐"
+    ]
+  },
+  {
     "id": "SID_あなたとのつながり",
     "game8_id": "558471",
     "fandom_id": "Entwined_Onrush",
@@ -44418,6 +44628,7 @@
       "SID_迅雷風烈・無極",
       "SID_迅雷風烈・追撃鼓動",
       "SID_迅雷風烈・初撃鼓動",
+      "SID_霹靂閃電・追撃鼓動",
       "SID_霹靂閃電・鬼没"
     ],
     "downgrade_ids": [
@@ -45444,7 +45655,8 @@
     "release_date": "2021-02-05",
     "version": "5.2",
     "upgrade_ids": [
-      "SID_不治の幻煙4"
+      "SID_不治の幻煙4",
+      "SID_真奮激・不治の幻煙"
     ],
     "downgrade_ids": [
       "SID_不治の幻煙2"
@@ -59118,11 +59330,31 @@
     "tier": 4,
     "range": 1,
     "might": 16,
+    "has_refine": true,
+    "refines_max_sp": 400,
     "release_date": "2022-05-10",
     "version": "6.5",
     "downgrade_ids": [
       "SID_銀の斧"
     ]
+  },
+  {
+    "id": "SID_死斧グリトニル_一",
+    "base_id": "SID_死斧グリトニル",
+    "game8_id": "376968",
+    "fandom_id": "Headsman_Glitnir",
+    "name": "Headsman Glitnir",
+    "category": "weapon",
+    "weapon_type": "Green Axe",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b8/Headsman_Glitnir_W.png/revision/latest?cb=20261208011456",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 1,
+    "might": 16,
+    "refine_kind": "skill1",
+    "release_date": "2022-05-10",
+    "version": "6.5"
   },
   {
     "id": "SID_ライブ",
@@ -60307,6 +60539,32 @@
     "version": "9.9",
     "downgrade_ids": [
       "SID_魔刃の槍"
+    ]
+  },
+  {
+    "id": "SID_魔刃使い・追撃鼓動",
+    "fandom_id": "Hexblade_Pulse_F",
+    "name": "Hexblade Pulse F",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7c/Hexblade_Pulse_F.png/revision/latest?cb=20261208011353",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry"
+        ]
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome"
+        ]
+      }
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_歩行の魔刃3"
     ]
   },
   {
@@ -64246,6 +64504,9 @@
     },
     "release_date": "2019-08-07",
     "version": "3.8",
+    "upgrade_ids": [
+      "SID_魔刃使い・追撃鼓動"
+    ],
     "downgrade_ids": [
       "SID_歩行の魔刃2"
     ]
@@ -78729,6 +78990,7 @@
       "SID_迅雷風烈・無極",
       "SID_迅雷風烈・追撃鼓動",
       "SID_迅雷風烈・初撃鼓動",
+      "SID_霹靂閃電・追撃鼓動",
       "SID_霹靂閃電・鬼没"
     ],
     "downgrade_ids": [
@@ -87066,11 +87328,31 @@
     "tier": 4,
     "range": 1,
     "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 400,
     "release_date": "2021-07-07",
     "version": "5.7",
     "downgrade_ids": [
       "SID_成獣の化身・騎馬"
     ]
+  },
+  {
+    "id": "SID_夏夜の夢の角_一",
+    "base_id": "SID_夏夜の夢の角",
+    "game8_id": "336707",
+    "fandom_id": "Raydream_Horn",
+    "name": "Raydream Horn",
+    "category": "weapon",
+    "weapon_type": "All Beast",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Raydream_Horn_W.png/revision/latest?cb=20261208011435",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 1,
+    "might": 14,
+    "refine_kind": "skill1",
+    "release_date": "2021-07-07",
+    "version": "5.7"
   },
   {
     "id": "SID_断絶のブレス",
@@ -88811,6 +89093,7 @@
     "version": "1.0",
     "upgrade_ids": [
       "SID_閉界",
+      "SID_正真・閉界",
       "SID_真・閉界",
       "SID_光は時"
     ],
@@ -97986,6 +98269,7 @@
       "SID_魔器・恍惚の花",
       "SID_魔器メデューサ",
       "SID_魔器レクスボルト",
+      "SID_魔器・銀雹の書",
       "SID_魔器・雷公の書",
       "SID_アルジローレ",
       "SID_アーリアル",
@@ -97993,6 +98277,7 @@
       "SID_可憐に色づく飾り卵",
       "SID_慈愛の王女の魔力",
       "SID_天上グングニル",
+      "SID_閉ざせし救世の書",
       "SID_異邦ヴラスキャルヴ",
       "SID_白夜の王子の菓子箱",
       "SID_春に揺蕩う白夢の卵",
@@ -98793,6 +99078,7 @@
       "SID_打ち砕くもの",
       "SID_命なき狂牙の斧",
       "SID_紅闇オートクレール",
+      "SID_男装の闘士の斧",
       "SID_波舞うイルカの斧",
       "SID_赤い竜騎士の斧",
       "SID_黒鷲の愛の斧",
@@ -98854,6 +99140,7 @@
       "SID_ウルヴァン",
       "SID_蒼烈ウルヴァン",
       "SID_戦神の勇斧",
+      "SID_歴戦の武の斧",
       "SID_覇道の戦斧",
       "SID_プージ",
       "SID_神槌ミョルニル",
@@ -115418,6 +115705,7 @@
       "SID_魔器・恍惚の花",
       "SID_魔器メデューサ",
       "SID_魔器レクスボルト",
+      "SID_魔器・銀雹の書",
       "SID_魔器・雷公の書",
       "SID_アルジローレ",
       "SID_オーラ",
@@ -115426,6 +115714,7 @@
       "SID_可憐に色づく飾り卵",
       "SID_慈愛の王女の魔力",
       "SID_天上グングニル",
+      "SID_閉ざせし救世の書",
       "SID_異邦ヴラスキャルヴ",
       "SID_オーラ外伝",
       "SID_白夜の王子の菓子箱",
@@ -116320,6 +116609,35 @@
     "version": "5.11"
   },
   {
+    "id": "SID_霹靂閃電・追撃鼓動",
+    "fandom_id": "Thunder_Pulse_F",
+    "name": "Thunder Pulse F",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/02/Thunder_Pulse_F.png/revision/latest?cb=20261208011414",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry"
+        ]
+      },
+      "weapons": {
+        "can_use": [
+          "All Melee",
+          "All Breath",
+          "All Beast"
+        ]
+      }
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_迅雷風烈・奇数3",
+      "SID_迅雷風烈・偶数3"
+    ]
+  },
+  {
     "id": "SID_霹靂閃電・鬼没",
     "game8_id": "611612",
     "fandom_id": "Thunder_Specter",
@@ -116375,12 +116693,32 @@
     "tier": 4,
     "range": 2,
     "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 400,
     "release_date": "2022-04-18",
     "version": "6.4",
     "downgrade_ids": [
       "SID_トロン",
       "SID_シャイン"
     ]
+  },
+  {
+    "id": "SID_雷神トールハンマー_一",
+    "base_id": "SID_雷神トールハンマー",
+    "game8_id": "376101",
+    "fandom_id": "Thunder%27s_Mj%C3%B6lnir",
+    "name": "Thunder's Mjölnir",
+    "category": "weapon",
+    "weapon_type": "Blue Tome",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a3/Thunders_Mjolnir_W.png/revision/latest?cb=20261208011446",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 1,
+    "range": 2,
+    "might": 14,
+    "refine_kind": "skill1",
+    "release_date": "2022-04-18",
+    "version": "6.4"
   },
   {
     "id": "SID_雷霆",
@@ -118363,6 +118701,29 @@
     "version": "10.2",
     "downgrade_ids": [
       "SID_攻撃魔防の奮起3"
+    ]
+  },
+  {
+    "id": "SID_真奮激・不治の幻煙",
+    "fandom_id": "Truly_Instigated",
+    "name": "Truly Instigated",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/32/Truly_Instigated.png/revision/latest?cb=20261208011404",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Cavalry",
+          "Flying"
+        ]
+      },
+      "weapons": null
+    },
+    "release_date": "2026-12-08",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_不治の幻煙3"
     ]
   },
   {
@@ -120353,6 +120714,23 @@
     "release_date": "2020-03-05",
     "release_date_verified": "manually",
     "version": "4.3"
+  },
+  {
+    "id": "SID_歴戦の武の斧",
+    "fandom_id": "Veteran%27s_Axe",
+    "name": "Veteran's Axe",
+    "category": "weapon",
+    "weapon_type": "Green Axe",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 16,
+    "release_date": "2026-12-09",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_銀の斧"
+    ]
   },
   {
     "id": "SID_猛攻の暗器",
@@ -123358,6 +123736,18 @@
     "release_date": "2018-03-08",
     "release_date_verified": "manually",
     "version": "2.3"
+  },
+  {
+    "id": "SID_風任せ",
+    "fandom_id": "Wind%27s_Caprice",
+    "name": "Wind's Caprice",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9f/Winds_Caprice.png/revision/latest?cb=20261208011322",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-12-08",
+    "version": "11.0"
   },
   {
     "id": "SID_業火疾風の祝福",
@@ -131326,6 +131716,63 @@
     },
     "downgrade_ids": [
       "SSID_第112迷宮の覇者2"
+    ]
+  },
+  {
+    "id": "SSID_第113迷宮の覇者1",
+    "fandom_id": "Squad_Ace_DI",
+    "name": "Squad Ace DI 1",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/5a/Squad_Ace_BU_1.png/revision/latest?cb=20230807011820",
+    "sp": 120,
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": null
+    },
+    "upgrade_ids": [
+      "SSID_第113迷宮の覇者2"
+    ]
+  },
+  {
+    "id": "SSID_第113迷宮の覇者2",
+    "fandom_id": "Squad_Ace_DI",
+    "name": "Squad Ace DI 2",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bf/Squad_Ace_BU_2.png/revision/latest?cb=20230807011829",
+    "sp": 180,
+    "tier": 2,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": null
+    },
+    "upgrade_ids": [
+      "SSID_第113迷宮の覇者3"
+    ],
+    "downgrade_ids": [
+      "SSID_第113迷宮の覇者1"
+    ]
+  },
+  {
+    "id": "SSID_第113迷宮の覇者3",
+    "fandom_id": "Squad_Ace_DI",
+    "name": "Squad Ace DI 3",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Squad_Ace_BU_3.png/revision/latest?cb=20230807011840",
+    "sp": 240,
+    "tier": 3,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": null
+    },
+    "downgrade_ids": [
+      "SSID_第113迷宮の覇者2"
     ]
   },
   {

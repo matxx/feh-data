@@ -9106,6 +9106,35 @@
     }
   },
   {
+    "id": "SID_魔器・銀雹の書",
+    "owner_ids": [
+      "PID_魔器シロッコ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 1,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_魔器・春風の旋刃",
     "owner_ids": [
       "PID_魔器春祭サザ"
@@ -9469,6 +9498,7 @@
       "PID_響心ラケシス",
       "PID_救世レーギャルン",
       "PID_双界総選挙リン",
+      "PID_ムウ",
       "PID_シャロン22025味方",
       "PID_水着シャロン",
       "PID_春祭トール",
@@ -10665,6 +10695,12 @@
         {
           "year": 2026,
           "month": 2,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -13086,6 +13122,7 @@
       "PID_イリアワユ",
       "PID_ハロネルトゥス",
       "PID_ネルトゥス味方",
+      "PID_響心オリンピア",
       "PID_ベルベット",
       "PID_ハロライ",
       "PID_総選挙ロイ",
@@ -13093,6 +13130,7 @@
       "PID_スカサハ",
       "PID_シャナン",
       "PID_忍者シェズ女",
+      "PID_魔器シロッコ",
       "PID_運動着サーリャ",
       "PID_海賊ティバーン",
       "PID_ハロミスティラ",
@@ -17714,6 +17752,7 @@
   {
     "id": "SID_攻撃守備の備え1",
     "owner_ids": [
+      "PID_バッカニア",
       "PID_比翼エーデル",
       "PID_冬祭エーデルガルト",
       "PID_マロン"
@@ -17735,17 +17774,29 @@
       "ssp": true,
       "hg": true,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
       "ssp": 5,
-      "hg": 4
+      "hg": 4,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
     "id": "SID_攻撃守備の備え2",
     "owner_ids": [
+      "PID_バッカニア",
       "PID_比翼エーデル",
       "PID_冬祭エーデルガルト",
       "PID_マロン"
@@ -17767,17 +17818,29 @@
       "ssp": true,
       "hg": true,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
       "ssp": 5,
-      "hg": 4
+      "hg": 4,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
     "id": "SID_攻撃守備の備え3",
     "owner_ids": [
+      "PID_バッカニア",
       "PID_比翼エーデル",
       "PID_冬祭エーデルガルト",
       "PID_マロン"
@@ -17799,12 +17862,23 @@
       "ssp": true,
       "hg": true,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
       "ssp": 5,
-      "hg": 4
+      "hg": 4,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -17829,11 +17903,22 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -19494,6 +19579,7 @@
       "PID_総選挙ミカヤ",
       "PID_夏祭ミカヤ",
       "PID_ハロノノ",
+      "PID_響心オリンピア",
       "PID_ハロレア",
       "PID_ロドリグ",
       "PID_花嫁サナキ",
@@ -19600,6 +19686,7 @@
       "PID_総選挙ミカヤ",
       "PID_夏祭ミカヤ",
       "PID_ハロノノ",
+      "PID_響心オリンピア",
       "PID_ハロレア",
       "PID_ロドリグ",
       "PID_花嫁サナキ",
@@ -19706,6 +19793,7 @@
       "PID_総選挙ミカヤ",
       "PID_夏祭ミカヤ",
       "PID_ハロノノ",
+      "PID_響心オリンピア",
       "PID_ハロレア",
       "PID_ロドリグ",
       "PID_花嫁サナキ",
@@ -23300,6 +23388,35 @@
     }
   },
   {
+    "id": "SID_攻撃魔防の吟詠",
+    "owner_ids": [
+      "PID_響心オリンピア"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 4,
+      "gsr": 4,
+      "shsr": 1,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_攻撃速さ1",
     "owner_ids": [
       "PID_温泉カミラ",
@@ -23539,7 +23656,8 @@
       "PID_魔器ターナ",
       "PID_花嫁サーリャ",
       "PID_年明ヴァーリ",
-      "PID_ヴァーリ味方"
+      "PID_ヴァーリ味方",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 1,
@@ -23677,7 +23795,8 @@
       "PID_魔器ターナ",
       "PID_花嫁サーリャ",
       "PID_年明ヴァーリ",
-      "PID_ヴァーリ味方"
+      "PID_ヴァーリ味方",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 1,
@@ -23815,7 +23934,8 @@
       "PID_魔器ターナ",
       "PID_花嫁サーリャ",
       "PID_年明ヴァーリ",
-      "PID_ヴァーリ味方"
+      "PID_ヴァーリ味方",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 1,
@@ -26408,6 +26528,7 @@
       "PID_フェリア仮面マルス",
       "PID_ミリエル",
       "PID_モニカ",
+      "PID_ムウ",
       "PID_水着ニノ",
       "PID_炎部族リンカ",
       "PID_水着シャロン",
@@ -26554,6 +26675,7 @@
       "PID_フェリア仮面マルス",
       "PID_ミリエル",
       "PID_モニカ",
+      "PID_ムウ",
       "PID_水着ニノ",
       "PID_炎部族リンカ",
       "PID_水着シャロン",
@@ -26700,6 +26822,7 @@
       "PID_フェリア仮面マルス",
       "PID_ミリエル",
       "PID_モニカ",
+      "PID_ムウ",
       "PID_水着ニノ",
       "PID_炎部族リンカ",
       "PID_水着シャロン",
@@ -26993,6 +27116,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -27074,6 +27203,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -27152,6 +27287,12 @@
         },
         {
           "year": 2022,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
           "month": 12,
           "rarity": 4,
           "cost": 100
@@ -29861,7 +30002,8 @@
   {
     "id": "SID_攻撃速さの吟詠",
     "owner_ids": [
-      "PID_グルヴェイグ2味方"
+      "PID_グルヴェイグ2味方",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 1,
@@ -30000,6 +30142,7 @@
       "PID_紋章ミカヤ",
       "PID_伝承ミカヤ",
       "PID_水着ミカヤ",
+      "PID_響心オリンピア",
       "PID_総選挙ルフレ女",
       "PID_魔器浴衣ルフレ女",
       "PID_愛の祭ルフレ女",
@@ -30319,6 +30462,12 @@
           "month": 8,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -30401,6 +30550,12 @@
           "month": 8,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -30481,6 +30636,12 @@
         {
           "year": 2026,
           "month": 8,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -32745,6 +32906,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -32791,6 +32958,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -32834,6 +33007,12 @@
         },
         {
           "year": 2022,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
           "month": 12,
           "rarity": 4,
           "cost": 100
@@ -36399,11 +36578,22 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -37566,6 +37756,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -37609,6 +37805,12 @@
         },
         {
           "year": 2022,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
           "month": 12,
           "rarity": 4,
           "cost": 100
@@ -39719,6 +39921,35 @@
     }
   },
   {
+    "id": "SID_碧き薔薇のビウエラ",
+    "owner_ids": [
+      "PID_響心オリンピア"
+    ],
+    "required_slots": {
+      "g4": 2,
+      "hg": 1,
+      "hg4": 4,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_攻撃隊形1",
     "owner_ids": [
       "PID_愛の祭アルフォンス",
@@ -40756,6 +40987,12 @@
           "month": 7,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -41113,6 +41350,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -41156,6 +41399,12 @@
         },
         {
           "year": 2022,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
           "month": 12,
           "rarity": 4,
           "cost": 100
@@ -43449,6 +43698,12 @@
           "month": 6,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -43512,6 +43767,12 @@
         {
           "year": 2026,
           "month": 6,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -49025,11 +49286,22 @@
       "ssp": false,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "gsp": 3
+      "gsp": 3,
+      "ldc": 4
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        }
+      ]
     }
   },
   {
@@ -49054,11 +49326,22 @@
       "ssp": false,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "gsp": 3
+      "gsp": 3,
+      "ldc": 4
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        }
+      ]
     }
   },
   {
@@ -50112,6 +50395,64 @@
           "cost": 300
         }
       ]
+    }
+  },
+  {
+    "id": "SID_妹思いの兄の槍",
+    "owner_ids": [
+      "PID_マチス"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": true,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    },
+    "olrwo": {
+      "hg": 4
+    }
+  },
+  {
+    "id": "SID_妹思いの兄の槍_一",
+    "owner_ids": [
+      "PID_マチス"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": true,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    },
+    "olrwo": {
+      "hg": 4
     }
   },
   {
@@ -52204,7 +52545,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5,
+      "ldc": 4,
       "foc": 5
     },
     "divine_codes": {
@@ -52249,6 +52590,12 @@
           "month": 1,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -52290,7 +52637,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -52318,6 +52665,12 @@
           "month": 9,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -52359,7 +52712,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -52387,6 +52740,12 @@
           "month": 9,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -53845,6 +54204,35 @@
       "sh4": 1,
       "gsr": 4,
       "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
+    "id": "SID_閉ざせし救世の書",
+    "owner_ids": [
+      "PID_救世ヴェロニカ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 1,
       "g5": 4,
       "sh5": 4
     },
@@ -55493,7 +55881,9 @@
       "PID_比翼フレイヤ",
       "PID_お供ルーテ",
       "PID_伝承リオン",
+      "PID_響心オリンピア",
       "PID_忍者シェズ女",
+      "PID_魔器シロッコ",
       "PID_運動着サーリャ"
     ],
     "required_slots": {
@@ -55616,6 +56006,35 @@
     },
     "olrwo": {
       "ssp": 5
+    }
+  },
+  {
+    "id": "SID_負けず嫌い",
+    "owner_ids": [
+      "PID_響心オリンピア"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -56435,6 +56854,12 @@
           "month": 2,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -56491,6 +56916,12 @@
         {
           "year": 2024,
           "month": 2,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -57556,8 +57987,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -64823,6 +65254,12 @@
           "month": 9,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -64871,6 +65308,12 @@
           "month": 9,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -64917,6 +65360,12 @@
         {
           "year": 2021,
           "month": 9,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -67076,12 +67525,23 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": true
     },
     "olrwo": {
       "ssp": 5,
+      "ldc": 5,
       "foc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -68575,6 +69035,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -68642,6 +69108,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -68707,6 +69179,12 @@
         {
           "year": 2025,
           "month": 11,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -69819,6 +70297,35 @@
     }
   },
   {
+    "id": "SID_響・魔の神髄・枷",
+    "owner_ids": [
+      "PID_響心オリンピア"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_魔の神髄・不屈",
     "owner_ids": [
       "PID_比翼バルドル2",
@@ -69853,7 +70360,8 @@
     "id": "SID_魔の神髄・枷",
     "owner_ids": [
       "PID_グルヴェイグ2味方",
-      "PID_総選挙つばさ"
+      "PID_総選挙つばさ",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 4,
@@ -70183,6 +70691,12 @@
           "month": 8,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -70284,6 +70798,12 @@
           "month": 8,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -70385,6 +70905,12 @@
           "month": 8,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -71153,6 +71679,45 @@
     }
   },
   {
+    "id": "SID_軍師の諫言の杖_一",
+    "owner_ids": [
+      "PID_アウグスト"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": true,
+      "ssp": false,
+      "hg": false,
+      "dc": true,
+      "ldc": false,
+      "foc": false
+    },
+    "olrwo": {
+      "gsp": 4.5,
+      "dc": 5
+    },
+    "divine_codes": {
+      "normal": [
+        {
+          "number": 4,
+          "title": "Genealogy / Thracia 776",
+          "cost": 800
+        }
+      ]
+    }
+  },
+  {
     "id": "SID_ダイムサンダ",
     "owner_ids": [
       "PID_オルエン",
@@ -71291,6 +71856,12 @@
           "month": 6,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -71358,6 +71929,12 @@
           "month": 6,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -71423,6 +72000,12 @@
         {
           "year": 2022,
           "month": 6,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -71536,6 +72119,32 @@
           "cost": 100
         }
       ]
+    }
+  },
+  {
+    "id": "SID_男装の闘士の斧",
+    "owner_ids": [
+      "PID_ムウ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {
@@ -75601,6 +76210,7 @@
       "PID_魔器リシテア",
       "PID_幼少ワユ",
       "PID_マーク男",
+      "PID_ムウ",
       "PID_闇ムワリム",
       "PID_ネメシス",
       "PID_水着ネルトゥス",
@@ -75966,6 +76576,7 @@
       "PID_幼少ワユ",
       "PID_幼少ミネルバ",
       "PID_マーク男",
+      "PID_ムウ",
       "PID_闇ムワリム",
       "PID_ネメシス",
       "PID_水着ネルトゥス",
@@ -78044,6 +78655,18 @@
         {
           "year": 2026,
           "month": 9,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -82129,6 +82752,7 @@
       "PID_サイアス",
       "PID_比翼セイズ",
       "PID_お茶会シグルド",
+      "PID_魔器シロッコ",
       "PID_愛の祭タクミ",
       "PID_ティータ",
       "PID_若年チェイニー"
@@ -82294,6 +82918,7 @@
       "PID_水着ミカヤ",
       "PID_ニイメ",
       "PID_水着オリヴィエ",
+      "PID_響心オリンピア",
       "PID_総選挙ルフレ女",
       "PID_魔器浴衣ルフレ女",
       "PID_愛の祭ルフレ女",
@@ -82476,6 +83101,7 @@
       "PID_闇ウルスラ",
       "PID_ウルスラ",
       "PID_愛の祭ヴェロニカ",
+      "PID_救世ヴェロニカ",
       "PID_神階ヴェイル"
     ],
     "required_slots": {
@@ -82762,6 +83388,12 @@
         {
           "year": 2026,
           "month": 11,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -83186,6 +83818,12 @@
           "month": 8,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -83779,6 +84417,35 @@
       "shsr": 4,
       "g5": 4,
       "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
+    "id": "SID_正真・閉界",
+    "owner_ids": [
+      "PID_救世ヴェロニカ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 3,
+      "dc": 1,
+      "sh4": 2,
+      "gsr": 3,
+      "shsr": 1,
+      "g5": 3,
+      "sh5": 3
     },
     "is_in": {
       "gsp": false,
@@ -84767,7 +85434,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5,
+      "ldc": 4,
       "foc": 5
     },
     "divine_codes": {
@@ -84789,6 +85456,12 @@
           "month": 10,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -84834,7 +85507,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5,
+      "ldc": 4,
       "foc": 5
     },
     "divine_codes": {
@@ -84856,6 +85529,12 @@
           "month": 10,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -84901,7 +85580,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5,
+      "ldc": 4,
       "foc": 5
     },
     "divine_codes": {
@@ -84923,6 +85602,12 @@
           "month": 10,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -86037,6 +86722,7 @@
       "PID_ルキノ",
       "PID_開花マリータ",
       "PID_総選挙マルス",
+      "PID_ムウ",
       "PID_ソーンバルケ"
     ],
     "required_slots": {
@@ -86108,6 +86794,7 @@
       "PID_ルキノ",
       "PID_開花マリータ",
       "PID_総選挙マルス",
+      "PID_ムウ",
       "PID_ソーンバルケ"
     ],
     "required_slots": {
@@ -86179,6 +86866,7 @@
       "PID_ルキノ",
       "PID_開花マリータ",
       "PID_総選挙マルス",
+      "PID_ムウ",
       "PID_ソーンバルケ"
     ],
     "required_slots": {
@@ -87838,6 +88526,7 @@
       "PID_比翼シャミア",
       "PID_伝承シグルド",
       "PID_紋章シグルド",
+      "PID_救世ヴェロニカ",
       "PID_冬祭ユナカ"
     ],
     "required_slots": {
@@ -87904,6 +88593,7 @@
       "PID_比翼シャミア",
       "PID_伝承シグルド",
       "PID_紋章シグルド",
+      "PID_救世ヴェロニカ",
       "PID_冬祭ユナカ"
     ],
     "required_slots": {
@@ -87970,6 +88660,7 @@
       "PID_比翼シャミア",
       "PID_伝承シグルド",
       "PID_紋章シグルド",
+      "PID_救世ヴェロニカ",
       "PID_冬祭ユナカ"
     ],
     "required_slots": {
@@ -96635,6 +97326,12 @@
           "month": 11,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -100112,12 +100809,13 @@
       "ssp": true,
       "hg": false,
       "dc": true,
-      "ldc": false,
+      "ldc": true,
       "foc": true
     },
     "olrwo": {
       "ssp": 5,
       "dc": 5,
+      "ldc": 5,
       "foc": 5
     },
     "divine_codes": {
@@ -100126,6 +100824,14 @@
           "number": 7,
           "title": "Awakening / Three Houses",
           "cost": 1200
+        }
+      ],
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -101980,6 +102686,12 @@
           "month": 2,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -102038,6 +102750,12 @@
           "month": 2,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -102094,6 +102812,12 @@
         {
           "year": 2024,
           "month": 2,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -105566,6 +106290,7 @@
       "PID_ベウフォレス",
       "PID_ボーイ",
       "PID_ボールス",
+      "PID_バッカニア",
       "PID_カイネギス",
       "PID_セルバンテス",
       "PID_忍者セルジュ",
@@ -106055,6 +106780,18 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -113646,6 +114383,46 @@
     }
   },
   {
+    "id": "SID_死斧グリトニル_一",
+    "owner_ids": [
+      "PID_グスタフ味方"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": true,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": true,
+      "foc": false
+    },
+    "olrwo": {
+      "gsp": 4.5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2025,
+          "month": 4,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
+    }
+  },
+  {
     "id": "SID_ライブ",
     "owner_ids": [
       "PID_アウグスト",
@@ -116029,6 +116806,35 @@
     },
     "olrwo": {
       "hg": 4
+    }
+  },
+  {
+    "id": "SID_魔刃使い・追撃鼓動",
+    "owner_ids": [
+      "PID_魔器シロッコ"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 4,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -122347,6 +123153,7 @@
       "PID_ベウフォレス",
       "PID_ボーイ",
       "PID_ボールス",
+      "PID_バッカニア",
       "PID_セルバンテス",
       "PID_忍者セルジュ",
       "PID_クーガー",
@@ -122629,6 +123436,12 @@
         {
           "year": 2026,
           "month": 11,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -124201,6 +125014,7 @@
     "owner_ids": [
       "PID_ヒューベルト",
       "PID_マーラ",
+      "PID_魔器シロッコ",
       "PID_ハロチェイニー"
     ],
     "required_slots": {
@@ -124221,13 +125035,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
       "hg": 4,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -124245,6 +125060,7 @@
     "owner_ids": [
       "PID_ヒューベルト",
       "PID_マーラ",
+      "PID_魔器シロッコ",
       "PID_ハロチェイニー"
     ],
     "required_slots": {
@@ -124265,13 +125081,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
       "hg": 4,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -124289,6 +125106,7 @@
     "owner_ids": [
       "PID_ヒューベルト",
       "PID_マーラ",
+      "PID_魔器シロッコ",
       "PID_ハロチェイニー"
     ],
     "required_slots": {
@@ -124309,13 +125127,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
       "hg": 4,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -126476,6 +127295,7 @@
       "PID_幼少ボーレ",
       "PID_ボーレ",
       "PID_盗賊頭",
+      "PID_バッカニア",
       "PID_双界シーダ",
       "PID_ケセルダ",
       "PID_カミラ",
@@ -126588,6 +127408,7 @@
       "PID_幼少ミネルバ",
       "PID_ミネルバ",
       "PID_闇マーク女",
+      "PID_ムウ",
       "PID_マードック",
       "PID_ムスタファー",
       "PID_ナーシェン",
@@ -127250,6 +128071,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -127883,6 +128710,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -128423,6 +129256,12 @@
         {
           "year": 2026,
           "month": 9,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -129395,6 +130234,12 @@
         {
           "year": 2026,
           "month": 11,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -137309,6 +138154,7 @@
       "PID_サイアス",
       "PID_比翼セイズ",
       "PID_お茶会シグルド",
+      "PID_魔器シロッコ",
       "PID_愛の祭タクミ",
       "PID_ティータ",
       "PID_若年チェイニー"
@@ -141766,6 +142612,12 @@
           "month": 11,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -142315,7 +143167,8 @@
       "PID_グルヴェイグ2味方",
       "PID_幼少ルフレ男",
       "PID_ロドリグ",
-      "PID_総選挙つばさ"
+      "PID_総選挙つばさ",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 1,
@@ -142363,7 +143216,8 @@
       "PID_グルヴェイグ2味方",
       "PID_幼少ルフレ男",
       "PID_ロドリグ",
-      "PID_総選挙つばさ"
+      "PID_総選挙つばさ",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 2,
@@ -142411,7 +143265,8 @@
       "PID_グルヴェイグ2味方",
       "PID_幼少ルフレ男",
       "PID_ロドリグ",
-      "PID_総選挙つばさ"
+      "PID_総選挙つばさ",
+      "PID_救世ヴェロニカ"
     ],
     "required_slots": {
       "g4": 3,
@@ -144299,12 +145154,13 @@
       "ssp": true,
       "hg": false,
       "dc": true,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
       "ssp": 4,
-      "dc": 5
+      "dc": 5,
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -144312,6 +145168,14 @@
           "number": 2,
           "title": "Three Houses",
           "cost": 400
+        }
+      ],
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -144338,12 +145202,13 @@
       "ssp": true,
       "hg": false,
       "dc": true,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
       "ssp": 4,
-      "dc": 5
+      "dc": 5,
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -144351,6 +145216,14 @@
           "number": 2,
           "title": "Three Houses",
           "cost": 400
+        }
+      ],
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -149827,6 +150700,12 @@
           "month": 11,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -150514,6 +151393,7 @@
       "PID_ネルトゥス味方",
       "PID_水着ニフル",
       "PID_カダインニノ",
+      "PID_響心オリンピア",
       "PID_ベルベット",
       "PID_パント",
       "PID_ピエリ",
@@ -150538,6 +151418,7 @@
       "PID_伝承シェズ女",
       "PID_シノン",
       "PID_忍者シノン",
+      "PID_魔器シロッコ",
       "PID_サザ",
       "PID_ソーンバルケ",
       "PID_水着タクミ",
@@ -153445,8 +154326,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -163068,8 +163949,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -164133,13 +165014,14 @@
   {
     "id": "SID_追撃の鼓動・術策",
     "owner_ids": [
+      "PID_響心オリンピア",
       "PID_運動着サーリャ"
     ],
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -164153,10 +165035,11 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "foc": 5
     }
   },
   {
@@ -164168,8 +165051,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -164228,12 +165111,23 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": true
     },
     "olrwo": {
       "ssp": 5,
+      "ldc": 5,
       "foc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -164300,6 +165194,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -164368,6 +165268,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -164436,6 +165342,12 @@
           "month": 12,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -164477,8 +165389,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -164511,8 +165423,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -165983,8 +166895,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -167282,11 +168194,22 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -168961,6 +169884,7 @@
       "PID_セリス",
       "PID_水着ゼト",
       "PID_春祭シャロン",
+      "PID_魔器シロッコ",
       "PID_愛の祭セネリオ",
       "PID_水着ターナ",
       "PID_花嫁サーリャ",
@@ -169379,6 +170303,7 @@
       "PID_浴衣ルキノ",
       "PID_魔器浴衣ルフレ女",
       "PID_水着ゼト",
+      "PID_魔器シロッコ",
       "PID_双界チキ"
     ],
     "required_slots": {
@@ -169399,13 +170324,14 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -169438,6 +170364,7 @@
       "PID_ハロヤナフ",
       "PID_浴衣ルキノ",
       "PID_魔器浴衣ルフレ女",
+      "PID_魔器シロッコ",
       "PID_双界チキ"
     ],
     "required_slots": {
@@ -169458,12 +170385,13 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -170591,6 +171519,12 @@
           "month": 2,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -170647,6 +171581,12 @@
         {
           "year": 2024,
           "month": 2,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -171075,6 +172015,46 @@
       "shsr": 1,
       "g5": 4,
       "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": true,
+      "hg": false,
+      "dc": false,
+      "ldc": true,
+      "foc": false
+    },
+    "olrwo": {
+      "ssp": 4.5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2023,
+          "month": 7,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
+    }
+  },
+  {
+    "id": "SID_夏夜の夢の角_一",
+    "owner_ids": [
+      "PID_水着フロージ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
@@ -172233,11 +173213,22 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -173978,11 +174969,22 @@
       "ssp": false,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "gsp": 3
+      "gsp": 3,
+      "ldc": 4
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        }
+      ]
     }
   },
   {
@@ -174007,11 +175009,22 @@
       "ssp": false,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "gsp": 3
+      "gsp": 3,
+      "ldc": 4
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        }
+      ]
     }
   },
   {
@@ -174722,6 +175735,7 @@
       "PID_年明クワシル",
       "PID_ローロー",
       "PID_砂漠サーリャ",
+      "PID_救世ヴェロニカ",
       "PID_ヴェロニカ2味方",
       "PID_お茶会ヴェロニカ2",
       "PID_ゼフィール"
@@ -177322,6 +178336,7 @@
       "PID_サーリャ",
       "PID_砂漠サーリャ",
       "PID_バルボ",
+      "PID_救世ヴェロニカ",
       "PID_ヴェロニカ2味方",
       "PID_お茶会ヴェロニカ2",
       "PID_ゼフィール"
@@ -179620,7 +180635,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -179636,6 +180651,12 @@
           "month": 6,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -179677,7 +180698,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -179693,6 +180714,12 @@
           "month": 6,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -179734,7 +180761,7 @@
       "ssp": 4,
       "hg": 4,
       "dc": 5,
-      "ldc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -179750,6 +180777,12 @@
           "month": 6,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -181611,6 +182644,12 @@
           "month": 11,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -191647,6 +192686,7 @@
       "PID_サイアス",
       "PID_比翼セイズ",
       "PID_お茶会シグルド",
+      "PID_魔器シロッコ",
       "PID_愛の祭タクミ",
       "PID_若年チェイニー"
     ],
@@ -192175,6 +193215,18 @@
         {
           "year": 2026,
           "month": 2,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -192831,6 +193883,7 @@
       "PID_響心アクア",
       "PID_冬祭漆黒の騎士",
       "PID_幼少ボーレ",
+      "PID_バッカニア",
       "PID_双界シーダ",
       "PID_幼少カミラ",
       "PID_双界外伝カチュア",
@@ -192904,6 +193957,7 @@
       "PID_幼少ミネルバ",
       "PID_ミネルバ",
       "PID_闇マーク女",
+      "PID_ムウ",
       "PID_マードック",
       "PID_オーシン",
       "PID_オッテル味方",
@@ -193687,6 +194741,12 @@
           "month": 9,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
         }
       ]
     }
@@ -194170,6 +195230,12 @@
         {
           "year": 2026,
           "month": 11,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -199775,6 +200841,7 @@
   {
     "id": "SID_速さの共謀1",
     "owner_ids": [
+      "PID_魔器シロッコ",
       "PID_愛の祭セネリオ",
       "PID_花嫁サーリャ"
     ],
@@ -199796,11 +200863,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -199816,6 +200884,7 @@
   {
     "id": "SID_速さの共謀2",
     "owner_ids": [
+      "PID_魔器シロッコ",
       "PID_愛の祭セネリオ",
       "PID_花嫁サーリャ"
     ],
@@ -199837,11 +200906,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -199857,6 +200927,7 @@
   {
     "id": "SID_速さの共謀3",
     "owner_ids": [
+      "PID_魔器シロッコ",
       "PID_愛の祭セネリオ",
       "PID_花嫁サーリャ"
     ],
@@ -199878,11 +200949,12 @@
       "hg": false,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "ssp": 4.5,
-      "ldc": 5
+      "ldc": 5,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -207787,7 +208859,8 @@
   {
     "id": "SID_速さ魔防の団結",
     "owner_ids": [
-      "PID_アルヴィング味方"
+      "PID_アルヴィング味方",
+      "PID_魔器シロッコ"
     ],
     "required_slots": {
       "g4": 4,
@@ -215606,6 +216679,7 @@
       "PID_幼少ボーレ",
       "PID_ボーレ",
       "PID_盗賊頭",
+      "PID_バッカニア",
       "PID_双界シーダ",
       "PID_ケセルダ",
       "PID_カミラ",
@@ -215718,6 +216792,7 @@
       "PID_幼少ミネルバ",
       "PID_ミネルバ",
       "PID_闇マーク女",
+      "PID_ムウ",
       "PID_マードック",
       "PID_ムスタファー",
       "PID_ナーシェン",
@@ -216380,6 +217455,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -217013,6 +218094,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -217553,6 +218640,12 @@
         {
           "year": 2026,
           "month": 9,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -218467,6 +219560,12 @@
         {
           "year": 2026,
           "month": 11,
+          "rarity": 5,
+          "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 5,
           "cost": 300
         }
@@ -219923,6 +221022,7 @@
       "PID_水着ミカヤ",
       "PID_ニイメ",
       "PID_水着オリヴィエ",
+      "PID_響心オリンピア",
       "PID_総選挙ルフレ女",
       "PID_魔器浴衣ルフレ女",
       "PID_愛の祭ルフレ女",
@@ -223873,11 +224973,22 @@
       "ssp": true,
       "hg": false,
       "dc": false,
-      "ldc": false,
+      "ldc": true,
       "foc": false
     },
     "olrwo": {
-      "ssp": 5
+      "ssp": 5,
+      "ldc": 5
+    },
+    "divine_codes": {
+      "limited": [
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 5,
+          "cost": 300
+        }
+      ]
     }
   },
   {
@@ -224792,6 +225903,7 @@
       "PID_双界ベレス",
       "PID_双界総選挙セリカ",
       "PID_風光ディートリヒ",
+      "PID_ムウ",
       "PID_水着シャロン"
     ],
     "required_slots": {
@@ -228444,6 +229556,7 @@
       "PID_魔器セネリオ",
       "PID_比翼トール",
       "PID_闇ウルスラ",
+      "PID_救世ヴェロニカ",
       "PID_神階ヴェイル"
     ],
     "required_slots": {
@@ -230552,6 +231665,7 @@
       "PID_闇ウルスラ",
       "PID_ウルスラ",
       "PID_愛の祭ヴェロニカ",
+      "PID_救世ヴェロニカ",
       "PID_神階ヴェイル"
     ],
     "required_slots": {
@@ -230840,6 +231954,12 @@
           "month": 11,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -230900,6 +232020,32 @@
     },
     "olrwo": {
       "foc": 5
+    }
+  },
+  {
+    "id": "SID_霹靂閃電・追撃鼓動",
+    "owner_ids": [
+      "PID_ムウ"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {
@@ -230990,6 +232136,45 @@
       "shsr": 1,
       "g5": 4,
       "sh5": 4
+    },
+    "is_in": {
+      "gsp": true,
+      "ssp": false,
+      "hg": false,
+      "dc": true,
+      "ldc": false,
+      "foc": false
+    },
+    "olrwo": {
+      "gsp": 4.5,
+      "dc": 5
+    },
+    "divine_codes": {
+      "normal": [
+        {
+          "number": 4,
+          "title": "Genealogy / Thracia 776",
+          "cost": 1600
+        }
+      ]
+    }
+  },
+  {
+    "id": "SID_雷神トールハンマー_一",
+    "owner_ids": [
+      "PID_開花イシュタル"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
@@ -231561,8 +232746,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -231619,8 +232804,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -231659,8 +232844,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -231691,6 +232876,7 @@
       "PID_ナバタオルティナ",
       "PID_神階アトス",
       "PID_響心ブリギッド",
+      "PID_バッカニア",
       "PID_伝承ベレト",
       "PID_闇ベレス",
       "PID_シャーロッテ",
@@ -231722,6 +232908,7 @@
       "PID_カダインニノ",
       "PID_ノーマ",
       "PID_魔器ヌイババ",
+      "PID_響心オリンピア",
       "PID_魔器オフェリア",
       "PID_パント",
       "PID_総選挙ルフレ女",
@@ -231761,7 +232948,7 @@
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
-      "hg": 5,
+      "hg": 4,
       "dc": 5,
       "ldc": 5,
       "foc": 5
@@ -231885,6 +233072,7 @@
       "PID_ナバタオルティナ",
       "PID_神階アトス",
       "PID_響心ブリギッド",
+      "PID_バッカニア",
       "PID_伝承ベレト",
       "PID_闇ベレス",
       "PID_シャーロッテ",
@@ -231916,6 +233104,7 @@
       "PID_カダインニノ",
       "PID_ノーマ",
       "PID_魔器ヌイババ",
+      "PID_響心オリンピア",
       "PID_魔器オフェリア",
       "PID_パント",
       "PID_総選挙ルフレ女",
@@ -231935,8 +233124,8 @@
     "required_slots": {
       "g4": 2,
       "hg": 1,
-      "hg4": 2,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 2,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -231955,7 +233144,7 @@
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
-      "hg": 5,
+      "hg": 4,
       "dc": 5,
       "ldc": 5,
       "foc": 5
@@ -232079,6 +233268,7 @@
       "PID_ナバタオルティナ",
       "PID_神階アトス",
       "PID_響心ブリギッド",
+      "PID_バッカニア",
       "PID_伝承ベレト",
       "PID_闇ベレス",
       "PID_シャーロッテ",
@@ -232110,6 +233300,7 @@
       "PID_カダインニノ",
       "PID_ノーマ",
       "PID_魔器ヌイババ",
+      "PID_響心オリンピア",
       "PID_魔器オフェリア",
       "PID_パント",
       "PID_総選挙ルフレ女",
@@ -232129,8 +233320,8 @@
     "required_slots": {
       "g4": 3,
       "hg": 1,
-      "hg4": 3,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 3,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -232149,7 +233340,7 @@
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4,
-      "hg": 5,
+      "hg": 4,
       "dc": 5,
       "ldc": 5,
       "foc": 5
@@ -232279,7 +233470,7 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
+      "hg4": 1,
       "hg5": 1,
       "dc": 1,
       "sh4": 1,
@@ -235067,6 +236258,35 @@
     }
   },
   {
+    "id": "SID_真奮激・不治の幻煙",
+    "owner_ids": [
+      "PID_救世ヴェロニカ"
+    ],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "SID_真あなたのシャロン",
     "owner_ids": [
       "PID_水着シャロン"
@@ -235542,8 +236762,8 @@
     "required_slots": {
       "g4": 4,
       "hg": 1,
-      "hg4": 4,
-      "hg5": 1,
+      "hg4": 1,
+      "hg5": 4,
       "dc": 1,
       "sh4": 1,
       "gsr": 1,
@@ -237277,6 +238497,12 @@
           "month": 3,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -237356,6 +238582,12 @@
           "month": 3,
           "rarity": 4,
           "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -237433,6 +238665,12 @@
         {
           "year": 2026,
           "month": 3,
+          "rarity": 4,
+          "cost": 100
+        },
+        {
+          "year": 2026,
+          "month": 12,
           "rarity": 4,
           "cost": 100
         }
@@ -238745,6 +239983,35 @@
           "cost": 100
         }
       ]
+    }
+  },
+  {
+    "id": "SID_歴戦の武の斧",
+    "owner_ids": [
+      "PID_バッカニア"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": true,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    },
+    "olrwo": {
+      "hg": 4
     }
   },
   {
@@ -244266,6 +245533,12 @@
           "month": 8,
           "rarity": 5,
           "cost": 300
+        },
+        {
+          "year": 2026,
+          "month": 12,
+          "rarity": 4,
+          "cost": 100
         }
       ]
     }
@@ -244754,6 +246027,35 @@
           "cost": 100
         }
       ]
+    }
+  },
+  {
+    "id": "SID_風任せ",
+    "owner_ids": [
+      "PID_魔器シロッコ"
+    ],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
