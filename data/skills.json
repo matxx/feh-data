@@ -26604,8 +26604,9 @@
     "might": 16,
     "has_refine": true,
     "refines_max_sp": 400,
-    "release_date": "2022-11-19",
-    "version": "6.11"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_妹思いの兄の槍_一",
@@ -26621,8 +26622,9 @@
     "range": 1,
     "might": 16,
     "refine_kind": "skill1",
-    "release_date": "2022-11-19",
-    "version": "6.11"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_慈愛の王女の魔力",
@@ -37836,8 +37838,9 @@
     "range": 2,
     "might": 14,
     "refine_kind": "skill1",
-    "release_date": "2022-03-18",
-    "version": "6.3"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_ダイムサンダ",
@@ -59353,8 +59356,9 @@
     "range": 1,
     "might": 16,
     "refine_kind": "skill1",
-    "release_date": "2022-05-10",
-    "version": "6.5"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_ライブ",
@@ -87351,8 +87355,9 @@
     "range": 1,
     "might": 14,
     "refine_kind": "skill1",
-    "release_date": "2021-07-07",
-    "version": "5.7"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_断絶のブレス",
@@ -116717,8 +116722,9 @@
     "range": 2,
     "might": 14,
     "refine_kind": "skill1",
-    "release_date": "2022-04-18",
-    "version": "6.4"
+    "release_date": "2026-12-07",
+    "release_date_verified": "manually",
+    "version": "11.0"
   },
   {
     "id": "SID_雷霆",
