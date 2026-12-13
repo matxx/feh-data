@@ -1,15 +1,21 @@
 #!/usr/bin/env ruby
 
 require 'aws-sdk-s3'
+require 'dotenv'
 
-Aws.config[:region] = ENV.fetch('FEH_S3_REGION')
+Dotenv.load(File.expand_path('../.env', __dir__))
+
+# get the latest commits first, so that bin/2_commit.sh can push without conflicts
+system('git', 'pull', '--ff-only', 'origin', 'main', exception: true)
+
+Aws.config[:region] = ENV.fetch('S3_REGION')
 Aws.config[:credentials] = Aws::Credentials.new(
-  ENV.fetch('FEH_S3_ACCESS_KEY_ID'),
-  ENV.fetch('FEH_S3_SECRET_ACCESS_KEY'),
+  ENV.fetch('S3_ACCESS_KEY_ID'),
+  ENV.fetch('S3_SECRET_ACCESS_KEY'),
 )
 
 tm = Aws::S3::TransferManager.new
-bucket_name = ENV.fetch('FEH_S3_BUCKET_NAME')
+bucket_name = ENV.fetch('S3_BUCKET_NAME')
 bucket = Aws::S3::Bucket.new(bucket_name)
 bucket.objects(prefix: 'exports').each do |obj|
   next if obj.key.include?('errors')

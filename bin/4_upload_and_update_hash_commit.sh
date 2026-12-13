@@ -5,14 +5,18 @@ hash = `git rev-parse HEAD`.strip
 # upload files to s3
 
 require 'aws-sdk-s3'
+require 'dotenv'
+require 'json'
 
-Aws.config[:region] = ENV.fetch('FEH_S3_REGION')
+Dotenv.load(File.expand_path('../.env', __dir__))
+
+Aws.config[:region] = ENV.fetch('S3_REGION')
 Aws.config[:credentials] = Aws::Credentials.new(
-  ENV.fetch('FEH_S3_ACCESS_KEY_ID'),
-  ENV.fetch('FEH_S3_SECRET_ACCESS_KEY'),
+  ENV.fetch('S3_ACCESS_KEY_ID'),
+  ENV.fetch('S3_SECRET_ACCESS_KEY'),
 )
 
-bucket_name = ENV.fetch('FEH_S3_BUCKET_NAME')
+bucket_name = ENV.fetch('S3_BUCKET_NAME')
 tm = Aws::S3::TransferManager.new
 Dir['data/*.json'].each do |filename|
   key = "commits/#{hash}/#{filename.gsub(%r{\Adata/}, '')}"
@@ -21,22 +25,30 @@ Dir['data/*.json'].each do |filename|
   end
 end
 
-# update local env variables
+# update local env variables (only exist on a dev machine, not in CI)
 
-matxx_path = File.expand_path('~/matxx.sh')
-content = File.read(matxx_path)
-content.sub!(/^export FEH_PEELER_COMMIT_HASH=.*$/, "export FEH_PEELER_COMMIT_HASH=#{hash}")
-File.write(matxx_path, content)
+def replace_in_file(path, regexp, replacement)
+  return unless File.exist?(path)
 
-peeler_path = File.expand_path('../feh-peeler/.env')
-content = File.read(peeler_path)
-content.sub!(/^NUXT_PUBLIC_COMMIT_HASH=.*$/, "NUXT_PUBLIC_COMMIT_HASH=#{hash}")
-File.write(peeler_path, content)
+  content = File.read(path)
+  content.sub!(regexp, replacement)
+  File.write(path, content)
+end
+
+replace_in_file(
+  File.expand_path('~/matxx.sh'),
+  /^export FEH_PEELER_COMMIT_HASH=.*$/,
+  "export FEH_PEELER_COMMIT_HASH=#{hash}",
+)
+replace_in_file(
+  File.expand_path('../feh-peeler/.env'),
+  /^NUXT_PUBLIC_COMMIT_HASH=.*$/,
+  "NUXT_PUBLIC_COMMIT_HASH=#{hash}",
+)
 
 # update cloudflare worker secret
 
 require 'net/http'
-require 'json'
 require 'uri'
 
 account_id  = ENV.fetch('CLOUDFLARE_ACCOUNT_ID')

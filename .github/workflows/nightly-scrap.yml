@@ -1,0 +1,151 @@
+name: Nightly scrap
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # every day at midnight (UTC)
+  workflow_dispatch:
+
+concurrency:
+  group: nightly-scrap
+  cancel-in-progress: false
+
+permissions:
+  contents: write # bin/2_commit.sh pushes to main
+
+defaults:
+  run:
+    shell: bash # implies -eo pipefail, so `script | tee` fails when the script fails
+
+jobs:
+  scrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      LOG_DIR: ${{ github.workspace }}/logs
+      S3_REGION: ${{ secrets.S3_REGION }}
+      S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+      S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+      S3_BUCKET_NAME: ${{ secrets.S3_BUCKET_NAME }}
+      WIKIBOT_USERNAME: ${{ secrets.WIKIBOT_USERNAME }}
+      WIKIBOT_PASSWORD: ${{ secrets.WIKIBOT_PASSWORD }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: Prepare logs
+        run: |
+          mkdir -p "$LOG_DIR"
+          echo "Setup" > "$LOG_DIR/current_step"
+
+      - uses: actions/checkout@v4
+        with:
+          repository: matxx/feh-data
+          ref: main
+          path: feh-data
+
+      - uses: actions/checkout@v4
+        with:
+          repository: matxx/feh-scrapper
+          ref: main
+          path: feh-scrapper
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4.1'
+          working-directory: feh-scrapper
+          bundler-cache: true
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4.1'
+          working-directory: feh-data
+          bundler-cache: true
+
+      - name: Get feh-data commit hash
+        working-directory: feh-data
+        run: |
+          echo "Get feh-data commit hash" > "$LOG_DIR/current_step"
+          {
+            hash=$(git rev-parse HEAD)
+            echo "COMMIT_HASH=$hash" >> "$GITHUB_ENV"
+            echo "feh-data main is at $hash"
+            url="https://data.feh-peeler.com/commits/$hash/skills.json"
+            if ! curl -sfI "$url" > /dev/null; then
+              echo "$url is not available: was bin/4_upload_and_update_hash_commit.sh run after the last commit on main?"
+              exit 1
+            fi
+          } 2>&1 | tee "$LOG_DIR/0_commit_hash.log"
+
+      - name: Scrap everything
+        working-directory: feh-scrapper
+        run: |
+          echo "Scrap everything (feh-scrapper bin/1_scrap_all.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/1_scrap_all.sh 2>&1 | tee "$LOG_DIR/1_scrap_all.log"
+
+      - name: Download exports
+        id: download
+        working-directory: feh-data
+        run: |
+          echo "Download exports (bin/1_download.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/1_download.sh 2>&1 | tee "$LOG_DIR/1_download.log"
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "No changes in data/, stopping here."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git status --short -- data
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push
+        if: steps.download.outputs.changed == 'true'
+        working-directory: feh-data
+        run: |
+          echo "Commit and push (bin/2_commit.sh)" > "$LOG_DIR/current_step"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bundle exec bin/2_commit.sh 2>&1 | tee "$LOG_DIR/2_commit.log"
+
+      - name: Check for errors
+        if: steps.download.outputs.changed == 'true'
+        working-directory: feh-data
+        run: |
+          echo "Check for errors (bin/3_check_for_errors.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/3_check_for_errors.sh 2>&1 | tee "$LOG_DIR/3_check_for_errors.log"
+
+      - name: Upload and update commit hash
+        if: steps.download.outputs.changed == 'true'
+        working-directory: feh-data
+        run: |
+          echo "Upload and update commit hash (bin/4_upload_and_update_hash_commit.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/4_upload_and_update_hash_commit.sh 2>&1 | tee "$LOG_DIR/4_upload.log"
+
+      - name: Report failure
+        if: failure()
+        run: |
+          step=$(cat "$LOG_DIR/current_step" 2>/dev/null || echo "unknown")
+          last_log=$(ls -t "$LOG_DIR"/*.log 2>/dev/null | head -n 1 || true)
+          {
+            echo "Failed step: $step"
+            echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            if [ -n "$last_log" ]; then
+              echo "Last 200 lines of $(basename "$last_log"):"
+              echo
+              tail -n 200 "$last_log"
+            else
+              echo "No script log, see the run for details."
+            fi
+          } > "$LOG_DIR/report.txt"
+          {
+            echo '```'
+            cat "$LOG_DIR/report.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=Nightly scrap failed::$step"
+
+      - name: Upload logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs
+          path: ${{ env.LOG_DIR }}/*.log
+          retention-days: 14

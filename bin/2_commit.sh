@@ -2,7 +2,15 @@
 
 require 'date'
 
-if `git status --porcelain`.split("\n").any? { |line| line.include?('data/') }
-  `git commit data/* -m "chore: #{Date.today.strftime('%Y-%m-%d')} update"`
-  `git push origin`
+def run!(*cmd)
+  system(*cmd, exception: true)
 end
+
+if `git status --porcelain -- data`.strip.empty?
+  puts 'no changes in data/, nothing to commit'
+  exit
+end
+
+run!('git', 'add', 'data')
+run!('git', 'commit', '-m', "chore: #{Date.today.strftime('%Y-%m-%d')} update")
+run!('git', 'push', 'origin', 'HEAD:main')

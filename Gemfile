@@ -5,3 +5,4 @@ source 'https://rubygems.org'
 ruby '3.4.1'
 
 gem 'aws-sdk-s3', '~> 1.183'
+gem 'dotenv'

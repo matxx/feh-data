@@ -18,8 +18,9 @@ if errors.any?
   lines = []
   errors.each do |file, errs|
     lines << "- erreurs dans le fichier : #{file}"
-    lines << %{-- #{errs[:no_weapon_restriction]}" sans restriction (`"weapons": null`)}
-    lines << %{-- #{errs[:empty_weapon_restriction]}" aucune restriction (`"can_use": []`)}
+    lines << %{-- #{errs[:no_weapon_restriction]} sans restriction (`"weapons": null`)}
+    lines << %{-- #{errs[:empty_weapon_restriction]} aucune restriction (`"can_use": []`)}
   end
   puts lines.join("\n")
+  exit 1
 end
