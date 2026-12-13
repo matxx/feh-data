@@ -42,6 +42,12 @@ jobs:
           ref: main
           path: feh-data
 
+      - name: Configure git
+        working-directory: feh-data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
       - uses: actions/checkout@v4
         with:
           repository: matxx/feh-scrapper
@@ -100,16 +106,14 @@ jobs:
         working-directory: feh-data
         run: |
           echo "Commit and push (bin/2_commit.sh)" > "$LOG_DIR/current_step"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           bundle exec bin/2_commit.sh 2>&1 | tee "$LOG_DIR/2_commit.log"
 
-      - name: Check for errors
+      - name: Fix weapons restrictions
         if: steps.download.outputs.changed == 'true'
         working-directory: feh-data
         run: |
-          echo "Check for errors (bin/3_check_for_errors.sh)" > "$LOG_DIR/current_step"
-          bundle exec bin/3_check_for_errors.sh 2>&1 | tee "$LOG_DIR/3_check_for_errors.log"
+          echo "Fix weapons restrictions (bin/3_fix_weapons_restrictions.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/3_fix_weapons_restrictions.sh 2>&1 | tee "$LOG_DIR/3_fix_weapons_restrictions.log"
 
       - name: Upload and update commit hash
         if: steps.download.outputs.changed == 'true'
