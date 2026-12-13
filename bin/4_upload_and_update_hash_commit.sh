@@ -25,7 +25,8 @@ Dir['data/*.json'].each do |filename|
   end
 end
 
-# point feh-peeler to this commit: it reads the hash from commits/latest.json (cached 5 minutes)
+# point feh-peeler and feh-scrapper to this commit: they read the hash from commits/latest.json
+# (feh-peeler caches it 5 minutes)
 # uploaded last, once every file of the commit is available
 
 s3 = Aws::S3::Client.new
@@ -36,23 +37,5 @@ s3.put_object(
   content_type: 'application/json',
   cache_control: 'max-age=300',
 )
-
-# update local env variables (only exist on a dev machine, not in CI)
-
-def set_env_var(path, name, value)
-  return unless File.exist?(path)
-
-  content = File.read(path)
-  line = "#{name}=#{value}"
-  if content.match?(/^#{name}=/)
-    content.sub!(/^#{name}=.*$/, line)
-  else
-    content << "\n" unless content.empty? || content.end_with?("\n")
-    content << "#{line}\n"
-  end
-  File.write(path, content)
-end
-
-set_env_var(File.expand_path('../../feh-peeler/.env', __dir__), 'NUXT_PUBLIC_COMMIT_HASH', hash)
 
 puts hash
