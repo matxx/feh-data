@@ -25,45 +25,35 @@ Dir['data/*.json'].each do |filename|
   end
 end
 
+# point feh-peeler to this commit: it reads the hash from commits/latest.json (cached 5 minutes)
+# uploaded last, once every file of the commit is available
+
+s3 = Aws::S3::Client.new
+s3.put_object(
+  bucket: bucket_name,
+  key: 'commits/latest.json',
+  body: JSON.dump({ commit_hash: hash }),
+  content_type: 'application/json',
+  cache_control: 'max-age=300',
+)
+
 # update local env variables (only exist on a dev machine, not in CI)
 
-def replace_in_file(path, regexp, replacement)
+def set_env_var(path, name, value)
   return unless File.exist?(path)
 
   content = File.read(path)
-  content.sub!(regexp, replacement)
+  line = "#{name}=#{value}"
+  if content.match?(/^#{name}=/)
+    content.sub!(/^#{name}=.*$/, line)
+  else
+    content << "\n" unless content.empty? || content.end_with?("\n")
+    content << "#{line}\n"
+  end
   File.write(path, content)
 end
 
-replace_in_file(
-  File.expand_path('~/matxx.sh'),
-  /^export FEH_PEELER_COMMIT_HASH=.*$/,
-  "export FEH_PEELER_COMMIT_HASH=#{hash}",
-)
-replace_in_file(
-  File.expand_path('../feh-peeler/.env'),
-  /^NUXT_PUBLIC_COMMIT_HASH=.*$/,
-  "NUXT_PUBLIC_COMMIT_HASH=#{hash}",
-)
-
-# update cloudflare worker secret
-
-require 'net/http'
-require 'uri'
-
-account_id  = ENV.fetch('CLOUDFLARE_ACCOUNT_ID')
-api_token   = ENV.fetch('CLOUDFLARE_API_TOKEN')
-script_name = 'feh-peeler'
-
-uri = URI("https://api.cloudflare.com/client/v4/accounts/#{account_id}/workers/scripts/#{script_name}/secrets")
-
-req = Net::HTTP::Put.new(uri, {
-  'Authorization' => "Bearer #{api_token}",
-  'Content-Type' => 'application/json',
-})
-req.body = { name: 'NUXT_PUBLIC_COMMIT_HASH', text: hash, type: 'secret_text' }.to_json
-
-res = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { |http| http.request(req) }
-raise "Cloudflare API error: #{res.code} #{res.body}" unless res.is_a?(Net::HTTPSuccess)
+set_env_var(File.expand_path('../../feh-peeler/.env', __dir__), 'NUXT_PUBLIC_COMMIT_HASH', hash)
+set_env_var(File.expand_path('../../feh-scrapper/.env', __dir__), 'COMMIT_HASH', hash)
 
 puts hash
