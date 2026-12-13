@@ -64,21 +64,6 @@ jobs:
           working-directory: feh-data
           bundler-cache: true
 
-      - name: Get feh-data commit hash
-        working-directory: feh-data
-        run: |
-          echo "Get feh-data commit hash" > "$LOG_DIR/current_step"
-          {
-            hash=$(git rev-parse HEAD)
-            echo "COMMIT_HASH=$hash" >> "$GITHUB_ENV"
-            echo "feh-data main is at $hash"
-            url="https://data.feh-peeler.com/commits/$hash/skills.json"
-            if ! curl -sfI "$url" > /dev/null; then
-              echo "$url is not available: was bin/4_upload_and_update_hash_commit.sh run after the last commit on main?"
-              exit 1
-            fi
-          } 2>&1 | tee "$LOG_DIR/0_commit_hash.log"
-
       - name: Scrap everything
         working-directory: feh-scrapper
         run: |

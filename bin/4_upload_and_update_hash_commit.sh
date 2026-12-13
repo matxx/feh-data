@@ -54,6 +54,5 @@ def set_env_var(path, name, value)
 end
 
 set_env_var(File.expand_path('../../feh-peeler/.env', __dir__), 'NUXT_PUBLIC_COMMIT_HASH', hash)
-set_env_var(File.expand_path('../../feh-scrapper/.env', __dir__), 'COMMIT_HASH', hash)
 
 puts hash
