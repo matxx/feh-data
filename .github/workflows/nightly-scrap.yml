@@ -28,6 +28,7 @@ jobs:
       S3_BUCKET_NAME: ${{ secrets.S3_BUCKET_NAME }}
       WIKIBOT_USERNAME: ${{ secrets.WIKIBOT_USERNAME }}
       WIKIBOT_PASSWORD: ${{ secrets.WIKIBOT_PASSWORD }}
+      PROXY_URL: ${{ secrets.PROXY_URL }} # Game8 blocks GitHub runner IPs
     steps:
       - name: Prepare logs
         run: |
