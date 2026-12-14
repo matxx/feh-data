@@ -10057,5 +10057,40 @@
     "recommended_boon": "spd",
     "recommended_bane": "def",
     "recommended_plus10": null
+  },
+  {
+    "id": "PID_魔器シロッコ",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_ムウ",
+    "game8_rating": "9.0",
+    "recommended_boon": "spd",
+    "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_響心オリンピア",
+    "game8_rating": "9.5",
+    "recommended_boon": "res",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_救世ヴェロニカ",
+    "game8_rating": "9.9",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_バッカニア",
+    "game8_rating": "9.0",
+    "recommended_boon": "def",
+    "recommended_bane": "res",
+    "recommended_plus10": null
   }
 ]
