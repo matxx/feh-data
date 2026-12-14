@@ -54,13 +54,13 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.1'
+          ruby-version: '3.4'
           working-directory: feh-scrapper
           bundler-cache: true
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.1'
+          ruby-version: '3.4'
           working-directory: feh-data
           bundler-cache: true
 

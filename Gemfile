@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-ruby '3.4.1'
+ruby '~> 3.4'
 
 gem 'aws-sdk-s3', '~> 1.183'
 gem 'dotenv'
