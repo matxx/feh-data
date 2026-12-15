@@ -12715,13 +12715,15 @@
     "id": "PID_冬祭エリンシア",
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
       "foc": false
     },
-    "lowest_rarity": {},
+    "lowest_rarity": {
+      "ssp": 5
+    },
     "skill_ids": [
       "SID_ウィークショット",
       "SID_凶鳥の一撃",
@@ -16206,13 +16208,15 @@
     "id": "PID_比翼フォトナ",
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
       "foc": false
     },
-    "lowest_rarity": {},
+    "lowest_rarity": {
+      "ssp": 5
+    },
     "skill_ids": [
       "DUO_PID_比翼フォトナ",
       "SID_ジャムセッション",
@@ -20489,14 +20493,14 @@
     "id": "PID_魔器冬祭コウカ",
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "lowest_rarity": {
-      "foc": 5
+      "ssp": 5
     },
     "skill_ids": [
       "SID_ウインド",
@@ -51096,13 +51100,15 @@
     "id": "PID_冬祭ユーリス",
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
       "foc": false
     },
-    "lowest_rarity": {},
+    "lowest_rarity": {
+      "ssp": 5
+    },
     "skill_ids": [
       "SID_トリック",
       "SID_入れ替え",

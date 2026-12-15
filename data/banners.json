@@ -14039,6 +14039,10 @@
       {
         "start_time": "2026-02-22 07:00:00",
         "end_time": "2026-03-01 06:59:59"
+      },
+      {
+        "start_time": "2026-12-20 07:00:00",
+        "end_time": "2026-12-27 06:59:59"
       }
     ],
     "unit_ids": [
@@ -21115,6 +21119,10 @@
       {
         "start_time": "2025-11-02 07:00:00",
         "end_time": "2025-11-09 06:59:59"
+      },
+      {
+        "start_time": "2026-12-20 07:00:00",
+        "end_time": "2026-12-27 06:59:59"
       }
     ],
     "unit_ids": [
@@ -26779,6 +26787,12 @@
     "fandom_id": "Focus%3A_Weekly_Revival_133",
     "start_time": "2026-10-04 07:00:00",
     "end_time": "2026-10-11 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-20 07:00:00",
+        "end_time": "2026-12-27 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_響心アイビー",
       "PID_響心エイリーク",
@@ -27153,8 +27167,8 @@
     ]
   },
   {
-    "name": "New Heroes Return (Dec 2026)",
-    "fandom_id": "New_Heroes_Return_%28Dec_2026%29",
+    "name": "New Heroes Return (Dec 2, 2026)",
+    "fandom_id": "New_Heroes_Return_%28Dec_2%2C_2026%29",
     "start_time": "2026-12-02 07:00:00",
     "end_time": "2026-12-16 06:59:59",
     "unit_ids": [
@@ -27223,6 +27237,41 @@
       "PID_スカビオサ2",
       "PID_響心アクア",
       "PID_魔器オルテンシア"
+    ]
+  },
+  {
+    "name": "Focus: Tempest Trials (Daughters Finale)",
+    "fandom_id": "Focus%3A_Tempest_Trials_%28Daughters_Finale%29",
+    "start_time": "2026-12-14 07:00:00",
+    "end_time": "2026-12-25 06:59:59",
+    "unit_ids": [
+      "PID_エリンシア",
+      "PID_ユーリス",
+      "PID_ルキノ"
+    ]
+  },
+  {
+    "name": "Festival Roots",
+    "fandom_id": "Festival_Roots_%28Focus%29",
+    "start_time": "2026-12-15 07:00:00",
+    "end_time": "2027-01-18 06:59:59",
+    "unit_ids": [
+      "PID_冬祭エリンシア",
+      "PID_冬祭ユーリス",
+      "PID_比翼フォトナ",
+      "PID_魔器冬祭コウカ"
+    ]
+  },
+  {
+    "name": "Focus: Hall of Forms (Dec 2026)",
+    "fandom_id": "Focus%3A_Hall_of_Forms_%28Dec_2026%29",
+    "start_time": "2026-12-17 07:00:00",
+    "end_time": "2027-01-07 06:59:59",
+    "unit_ids": [
+      "PID_伝承アイラ",
+      "PID_比翼ユリア",
+      "PID_花嫁ティニー",
+      "PID_花嫁ラクチェ"
     ]
   }
 ]
