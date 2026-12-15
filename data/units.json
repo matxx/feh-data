@@ -10369,6 +10369,34 @@
     "skills_max_sp": 2550
   },
   {
+    "id": "PID_冬祭エリンシア",
+    "fandom_id": "Elincia%3A_Serene_Heart",
+    "name": "Elincia",
+    "title": "Serene Heart",
+    "full_name": "Elincia: Serene Heart",
+    "abbreviated_name": "W!Elincia",
+    "theme": "winter",
+    "gender": "F",
+    "move_type": "Flying",
+    "weapon_type": "Colorless Bow",
+    "games": [
+      "Fire Emblem: Radiant Dawn"
+    ],
+    "id_int": 1446,
+    "origin": "090000200100",
+    "book": 10,
+    "max_df": 5,
+    "is_special": true,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "game8_id": "651235",
+    "guide_id": "09002001001446-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/fc/Elincia_Serene_Heart_Face_FC.webp/revision/latest?cb=20261215050022",
+    "bst": 199,
+    "max_score": 768,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_伝承エリンシア",
     "fandom_id": "Elincia%3A_Undaunted_Queen",
     "name": "Elincia",
@@ -13088,6 +13116,36 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d2/Forsyth_Loyal_Lieutenant_Face_FC.webp/revision/latest?cb=20191021044756",
     "bst": 179,
     "max_score": 760,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_比翼フォトナ",
+    "fandom_id": "Fortuna%3A_Snowy_Feathers",
+    "name": "Fortuna",
+    "title": "Snowy Feathers",
+    "full_name": "Fortuna: Snowy Feathers",
+    "abbreviated_name": "W!Fortuna",
+    "theme": "winter",
+    "gender": "FM",
+    "move_type": "Flying",
+    "weapon_type": "Red Breath",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1443,
+    "origin": "160002000900",
+    "book": 10,
+    "max_df": 5,
+    "is_special": true,
+    "is_duo": true,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "game8_id": "651237",
+    "guide_id": "16020009001443-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ae/Fortuna_Snowy_Feathers_Face_FC.webp/revision/latest?cb=20261215050132",
+    "bst": 210,
+    "duel_score": 225,
+    "max_score": 778,
     "skills_max_sp": 2600
   },
   {
@@ -16513,6 +16571,33 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bf/Homer_Traveling_Bard_Face_FC.webp/revision/latest?cb=20250718045908",
     "bst": 188,
     "max_score": 762,
+    "skills_max_sp": 2550
+  },
+  {
+    "id": "PID_魔器冬祭コウカ",
+    "fandom_id": "Hong_Hua%3A_Merry_Vermilion",
+    "name": "Hong Hua",
+    "title": "Merry Vermilion",
+    "full_name": "Hong Hua: Merry Vermilion",
+    "abbreviated_name": "R!Hong Hua",
+    "gender": "F",
+    "move_type": "Infantry",
+    "weapon_type": "Green Tome",
+    "games": [
+      "Fire Emblem: Fortune's Weave"
+    ],
+    "id_int": 1444,
+    "origin": "160001001700",
+    "book": 10,
+    "max_df": 5,
+    "is_rearmed": true,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "game8_id": "651236",
+    "guide_id": "16010017001444-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/77/Hong_Hua_Merry_Vermilion_Face_FC.webp/revision/latest?cb=20261215050207",
+    "bst": 199,
+    "max_score": 766,
     "skills_max_sp": 2550
   },
   {
@@ -40840,6 +40925,34 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f2/Yuri_Ashen_Valiant_Face_FC.webp/revision/latest?cb=20210917064503",
     "bst": 177,
     "max_score": 760,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_冬祭ユーリス",
+    "fandom_id": "Yuri%3A_Fading_Shadow",
+    "name": "Yuri",
+    "title": "Fading Shadow",
+    "full_name": "Yuri: Fading Shadow",
+    "abbreviated_name": "W!Yuri",
+    "theme": "winter",
+    "gender": "M",
+    "move_type": "Cavalry",
+    "weapon_type": "Blue Dagger",
+    "games": [
+      "Fire Emblem: Three Houses"
+    ],
+    "id_int": 1445,
+    "origin": "120000450100",
+    "book": 10,
+    "max_df": 5,
+    "is_special": true,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "game8_id": "651234",
+    "guide_id": "12004501001445-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f3/Yuri_Fading_Shadow_Face_FC.webp/revision/latest?cb=20261215050057",
+    "bst": 196,
+    "max_score": 768,
     "skills_max_sp": 2600
   },
   {

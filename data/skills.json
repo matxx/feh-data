@@ -2186,6 +2186,31 @@
     ]
   },
   {
+    "id": "SID_牽制射撃・攻速吸収",
+    "game8_id": "651229",
+    "fandom_id": "A_S_Taker_Quell",
+    "name": "A/S Taker Quell",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/cf/A_S_Taker_Quell.png/revision/latest?cb=20261215072703",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Bow"
+        ]
+      }
+    },
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_速さ守備封じ2"
+    ]
+  },
+  {
     "id": "SID_攻速信念・弱化無効",
     "game8_id": "608811",
     "fandom_id": "A_S_Tenet_Hone",
@@ -3809,6 +3834,19 @@
     ]
   },
   {
+    "id": "SID_魔力増幅",
+    "game8_id": "651225",
+    "fandom_id": "Amplify_Magic",
+    "name": "Amplify Magic",
+    "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/44/Amplify_Magic.png/revision/latest?cb=20261215072653",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-12-15",
+    "version": "11.0"
+  },
+  {
     "id": "SID_すべて読めていた",
     "game8_id": "561612",
     "fandom_id": "An_Open_Book",
@@ -5159,6 +5197,36 @@
     "version": "7.7",
     "downgrade_ids": [
       "SID_銀の弓"
+    ]
+  },
+  {
+    "id": "SID_魔器・冬祭のケーキ",
+    "game8_id": "651222",
+    "fandom_id": "Arcane_Dessert",
+    "name": "Arcane Dessert",
+    "category": "weapon",
+    "weapon_type": "Green Tome",
+    "is_arcane": true,
+    "sp": 300,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 350,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "Green Tome"
+        ]
+      }
+    },
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_レクスカリバー"
     ]
   },
   {
@@ -37147,6 +37215,31 @@
     ]
   },
   {
+    "id": "SID_魔の神髄・鴉",
+    "game8_id": "651228",
+    "fandom_id": "Demonic_Raven",
+    "name": "Demonic Raven",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/1a/Demonic_Raven.png/revision/latest?cb=20261215072735",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome"
+        ]
+      }
+    },
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_奥の手・魔道3"
+    ]
+  },
+  {
     "id": "SID_魔の神髄・枷",
     "game8_id": "616100",
     "fandom_id": "Demonic_Shackle",
@@ -37969,7 +38062,8 @@
       "SID_罠解除・流言",
       "SID_罠解除4",
       "SID_罠解除・周到",
-      "SID_罠解除・神速"
+      "SID_罠解除・神速",
+      "SID_流言・超神速"
     ],
     "downgrade_ids": [
       "SID_罠解除2"
@@ -40518,7 +40612,8 @@
     "upgrade_ids": [
       "SID_長距離ブレス",
       "SID_竜の逆鱗4",
-      "SID_竜の堅鱗"
+      "SID_竜の堅鱗",
+      "SID_遠距離ブレス"
     ],
     "downgrade_ids": [
       "SID_竜の逆鱗2"
@@ -45533,6 +45628,31 @@
     "version": "8.6"
   },
   {
+    "id": "SID_遠距離ブレス",
+    "game8_id": "651227",
+    "fandom_id": "Faraway_Breath",
+    "name": "Faraway Breath",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b8/Faraway_Breath.png/revision/latest?cb=20261215072725",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Breath"
+        ]
+      }
+    },
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_竜の逆鱗3"
+    ]
+  },
+  {
     "id": "SID_農具",
     "game8_id": "429164",
     "fandom_id": "Farmer%27s_Tool",
@@ -45712,6 +45832,24 @@
     "version": "7.5",
     "downgrade_ids": [
       "SID_引き戻し"
+    ]
+  },
+  {
+    "id": "SID_運命と救済の聖具",
+    "game8_id": "651221",
+    "fandom_id": "Fated_Salvation",
+    "name": "Fated Salvation",
+    "category": "weapon",
+    "weapon_type": "All Breath",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 16,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_灼熱のブレス"
     ]
   },
   {
@@ -48330,6 +48468,7 @@
       "SID_永生のブレス",
       "SID_邪竜のブレス",
       "SID_神舞のブレス",
+      "SID_運命と救済の聖具",
       "SID_邪神のブレス",
       "SID_邪竜の御子の体術",
       "SID_邪竜石・屠",
@@ -55128,6 +55267,19 @@
     "downgrade_ids": [
       "SID_流星"
     ]
+  },
+  {
+    "id": "SID_運命の女神",
+    "game8_id": "651233",
+    "fandom_id": "Goddess_of_Fate",
+    "name": "Goddess of Fate",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d2/Goddess_of_Fate.png/revision/latest?cb=20261215072745",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-12-15",
+    "version": "11.0"
   },
   {
     "id": "SID_女神姉妹の手毬",
@@ -72418,6 +72570,7 @@
     "version": "8.4",
     "upgrade_ids": [
       "SID_魔の神髄・不屈",
+      "SID_魔の神髄・鴉",
       "SID_魔の神髄・枷",
       "SID_奥の手・魔道4"
     ],
@@ -75062,6 +75215,24 @@
     "tier": 1,
     "release_date": "2025-10-07",
     "version": "9.10"
+  },
+  {
+    "id": "SID_凍月の聖夜の鐘",
+    "game8_id": "651224",
+    "fandom_id": "Moonlit_Yule_Bell",
+    "name": "Moonlit Yule Bell",
+    "category": "weapon",
+    "weapon_type": "All Dagger",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_銀の暗器"
+    ]
   },
   {
     "id": "SID_誰彼のブレス",
@@ -83550,6 +83721,31 @@
     "version": "10.4"
   },
   {
+    "id": "SID_流言・超神速",
+    "game8_id": "651230",
+    "fandom_id": "Puissant_Rumor",
+    "name": "Puissant Rumor",
+    "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/12/Puissant_Rumor.png/revision/latest?cb=20261215072714",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Dagger"
+        ]
+      }
+    },
+    "release_date": "2026-12-15",
+    "version": "11.0",
+    "downgrade_ids": [
+      "SID_罠解除3"
+    ]
+  },
+  {
     "id": "SID_超神速・奥義の旋風",
     "game8_id": "627421",
     "fandom_id": "Puissant_Squall",
@@ -84032,6 +84228,19 @@
     "tier": 1,
     "release_date": "2025-02-07",
     "version": "9.2"
+  },
+  {
+    "id": "SID_正真ドローミの鎖環",
+    "game8_id": "651231",
+    "fandom_id": "Pure_Dromi",
+    "name": "Pure Dromi",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3a/Pure_Dromi.png/revision/latest?cb=20261215072756",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-12-15",
+    "version": "11.0"
   },
   {
     "id": "SID_正真執着",
@@ -90604,6 +90813,7 @@
     "version": "1.0",
     "upgrade_ids": [
       "SID_魔器カリブルヌス",
+      "SID_魔器・冬祭のケーキ",
       "SID_魔器・業火の理書",
       "SID_大賢者の書",
       "SID_妖艶なる夜の書",
@@ -92198,6 +92408,27 @@
     ],
     "release_date": "2026-03-30",
     "version": "10.3",
+    "downgrade_ids": [
+      "SID_銀の弓"
+    ]
+  },
+  {
+    "id": "SID_女王の冬祭の弓",
+    "game8_id": "651223",
+    "fandom_id": "Royal_Frost_Bow",
+    "name": "Royal Frost Bow",
+    "category": "weapon",
+    "weapon_type": "All Bow",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 2,
+    "might": 14,
+    "eff": [
+      "flying"
+    ],
+    "release_date": "2026-12-15",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_銀の弓"
     ]
@@ -96178,6 +96409,7 @@
     "release_date": "2019-03-08",
     "version": "3.3",
     "upgrade_ids": [
+      "SID_牽制射撃・攻速吸収",
       "SID_牽制射撃・強化無効",
       "SID_速さ守備封じ3"
     ],
@@ -99283,6 +99515,7 @@
       "SID_涙目の速射弓",
       "SID_透き通る玻璃の弓",
       "SID_聖王女の弓",
+      "SID_女王の冬祭の弓",
       "SID_草原の狩人の弓",
       "SID_悠久の黄砂の絆弓",
       "SID_自警団長の弓",
@@ -99388,6 +99621,7 @@
       "SID_原初の炎の太鼓",
       "SID_サンダーダガー",
       "SID_リフィア",
+      "SID_凍月の聖夜の鐘",
       "SID_くノ一の飛刀",
       "SID_ニザヴェリルの花",
       "SID_戦神の誓いの短剣",
@@ -107567,6 +107801,19 @@
     "release_date": "2025-05-07",
     "release_date_verified": "manually",
     "version": "9.5"
+  },
+  {
+    "id": "SID_真クリミアの心",
+    "game8_id": "651232",
+    "fandom_id": "Spirit_of_Crimea",
+    "name": "Spirit of Crimea",
+    "category": "passivec",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/43/Spirit_of_Crimea.png/revision/latest?cb=20261215072807",
+    "is_prf": true,
+    "sp": 300,
+    "tier": 1,
+    "release_date": "2026-12-15",
+    "version": "11.0"
   },
   {
     "id": "SID_士気旺盛の斧",
@@ -143470,6 +143717,78 @@
     ]
   },
   {
+    "id": "SSID_速さ守備の凪1",
+    "fandom_id": "Lull_Spd_Def",
+    "name": "Lull Spd/Def 1",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/31/Lull_Spd_Def_1.png/revision/latest?cb=20190722062311",
+    "sp": 60,
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry",
+          "Cavalry"
+        ]
+      },
+      "weapons": {
+        "none": true
+      }
+    },
+    "upgrade_ids": [
+      "SSID_速さ守備の凪2"
+    ]
+  },
+  {
+    "id": "SSID_速さ守備の凪2",
+    "fandom_id": "Lull_Spd_Def",
+    "name": "Lull Spd/Def 2",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3f/Lull_Spd_Def_2.png/revision/latest?cb=20190722062313",
+    "sp": 120,
+    "tier": 2,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry",
+          "Cavalry"
+        ]
+      },
+      "weapons": {
+        "none": true
+      }
+    },
+    "upgrade_ids": [
+      "SSID_速さ守備の凪3"
+    ],
+    "downgrade_ids": [
+      "SSID_速さ守備の凪1"
+    ]
+  },
+  {
+    "id": "SSID_速さ守備の凪3",
+    "fandom_id": "Lull_Spd_Def",
+    "name": "Lull Spd/Def 3",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f9/Lull_Spd_Def_3.png/revision/latest?cb=20190722062314",
+    "sp": 240,
+    "tier": 3,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry",
+          "Cavalry"
+        ]
+      },
+      "weapons": {
+        "none": true
+      }
+    },
+    "downgrade_ids": [
+      "SSID_速さ守備の凪2"
+    ]
+  },
+  {
     "id": "SSID_鬼神明鏡の構え1",
     "fandom_id": "Mirror_Stance",
     "name": "Mirror Stance 1",
@@ -146078,6 +146397,28 @@
     },
     "downgrade_ids": [
       "SSID_正面隊形・自己2"
+    ]
+  },
+  {
+    "id": "SSID_鬼神飛燕の掩撃",
+    "fandom_id": "Sly_Swift_Sparrow",
+    "name": "Sly Swift Sparrow",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/51/Sly_Swift_Sparrow.png/revision/latest?cb=20241105043236",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_not_use": [
+          "Colorless Staff"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SSID_鬼神飛燕の一撃2"
     ]
   },
   {
@@ -149298,6 +149639,9 @@
         ]
       }
     },
+    "upgrade_ids": [
+      "SSID_鬼神飛燕の掩撃"
+    ],
     "downgrade_ids": [
       "SSID_鬼神飛燕の一撃1"
     ]
@@ -150928,6 +151272,17 @@
     "tier": 1,
     "release_date": "2024-09-06",
     "version": "8.9"
+  },
+  {
+    "id": "DUO_PID_比翼フォトナ",
+    "game8_id": "651237",
+    "fandom_id": "Fortuna%3A_Snowy_Feathers",
+    "name": "Fortuna: Snowy Feathers",
+    "category": "duo",
+    "is_prf": true,
+    "tier": 1,
+    "release_date": "2026-12-15",
+    "version": "11.0"
   },
   {
     "id": "DUO_PID_比翼フレイヤ",

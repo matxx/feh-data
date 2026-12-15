@@ -10092,5 +10092,33 @@
     "recommended_boon": "def",
     "recommended_bane": "res",
     "recommended_plus10": null
+  },
+  {
+    "id": "PID_冬祭ユーリス",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_冬祭エリンシア",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_魔器冬祭コウカ",
+    "game8_rating": "9.5",
+    "recommended_boon": null,
+    "recommended_bane": "def",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_比翼フォトナ",
+    "game8_rating": "9.5",
+    "recommended_boon": "spd",
+    "recommended_bane": "res",
+    "recommended_plus10": null
   }
 ]

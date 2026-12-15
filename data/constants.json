@@ -163,6 +163,7 @@
     "【Future Witness】<br>Enables Canto (2).<br><br>Grants Atk/Spd/Def/Res+5 to unit and reduces damage from foe's first attack by 7 during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and also, if unit initiates combat and foe's attack can trigger foe's Special, inflicts Special cooldown count+1 on foe before foe's first attack during combat (cannot exceed the foe's maximum Special cooldown).",
     "【Future Witness】<br>Enables【Canto (２)】.<br><br>Grants Atk/Spd/Def/Res+5 to unit and reduces damage from foe's first attack by 7 during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and also, if unit initiates combat and foe's attack can trigger foe's Special, inflicts Special cooldown count+1 on foe before foe's first attack during combat (cannot exceed the foe's maximum Special cooldown).",
     "【Gallop】<br>Unit can move 2 extra spaces (that turn only; only highest value applied; does not stack).",
+    "【Goddess of Fate】<br>Grants Atk/Spd/Def/Res+5 to unit and reduces damage from foe's first attack to a maximum of 1 during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes; damage reduction effect only applies once per turn on player phase and enemy phase for the entire map; effect only triggers when attacked during combat).",
     "【Grand Strategy】<br>Grants bonus to Atk/Spd/Def/Res during combat = current penalty on each of unit's stats × 2 for 1 turn. (Example: if unit has -7 penalty to Atk, grants Atk+14, for a net bonus of Atk+7.) Calculates each stat bonus independently.<br><br>Unit's negative effects that last \"through unit's next action\" will remain in effect until this status (Grand Strategy) is neutralized.",
     "【Gravity】<br>Restricts target's movement to 1 space through its next action.",
     "【Great Talent】<br>Adds value of Great Talent (+X) to specified stats (until end of battle; max value of X is determined by the stat reaching the limit of 99, each stat calculated separately and cannot exceed max value for each skill; stat increases are not treated as Bonus effects).",
@@ -258,7 +259,7 @@
     "【Vantage】<br>If foe initiates combat, unit can counterattack before foe's first attack.",
     "【Warp Bubble】<br>Foes cannot warp into spaces within 4 spaces of unit. (Does not affect foes with Pass skills or warp effects from structures, like camps and fortresses in Rival Domains.)"
   ],
-  "units_count": 1442,
+  "units_count": 1446,
   "units_max_hp": 60,
   "units_max_hp_ids": [
     "PID_アーダン"
@@ -281,13 +282,16 @@
     "PID_響心オリンピア",
     "PID_響心セオドラ",
     "PID_魔器シアチ味方",
+    "PID_魔器冬祭コウカ",
     "PID_魔器忍者イオ"
   ],
   "units_max_spd": 50,
   "units_max_spd_ids": [
+    "PID_冬祭ユーリス",
     "PID_双界リン2",
     "PID_救世ヴェロニカ",
     "PID_比翼アレキサンドラ",
+    "PID_比翼フォトナ",
     "PID_獣人ディミトリ",
     "PID_総選挙つばさ",
     "PID_風光ディートリヒ",

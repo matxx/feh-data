@@ -31571,6 +31571,102 @@
     "unlock": 5
   },
   {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_牽制射撃・攻速吸収",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_凶鳥の一撃",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_鬼神の一撃1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_鬼神の一撃2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_鬼神の一撃3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_蛍火",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_華炎",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_鉄の弓",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_女王の冬祭の弓",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_速さ封じ1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_速さ守備封じ1",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_速さ守備封じ2",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_銀の弓",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_真クリミアの心",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_鋼の弓",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭エリンシア",
+    "skill_id": "SID_ウィークショット",
+    "default": 0,
+    "unlock": 5
+  },
+  {
     "unit_id": "PID_伝承エリンシア",
     "skill_id": "SID_清真アミーテ",
     "default": 5,
@@ -40088,6 +40184,102 @@
     "skill_id": "SID_鋼の槍",
     "default": 3,
     "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_刃のセッション1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_刃のセッション2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_刃のセッション3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_竜の炎茨",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_竜の逆鱗1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_竜の逆鱗2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_竜の逆鱗3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_遠距離ブレス",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_運命と救済の聖具",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_火のブレス",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_火炎のブレス",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_灼熱のブレス",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_蛍火",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_運命の女神",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_華炎",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "SID_ジャムセッション",
+    "default": 0,
+    "unlock": 5
   },
   {
     "unit_id": "PID_春祭フラン",
@@ -50524,6 +50716,102 @@
   {
     "unit_id": "PID_ホメロス",
     "skill_id": "SID_サンダー",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_魔力増幅",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_魔器・冬祭のケーキ",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_流星",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_彗星",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_魔の神髄・鴉",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_エルウインド",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_奥の手・魔道1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_奥の手・魔道2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_奥の手・魔道3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_星影",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_レクスカリバー",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_始まりの鼓動1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_始まりの鼓動2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_始まりの鼓動3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_初撃・追撃の鼓動",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器冬祭コウカ",
+    "skill_id": "SID_ウインド",
     "default": 1,
     "unlock": 1
   },
@@ -123446,6 +123734,96 @@
     "unlock": 4
   },
   {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_攻撃速さの撤去",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_攻撃速さの備え1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_攻撃速さの備え2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_攻撃速さの備え3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_罠解除1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_罠解除2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_罠解除3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_トリック",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_鉄の暗器",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_凍月の聖夜の鐘",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_流言・超神速",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_正真ドローミの鎖環",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_銀の暗器",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_鋼の暗器",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_冬祭ユーリス",
+    "skill_id": "SID_入れ替え",
+    "default": 4,
+    "unlock": 3
+  },
+  {
     "unit_id": "PID_水着ユーリス",
     "skill_id": "SID_攻撃速さの孤軍1",
     "default": 0,
@@ -124728,6 +125106,12 @@
   {
     "unit_id": "PID_比翼フィヨルム",
     "skill_id": "DUO_PID_比翼フィヨルム",
+    "default": 0,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_比翼フォトナ",
+    "skill_id": "DUO_PID_比翼フォトナ",
     "default": 0,
     "unlock": 1
   },
