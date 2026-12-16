@@ -2,7 +2,7 @@ name: Nightly scrap
 
 on:
   schedule:
-    - cron: '0 3 * * *' # every day at 3am (UTC)
+    - cron: '17 3 * * *' # every day at 3:17am (UTC), off the top of the hour when GitHub delays scheduled runs most
   workflow_dispatch:
 
 concurrency:
