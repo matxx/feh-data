@@ -8,7 +8,7 @@ description: Find skills in data/skills.json whose weapon restrictions are missi
 After a data update, some skills in `data/skills.json` can end up with `"weapons": null` in their
 `restrictions`. The correct value comes from the skill's `canUseWeapon` on the FEH wiki.
 
-`bin/3_fix_weapons_restrictions.sh` does the same thing in the nightly workflow: it fixes the mapped
+`bin/3_fix_weapons_restrictions.sh` does the same thing in the scrap workflow: it fixes the mapped
 skills, commits and pushes them, and fails listing the others. Keep its mapping in sync with this one.
 This skill is for the skills it couldn't handle.
 

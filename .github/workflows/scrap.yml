@@ -1,4 +1,4 @@
-name: Nightly scrap
+name: Scrap
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
     types: [feh-assets-json-updated] # sent by matxx/feh-assets-json on pushes to its default branch
 
 concurrency:
-  group: nightly-scrap
+  group: scrap
   cancel-in-progress: false
 
 permissions:
@@ -130,7 +130,7 @@ jobs:
             cat "$LOG_DIR/report.txt"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-          echo "::error title=Nightly scrap failed::$step"
+          echo "::error title=Scrap failed::$step"
 
       - name: Upload logs
         if: failure()
