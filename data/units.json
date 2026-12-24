@@ -20599,6 +20599,35 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_レーラズ味方",
+    "fandom_id": "L%C3%A6ra%C3%B0r%3A_Quieting_Heart",
+    "name": "Læraðr",
+    "title": "Quieting Heart",
+    "full_name": "Læraðr: Quieting Heart",
+    "abbreviated_name": "M!Læraðr",
+    "gender": "M",
+    "move_type": "Armored",
+    "weapon_type": "Colorless Beast",
+    "games": [
+      "Fire Emblem Heroes"
+    ],
+    "id_int": 1172,
+    "origin": "000000800600",
+    "book": 8,
+    "max_df": 15,
+    "is_mythic": true,
+    "element": "Dark",
+    "release_date": "2024-11-29",
+    "version": "8.11",
+    "game8_id": "487185",
+    "guide_id": "00008006001173-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Laeradr_Quieting_Heart_Face_FC.webp/revision/latest?cb=20241129043957",
+    "image_url_for_icon_mythic": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/19/Mythic_Effect_Dark_02.png/revision/latest?cb=20260330035304",
+    "bst": 207,
+    "max_score": 772,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_水着レーヴァテイン",
     "fandom_id": "Laevatein%3A_Bonfire%27s_Blaze",
     "name": "Laevatein",
@@ -21074,35 +21103,6 @@
     "bst": 182,
     "max_score": 760,
     "skills_max_sp": 2550
-  },
-  {
-    "id": "PID_レーラズ味方",
-    "fandom_id": "L%C3%A6ra%C3%B0r%3A_Quieting_Heart",
-    "name": "Læraðr",
-    "title": "Quieting Heart",
-    "full_name": "Læraðr: Quieting Heart",
-    "abbreviated_name": "M!Læraðr",
-    "gender": "M",
-    "move_type": "Armored",
-    "weapon_type": "Colorless Beast",
-    "games": [
-      "Fire Emblem Heroes"
-    ],
-    "id_int": 1172,
-    "origin": "000000800600",
-    "book": 8,
-    "max_df": 15,
-    "is_mythic": true,
-    "element": "Dark",
-    "release_date": "2024-11-29",
-    "version": "8.11",
-    "game8_id": "487185",
-    "guide_id": "00008006001173-2",
-    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Laeradr_Quieting_Heart_Face_FC.webp/revision/latest?cb=20241129043957",
-    "image_url_for_icon_mythic": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/19/Mythic_Effect_Dark_02.png/revision/latest?cb=20260330035304",
-    "bst": 207,
-    "max_score": 772,
-    "skills_max_sp": 2600
   },
   {
     "id": "PID_リアーネ",
@@ -38102,6 +38102,33 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_魔器シアチ味方",
+    "fandom_id": "%C3%9Ejazi%3A_Ruthless_J%C3%B6tun",
+    "name": "Þjazi",
+    "title": "Ruthless Jötun",
+    "full_name": "Þjazi: Ruthless Jötun",
+    "abbreviated_name": "R!Þjazi",
+    "gender": "F",
+    "move_type": "Armored",
+    "weapon_type": "Green Axe",
+    "games": [
+      "Fire Emblem Heroes"
+    ],
+    "id_int": 1167,
+    "origin": "000000500650",
+    "book": 8,
+    "max_df": 15,
+    "is_rearmed": true,
+    "release_date": "2024-11-15",
+    "version": "8.11",
+    "game8_id": "484961",
+    "guide_id": "00000506501170-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/90/Thjazi_Ruthless_Jotun_Face_FC.webp/revision/latest?cb=20241105050600",
+    "bst": 206,
+    "max_score": 770,
+    "skills_max_sp": 2550
+  },
+  {
     "id": "PID_春祭トール",
     "fandom_id": "Th%C3%B3rr%3A_Spring_War_God",
     "name": "Thórr",
@@ -41320,33 +41347,6 @@
     "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Zihark_Ninja_Blademaster_Face_FC.webp/revision/latest?cb=20201105021219",
     "bst": 176,
     "max_score": 758,
-    "skills_max_sp": 2550
-  },
-  {
-    "id": "PID_魔器シアチ味方",
-    "fandom_id": "%C3%9Ejazi%3A_Ruthless_J%C3%B6tun",
-    "name": "Þjazi",
-    "title": "Ruthless Jötun",
-    "full_name": "Þjazi: Ruthless Jötun",
-    "abbreviated_name": "R!Þjazi",
-    "gender": "F",
-    "move_type": "Armored",
-    "weapon_type": "Green Axe",
-    "games": [
-      "Fire Emblem Heroes"
-    ],
-    "id_int": 1167,
-    "origin": "000000500650",
-    "book": 8,
-    "max_df": 15,
-    "is_rearmed": true,
-    "release_date": "2024-11-15",
-    "version": "8.11",
-    "game8_id": "484961",
-    "guide_id": "00000506501170-2",
-    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/9/90/Thjazi_Ruthless_Jotun_Face_FC.webp/revision/latest?cb=20241105050600",
-    "bst": 206,
-    "max_score": 770,
     "skills_max_sp": 2550
   }
 ]
