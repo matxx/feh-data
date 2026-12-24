@@ -27880,5 +27880,32 @@
       "PID_魔器レイラ",
       "PID_魔器闇ティバーン"
     ]
+  },
+  {
+    "name": "Focus: Double Special Heroes",
+    "fandom_id": "Focus%3A_Double_Special_Heroes_%28Dec_2026%29",
+    "start_time": "2026-12-23 07:00:00",
+    "end_time": "2027-01-06 06:59:59",
+    "unit_ids": [
+      "PID_サカシャミア",
+      "PID_双界マルス",
+      "PID_比翼アシュ",
+      "PID_浴衣クロム",
+      "PID_浴衣シーダ",
+      "PID_運動着アイク",
+      "PID_運動着エイクス",
+      "PID_魔器浴衣ルフレ女"
+    ]
+  },
+  {
+    "name": "Focus: Heroes with Aria Skills",
+    "fandom_id": "Focus%3A_Heroes_with_Aria_Skills_%28Dec_2026%29",
+    "start_time": "2026-12-24 07:00:00",
+    "end_time": "2027-01-09 06:59:59",
+    "unit_ids": [
+      "PID_双界エイリーク",
+      "PID_愛の祭セリーヌ",
+      "PID_闇ベレト"
+    ]
   }
 ]
