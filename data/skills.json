@@ -39897,7 +39897,9 @@
           "Armored"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "upgrade_ids": [
       "SID_後始末2"
@@ -39917,7 +39919,9 @@
           "Armored"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "upgrade_ids": [
       "SID_後始末3"
@@ -39940,7 +39944,9 @@
           "Armored"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "upgrade_ids": [
       "SID_後始末4"
@@ -39963,7 +39969,9 @@
           "Armored"
         ]
       },
-      "weapons": null
+      "weapons": {
+        "none": true
+      }
     },
     "downgrade_ids": [
       "SID_後始末3"
