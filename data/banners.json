@@ -1454,6 +1454,11 @@
         "name": "Winter's Envoy (4★SHSR)",
         "start_time": "2026-08-13 07:00:00",
         "end_time": "2026-08-18 06:59:59"
+      },
+      {
+        "name": "Winter's Envoy (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -3427,6 +3432,11 @@
         "name": "Gifts of Winter (4★SHSR)",
         "start_time": "2026-08-13 07:00:00",
         "end_time": "2026-08-18 06:59:59"
+      },
+      {
+        "name": "Gifts of Winter (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -6053,6 +6063,11 @@
         "name": "Glorious Gifts (4★SHSR)",
         "start_time": "2026-08-12 07:00:00",
         "end_time": "2026-08-17 06:59:59"
+      },
+      {
+        "name": "Glorious Gifts (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -9321,6 +9336,11 @@
         "name": "A Festival Miracle (4★SHSR)",
         "start_time": "2026-08-12 07:00:00",
         "end_time": "2026-08-17 06:59:59"
+      },
+      {
+        "name": "A Festival Miracle (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -12534,6 +12554,11 @@
         "name": "Winter Dreamland (4★SHSR)",
         "start_time": "2026-08-11 07:00:00",
         "end_time": "2026-08-16 06:59:59"
+      },
+      {
+        "name": "Winter Dreamland (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -14572,6 +14597,10 @@
       {
         "start_time": "2026-03-01 07:00:00",
         "end_time": "2026-03-08 06:59:59"
+      },
+      {
+        "start_time": "2026-12-27 07:00:00",
+        "end_time": "2027-01-03 06:59:59"
       }
     ],
     "unit_ids": [
@@ -15938,6 +15967,11 @@
         "name": "Holiday Handoff (4★SHSR)",
         "start_time": "2026-08-11 07:00:00",
         "end_time": "2026-08-16 06:59:59"
+      },
+      {
+        "name": "Holiday Handoff (4★SHSR)",
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -18888,6 +18922,10 @@
       {
         "start_time": "2024-12-25 07:00:00",
         "end_time": "2025-01-04 06:59:59"
+      },
+      {
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
       }
     ],
     "unit_ids": [
@@ -21772,6 +21810,10 @@
       {
         "start_time": "2025-11-09 07:00:00",
         "end_time": "2025-11-16 06:59:59"
+      },
+      {
+        "start_time": "2026-12-27 07:00:00",
+        "end_time": "2027-01-03 06:59:59"
       }
     ],
     "unit_ids": [
@@ -22072,6 +22114,12 @@
     "fandom_id": "Yearning_to_Give_%28Focus%29",
     "start_time": "2024-12-13 07:00:00",
     "end_time": "2025-01-13 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_冬祭オルテンシア",
       "PID_冬祭シェズ女",
@@ -25099,6 +25147,12 @@
     "fandom_id": "Gift_I%27ll_Give_Again_%28Focus%29",
     "start_time": "2025-12-15 07:00:00",
     "end_time": "2026-01-15 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2026-12-25 07:00:00",
+        "end_time": "2027-01-08 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_冬祭アルフレッド",
       "PID_冬祭セイズ",
@@ -25274,6 +25328,13 @@
     "fandom_id": "Rearmed_L%27Arachel_%26_Aided_Lute",
     "start_time": "2026-01-06 07:00:00",
     "end_time": "2026-01-29 06:59:59",
+    "reruns": [
+      {
+        "name": "Revival: Rea. L'Arachel & Aid. Lute",
+        "start_time": "2026-12-30 07:00:00",
+        "end_time": "2027-01-07 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_お供ルーテ",
       "PID_フランツ",
@@ -27906,6 +27967,25 @@
       "PID_双界エイリーク",
       "PID_愛の祭セリーヌ",
       "PID_闇ベレト"
+    ]
+  },
+  {
+    "name": "Emblem Camilla: Of Revelation",
+    "fandom_id": "Emblem_Camilla%3A_Of_Revelation",
+    "start_time": "2026-12-25 07:00:00",
+    "end_time": "2027-01-18 06:59:59",
+    "unit_ids": [
+      "PID_つながりカイ",
+      "PID_つながりサカタクミ",
+      "PID_セイズ2味方",
+      "PID_伝承イシュマール女",
+      "PID_紋章エーデル",
+      "PID_紋章ヘクトル",
+      "PID_紋章ミカヤ",
+      "PID_響心セオドラ",
+      "PID_風光ディートリヒ",
+      "PID_風光レダ",
+      "PID_魔器リュール女"
     ]
   }
 ]

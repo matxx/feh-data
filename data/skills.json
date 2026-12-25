@@ -15787,7 +15787,8 @@
       "SID_攻撃速さの制空",
       "SID_攻撃速さの機先4",
       "SID_攻撃速さの領空",
-      "SID_見下す者"
+      "SID_見下す者",
+      "SID_見下す者・滑空"
     ],
     "downgrade_ids": [
       "SID_攻撃速さの機先2"
@@ -38299,6 +38300,20 @@
     "version": "4.5"
   },
   {
+    "id": "SID_暗夜爆砕陣",
+    "game8_id": "653924",
+    "fandom_id": "Dark_Inferno",
+    "name": "Dark Inferno",
+    "category": "special",
+    "is_prf": true,
+    "sp": 500,
+    "tier": 3,
+    "cd": 3,
+    "downgrade_ids": [
+      "SID_爆火"
+    ]
+  },
+  {
     "id": "SID_闇魔道の研究書",
     "game8_id": "498545",
     "fandom_id": "Dark_Monograph",
@@ -39867,6 +39882,92 @@
     "release_date": "2017-11-28",
     "release_date_verified": "manually",
     "version": "2.0"
+  },
+  {
+    "id": "SID_後始末1",
+    "game8_id": "653926",
+    "fandom_id": "Decisive_Strike",
+    "name": "Decisive Strike 1",
+    "category": "passiveb",
+    "sp": 60,
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "can_not_use": [
+          "Armored"
+        ]
+      },
+      "weapons": null
+    },
+    "upgrade_ids": [
+      "SID_後始末2"
+    ]
+  },
+  {
+    "id": "SID_後始末2",
+    "game8_id": "653927",
+    "fandom_id": "Decisive_Strike",
+    "name": "Decisive Strike 2",
+    "category": "passiveb",
+    "sp": 120,
+    "tier": 2,
+    "restrictions": {
+      "moves": {
+        "can_not_use": [
+          "Armored"
+        ]
+      },
+      "weapons": null
+    },
+    "upgrade_ids": [
+      "SID_後始末3"
+    ],
+    "downgrade_ids": [
+      "SID_後始末1"
+    ]
+  },
+  {
+    "id": "SID_後始末3",
+    "game8_id": "653928",
+    "fandom_id": "Decisive_Strike",
+    "name": "Decisive Strike 3",
+    "category": "passiveb",
+    "sp": 240,
+    "tier": 3,
+    "restrictions": {
+      "moves": {
+        "can_not_use": [
+          "Armored"
+        ]
+      },
+      "weapons": null
+    },
+    "upgrade_ids": [
+      "SID_後始末4"
+    ],
+    "downgrade_ids": [
+      "SID_後始末2"
+    ]
+  },
+  {
+    "id": "SID_後始末4",
+    "game8_id": "653929",
+    "fandom_id": "Decisive_Strike",
+    "name": "Decisive Strike 4",
+    "category": "passiveb",
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_not_use": [
+          "Armored"
+        ]
+      },
+      "weapons": null
+    },
+    "downgrade_ids": [
+      "SID_後始末3"
+    ]
   },
   {
     "id": "SID_デッキブラシ",
@@ -47106,6 +47207,22 @@
     "tier": 1,
     "release_date": "2021-01-18",
     "version": "5.1"
+  },
+  {
+    "id": "SID_暗き妖艶の斧",
+    "game8_id": "653923",
+    "fandom_id": "Doting_Axe",
+    "name": "Doting Axe",
+    "category": "weapon",
+    "weapon_type": "Green Axe",
+    "is_prf": true,
+    "sp": 400,
+    "tier": 4,
+    "range": 1,
+    "might": 16,
+    "downgrade_ids": [
+      "SID_銀の斧"
+    ]
   },
   {
     "id": "SID_慈母の霊杖",
@@ -67208,6 +67325,9 @@
     },
     "release_date": "2017-02-02",
     "version": "1.0",
+    "upgrade_ids": [
+      "SID_暗夜爆砕陣"
+    ],
     "downgrade_ids": [
       "SID_砕火"
     ]
@@ -114276,6 +114396,7 @@
       "SID_戦神の闇夜の斧",
       "SID_打ち砕くもの",
       "SID_春に跳ぶ白兎の斧",
+      "SID_暗き妖艶の斧",
       "SID_朱傭兵の戦斧",
       "SID_業火の双斧",
       "SID_機斧ロヴンヘイズ",
@@ -143618,6 +143739,32 @@
     },
     "release_date": "2025-04-04",
     "version": "9.4",
+    "downgrade_ids": [
+      "SID_攻撃速さの機先3"
+    ]
+  },
+  {
+    "id": "SID_見下す者・滑空",
+    "game8_id": "653925",
+    "fandom_id": "Trample_Drift",
+    "name": "Trample Drift",
+    "category": "passivea",
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Flying"
+        ]
+      },
+      "weapons": {
+        "can_use": [
+          "All Melee",
+          "All Breath",
+          "All Beast"
+        ]
+      }
+    },
     "downgrade_ids": [
       "SID_攻撃速さの機先3"
     ]

@@ -87735,6 +87735,102 @@
     }
   },
   {
+    "id": "SID_後始末1",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 1,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 1,
+      "sh5": 1
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
+    "id": "SID_後始末2",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 2,
+      "hg": 2,
+      "hg4": 2,
+      "hg5": 2,
+      "dc": 2,
+      "sh4": 2,
+      "gsr": 2,
+      "shsr": 2,
+      "g5": 2,
+      "sh5": 2
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
+    "id": "SID_後始末3",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 3,
+      "hg": 3,
+      "hg4": 3,
+      "hg5": 3,
+      "dc": 3,
+      "sh4": 3,
+      "gsr": 3,
+      "shsr": 3,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
+    "id": "SID_後始末4",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 4,
+      "sh4": 4,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
     "id": "SID_復讐",
     "owner_ids": [
       "PID_グルヴェイグ2味方",
@@ -122708,11 +122804,11 @@
       "sh4": 1,
       "gsr": 4,
       "shsr": 4,
-      "g5": 4,
+      "g5": 1,
       "sh5": 1
     },
     "is_in": {
-      "gsp": false,
+      "gsp": true,
       "ssp": true,
       "hg": false,
       "dc": false,
@@ -122720,6 +122816,7 @@
       "foc": true
     },
     "olrwo": {
+      "gsp": 5,
       "ssp": 5,
       "foc": 5
     }
@@ -128234,6 +128331,30 @@
     }
   },
   {
+    "id": "SID_暗き妖艶の斧",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
     "id": "SID_暗器の技量1",
     "owner_ids": [
       "PID_ハロサクラ",
@@ -128811,6 +128932,30 @@
     },
     "olrwo": {
       "hg": 4
+    }
+  },
+  {
+    "id": "SID_暗夜爆砕陣",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 3,
+      "dc": 2,
+      "sh4": 3,
+      "gsr": 3,
+      "shsr": 2,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {
@@ -155723,16 +155868,19 @@
       "sh4": 1,
       "gsr": 4,
       "shsr": 4,
-      "g5": 4,
+      "g5": 1,
       "sh5": 4
     },
     "is_in": {
-      "gsp": false,
+      "gsp": true,
       "ssp": false,
       "hg": false,
       "dc": false,
       "ldc": false,
       "foc": false
+    },
+    "olrwo": {
+      "gsp": 5
     }
   },
   {
@@ -187351,6 +187499,30 @@
           "cost": 800
         }
       ]
+    }
+  },
+  {
+    "id": "SID_見下す者・滑空",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 4,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {
@@ -233012,16 +233184,19 @@
       "sh4": 1,
       "gsr": 1,
       "shsr": 4,
-      "g5": 4,
+      "g5": 1,
       "sh5": 1
     },
     "is_in": {
-      "gsp": false,
+      "gsp": true,
       "ssp": false,
       "hg": false,
       "dc": false,
       "ldc": false,
       "foc": false
+    },
+    "olrwo": {
+      "gsp": 5
     }
   },
   {
