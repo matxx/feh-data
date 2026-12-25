@@ -37907,8 +37907,14 @@
   },
   {
     "unit_id": "PID_フェルナン",
-    "skill_id": "SID_矜持の槍",
+    "skill_id": "SID_瞬撃の槍＋",
     "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_フェルナン",
+    "skill_id": "SID_矜持の槍",
+    "default": 0,
     "unlock": 5
   },
   {

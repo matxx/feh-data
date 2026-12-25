@@ -162576,6 +162576,7 @@
   {
     "id": "SID_瞬撃の槍＋",
     "owner_ids": [
+      "PID_フェルナン",
       "PID_ミレディ"
     ],
     "required_slots": {
@@ -162593,13 +162594,14 @@
     "is_in": {
       "gsp": true,
       "ssp": false,
-      "hg": false,
+      "hg": true,
       "dc": false,
       "ldc": false,
       "foc": false
     },
     "olrwo": {
-      "gsp": 4.5
+      "gsp": 4.5,
+      "hg": 4
     }
   },
   {
