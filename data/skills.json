@@ -4250,7 +4250,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2025-04-15",
     "version": "9.4",
@@ -4329,7 +4329,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2025-04-15",
     "version": "9.4",
@@ -19251,7 +19251,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2026-02-27",
     "version": "10.2",
@@ -19272,7 +19272,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2022-11-18",
     "version": "6.11",
@@ -24049,7 +24049,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone",
+      "dragon",
       "beast"
     ],
     "release_date": "2022-05-20",
@@ -38495,7 +38495,7 @@
     "id": "SID_ダークスパイクΤ",
     "game8_id": "292793",
     "fandom_id": "Dark_Spikes_%CE%A4",
-    "name": "Dark Spikes Τ",
+    "name": "Dark Spikes T",
     "category": "weapon",
     "weapon_type": "Red Tome",
     "is_prf": true,
@@ -38520,7 +38520,7 @@
     "base_id": "SID_ダークスパイクΤ",
     "game8_id": "292793",
     "fandom_id": "Dark_Spikes_%CE%A4",
-    "name": "Dark Spikes Τ",
+    "name": "Dark Spikes T",
     "category": "weapon",
     "weapon_type": "Red Tome",
     "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2d/Dark_Spikes_Tau_W.png/revision/latest?cb=20220909152704",
@@ -70891,7 +70891,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2024-01-30",
     "version": "8.1",
@@ -74262,7 +74262,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2026-06-05",
     "version": "10.6",
@@ -82078,7 +82078,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2026-08-07",
     "version": "10.8",
@@ -82962,7 +82962,7 @@
     "range": 2,
     "might": 14,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2025-05-16",
     "version": "9.5",
@@ -92222,7 +92222,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2024-10-04",
     "version": "8.10",
@@ -102267,7 +102267,7 @@
     "has_refine": true,
     "refines_max_sp": 400,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2022-08-17",
     "version": "6.8",
@@ -102291,7 +102291,7 @@
     "might": 16,
     "refine_kind": "skill1",
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2024-09-05",
     "release_date_verified": "manually",
@@ -113580,6 +113580,7 @@
       "SID_ニザヴェリルの箱",
       "SID_ヴェズルの妖卵",
       "SID_一途な想いの薔薇",
+      "SID_万雷の書",
       "SID_九天グングニル",
       "SID_仄暗き邪竜の松明",
       "SID_八神アーリアル",
@@ -137062,7 +137063,7 @@
     "range": 2,
     "might": 14,
     "eff": [
-      "dragonstone",
+      "dragon",
       "beast"
     ],
     "release_date": "2025-07-08",
@@ -143465,6 +143466,7 @@
     "release_date": "2020-12-08",
     "version": "5.0",
     "downgrade_ids": [
+      "SID_シャイン",
       "SID_トロン"
     ]
   },
@@ -144609,7 +144611,7 @@
     "range": 1,
     "might": 16,
     "eff": [
-      "dragonstone"
+      "dragon"
     ],
     "release_date": "2023-05-19",
     "version": "7.5",

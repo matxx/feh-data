@@ -3976,7 +3976,6 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
-    "is_refresher": true,
     "release_date": "2026-01-29",
     "version": "10.1",
     "game8_id": "577060",
@@ -22849,7 +22848,7 @@
       "Fire Emblem Heroes"
     ],
     "id_int": 359,
-    "origin": "000000400100",
+    "origin": "000000400095",
     "book": 3,
     "max_df": 40,
     "is_tt": true,
@@ -22876,7 +22875,7 @@
       "Fire Emblem Heroes"
     ],
     "id_int": 304,
-    "origin": "000000400100",
+    "origin": "000000400095",
     "book": 2,
     "max_df": 45,
     "is_generic_pool": true,
