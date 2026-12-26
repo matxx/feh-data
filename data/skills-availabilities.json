@@ -1118,6 +1118,23 @@
     }
   },
   {
+    "id": "EMBLEM_PID_紋章カミラ",
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
+    }
+  },
+  {
     "id": "EMBLEM_PID_紋章カムイ女",
     "owner_ids": [
       "PID_紋章カムイ女"
@@ -87736,7 +87753,9 @@
   },
   {
     "id": "SID_後始末1",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 1,
       "hg": 1,
@@ -87755,12 +87774,17 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
     "id": "SID_後始末2",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 2,
       "hg": 2,
@@ -87779,12 +87803,17 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
     "id": "SID_後始末3",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 3,
       "hg": 3,
@@ -87803,12 +87832,17 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
     "id": "SID_後始末4",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 4,
       "hg": 4,
@@ -87827,7 +87861,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -112162,6 +112199,7 @@
       "PID_水着ニフル",
       "PID_水着フォガート",
       "PID_浴衣シーダ",
+      "PID_紋章カミラ",
       "PID_総選挙ベレス",
       "PID_花嫁ティニー",
       "PID_開花エイル味方",
@@ -112308,6 +112346,7 @@
       "PID_水着ニフル",
       "PID_水着フォガート",
       "PID_浴衣シーダ",
+      "PID_紋章カミラ",
       "PID_総選挙ベレス",
       "PID_花嫁ティニー",
       "PID_開花エイル味方",
@@ -112454,6 +112493,7 @@
       "PID_水着ニフル",
       "PID_水着フォガート",
       "PID_浴衣シーダ",
+      "PID_紋章カミラ",
       "PID_総選挙ベレス",
       "PID_花嫁ティニー",
       "PID_開花エイル味方",
@@ -114468,6 +114508,7 @@
       "PID_リヒト",
       "PID_ヴァーリ味方",
       "PID_年明ヴァーリ",
+      "PID_紋章カミラ",
       "PID_魔器浴衣ルフレ女"
     ],
     "required_slots": {
@@ -114547,6 +114588,7 @@
       "PID_リヒト",
       "PID_ヴァーリ味方",
       "PID_年明ヴァーリ",
+      "PID_紋章カミラ",
       "PID_魔器浴衣ルフレ女"
     ],
     "required_slots": {
@@ -122628,6 +122670,7 @@
     "owner_ids": [
       "PID_イリアワユ",
       "PID_ヴァーリ味方",
+      "PID_紋章カミラ",
       "PID_魔器浴衣ルフレ女"
     ],
     "required_slots": {
@@ -128332,7 +128375,9 @@
   },
   {
     "id": "SID_暗き妖艶の斧",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 1,
       "hg": 1,
@@ -128351,7 +128396,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -128936,7 +128984,9 @@
   },
   {
     "id": "SID_暗夜爆砕陣",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 1,
       "hg": 1,
@@ -128955,7 +129005,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -149890,7 +149943,8 @@
       "PID_アルヴィス",
       "PID_チキ",
       "PID_リリーナ",
-      "PID_忍者サイゾウ"
+      "PID_忍者サイゾウ",
+      "PID_紋章カミラ"
     ],
     "required_slots": {
       "g4": 1,
@@ -149910,12 +149964,13 @@
       "hg": true,
       "dc": false,
       "ldc": true,
-      "foc": false
+      "foc": true
     },
     "olrwo": {
       "gsp": 3,
       "hg": 4,
-      "ldc": 4
+      "ldc": 4,
+      "foc": 5
     },
     "divine_codes": {
       "limited": [
@@ -163798,6 +163853,7 @@
       "PID_忍者サイゾウ",
       "PID_愛の祭リリーナ",
       "PID_死神騎士",
+      "PID_紋章カミラ",
       "PID_花嫁リリーナ",
       "PID_魔器リリーナ"
     ],
@@ -187503,7 +187559,9 @@
   },
   {
     "id": "SID_見下す者・滑空",
-    "owner_ids": [],
+    "owner_ids": [
+      "PID_紋章カミラ"
+    ],
     "required_slots": {
       "g4": 1,
       "hg": 1,
@@ -187522,7 +187580,10 @@
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": false
+      "foc": true
+    },
+    "olrwo": {
+      "foc": 5
     }
   },
   {
@@ -199364,6 +199425,7 @@
       "PID_春祭カチュア",
       "PID_比翼エイリーク",
       "PID_水着ノルン",
+      "PID_紋章カミラ",
       "PID_総選挙ルキナ",
       "PID_舞踏エスリン",
       "PID_花嫁ニニアン",
@@ -219751,6 +219813,7 @@
       "PID_盗賊頭",
       "PID_砂漠クリス男",
       "PID_紋章エーデル",
+      "PID_紋章カミラ",
       "PID_紋章ヘクトル",
       "PID_紋章リーフ",
       "PID_総選挙アイク",
@@ -223090,6 +223153,7 @@
       "PID_氷部族フェリシア",
       "PID_浴衣ワユ",
       "PID_紋章エーデル",
+      "PID_紋章カミラ",
       "PID_紋章ヘクトル",
       "PID_紋章リーフ",
       "PID_総選挙アイク",
@@ -225986,6 +226050,7 @@
       "PID_盗賊頭",
       "PID_砂漠クリス男",
       "PID_紋章エーデル",
+      "PID_紋章カミラ",
       "PID_紋章ヘクトル",
       "PID_紋章リーフ",
       "PID_総選挙アイク",

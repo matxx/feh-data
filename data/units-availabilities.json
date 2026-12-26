@@ -43381,6 +43381,42 @@
     ]
   },
   {
+    "id": "PID_紋章カミラ",
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": true
+    },
+    "lowest_rarity": {
+      "foc": 5
+    },
+    "skill_ids": [
+      "EMBLEM_PID_紋章カミラ",
+      "SID_後始末1",
+      "SID_後始末2",
+      "SID_後始末3",
+      "SID_後始末4",
+      "SID_攻撃速さの機先1",
+      "SID_攻撃速さの機先2",
+      "SID_攻撃速さの機先3",
+      "SID_攻撃速さの紋章1",
+      "SID_攻撃速さの紋章2",
+      "SID_攻速十紋章・見切り",
+      "SID_暗き妖艶の斧",
+      "SID_暗夜爆砕陣",
+      "SID_爆火",
+      "SID_砕火",
+      "SID_見下す者・滑空",
+      "SID_速さの紋章1",
+      "SID_鉄の斧",
+      "SID_銀の斧",
+      "SID_鋼の斧"
+    ]
+  },
+  {
     "id": "PID_紋章カムイ女",
     "is_in": {
       "gsp": false,

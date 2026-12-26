@@ -30541,6 +30541,17 @@
     "version": "2.5"
   },
   {
+    "id": "EMBLEM_PID_紋章カミラ",
+    "game8_id": "653931",
+    "fandom_id": "Camilla%3A_Of_Revelation",
+    "name": "Camilla: Of Revelation",
+    "category": "emblem",
+    "is_prf": true,
+    "tier": 1,
+    "release_date": "2026-12-25",
+    "version": "11.0"
+  },
+  {
     "id": "SID_継戦の斧",
     "game8_id": "558460",
     "fandom_id": "Campaign_Axe",
@@ -38309,6 +38320,8 @@
     "sp": 500,
     "tier": 3,
     "cd": 3,
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_爆火"
     ]
@@ -39889,6 +39902,7 @@
     "fandom_id": "Decisive_Strike",
     "name": "Decisive Strike 1",
     "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/0/01/Decisive_Strike_1.png/revision/latest?cb=20261225232055",
     "sp": 60,
     "tier": 1,
     "restrictions": {
@@ -39901,6 +39915,8 @@
         "none": true
       }
     },
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "upgrade_ids": [
       "SID_後始末2"
     ]
@@ -39911,6 +39927,7 @@
     "fandom_id": "Decisive_Strike",
     "name": "Decisive Strike 2",
     "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/5c/Decisive_Strike_2.png/revision/latest?cb=20261225232105",
     "sp": 120,
     "tier": 2,
     "restrictions": {
@@ -39923,6 +39940,8 @@
         "none": true
       }
     },
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "upgrade_ids": [
       "SID_後始末3"
     ],
@@ -39936,6 +39955,7 @@
     "fandom_id": "Decisive_Strike",
     "name": "Decisive Strike 3",
     "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ac/Decisive_Strike_3.png/revision/latest?cb=20261225232115",
     "sp": 240,
     "tier": 3,
     "restrictions": {
@@ -39948,6 +39968,8 @@
         "none": true
       }
     },
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "upgrade_ids": [
       "SID_後始末4"
     ],
@@ -39961,6 +39983,7 @@
     "fandom_id": "Decisive_Strike",
     "name": "Decisive Strike 4",
     "category": "passiveb",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c3/Decisive_Strike_4.png/revision/latest?cb=20261225232126",
     "sp": 400,
     "tier": 4,
     "restrictions": {
@@ -39973,6 +39996,8 @@
         "none": true
       }
     },
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_後始末3"
     ]
@@ -47228,6 +47253,8 @@
     "tier": 4,
     "range": 1,
     "might": 16,
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_銀の斧"
     ]
@@ -143757,6 +143784,7 @@
     "fandom_id": "Trample_Drift",
     "name": "Trample Drift",
     "category": "passivea",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/3/36/Trample_Drift.png/revision/latest?cb=20261225232045",
     "sp": 300,
     "tier": 4,
     "restrictions": {
@@ -143773,6 +143801,8 @@
         ]
       }
     },
+    "release_date": "2026-12-25",
+    "version": "11.0",
     "downgrade_ids": [
       "SID_攻撃速さの機先3"
     ]

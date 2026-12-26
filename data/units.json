@@ -4685,6 +4685,34 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_紋章カミラ",
+    "fandom_id": "Camilla%3A_Of_Revelation",
+    "name": "Camilla",
+    "title": "Of Revelation",
+    "full_name": "Camilla: Of Revelation",
+    "abbreviated_name": "E!Camilla",
+    "gender": "F",
+    "move_type": "Flying",
+    "weapon_type": "Green Axe",
+    "games": [
+      "Fates",
+      "Engage"
+    ],
+    "id_int": 1447,
+    "origin": "110000500500",
+    "book": 11,
+    "max_df": 5,
+    "is_emblem": true,
+    "release_date": "2026-12-25",
+    "version": "11.0",
+    "game8_id": "653931",
+    "guide_id": "11005005001447-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f0/Camilla_Of_Revelation_Face_FC.webp/revision/latest?cb=20261225074241",
+    "bst": 205,
+    "max_score": 770,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_春祭カミラ",
     "fandom_id": "Camilla%3A_Spring_Princess",
     "name": "Camilla",
