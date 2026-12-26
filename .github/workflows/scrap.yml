@@ -5,7 +5,7 @@ on:
     - cron: '17 3 * * *' # every day at 3:17am (UTC), off the top of the hour when GitHub delays scheduled runs most
   workflow_dispatch:
   repository_dispatch:
-    types: [feh-assets-json-updated] # sent by matxx/feh-assets-json on pushes to its default branch
+    types: [feh-assets-json-updated] # sent by matxx/feh-assets-json on pushes to its default branch that change files/
 
 concurrency:
   group: scrap
@@ -90,6 +90,8 @@ jobs:
       - name: Commit and push
         if: steps.download.outputs.changed == 'true'
         working-directory: feh-data
+        env:
+          COMMIT_MESSAGE: ${{ github.event.client_payload.message }} # empty unless sent by feh-assets-json
         run: |
           echo "Commit and push (bin/2_commit.sh)" > "$LOG_DIR/current_step"
           bundle exec bin/2_commit.sh 2>&1 | tee "$LOG_DIR/2_commit.log"
