@@ -30,6 +30,20 @@ end
 # uploaded last, once every file of the commit is available
 
 s3 = Aws::S3::Client.new
+
+# two workflows publish, Scrap and Skills effects: do not go back to an older commit when the other one was faster
+published =
+  begin
+    JSON.parse(s3.get_object(bucket: bucket_name, key: 'commits/latest.json').body.read)['commit_hash']
+  rescue Aws::S3::Errors::ServiceError => e
+    warn "commits/latest.json not read: #{e.message}"
+  end
+system('git', 'fetch', '--quiet', 'origin', 'main', exception: true)
+if published && published != hash && system('git', 'merge-base', '--is-ancestor', hash, published, err: File::NULL)
+  puts "#{published} is already published and newer than #{hash}"
+  exit
+end
+
 s3.put_object(
   bucket: bucket_name,
   key: 'commits/latest.json',

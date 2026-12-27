@@ -1,0 +1,104 @@
+name: Skills effects
+
+# Writes data/skills-effects.json with feh-skill-effects, then publishes it with the other files of data/.
+# Independent from the Scrap workflow: it scraps nothing, and changes no other file.
+
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types:
+      - feh-skill-effects-updated # sent by matxx/feh-skill-effects on pushes to main that change the parser
+      - feh-assets-json-updated # sent by matxx/feh-assets-json on pushes to its default branch that change files/
+
+concurrency:
+  group: skills-effects
+  cancel-in-progress: false # a run in progress may be publishing ; only the last of the waiting runs is kept
+
+permissions:
+  contents: write # bin/2_commit.sh pushes to main
+
+defaults:
+  run:
+    shell: bash # implies -eo pipefail
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: matxx/feh-data
+          ref: main
+          path: feh-data
+
+      - uses: actions/checkout@v4
+        with:
+          repository: matxx/feh-skill-effects
+          ref: main
+          path: feh-skill-effects
+
+      - uses: actions/checkout@v4 # the default branch: it changes with each book
+        with:
+          repository: matxx/feh-assets-json
+          path: feh-assets-json
+          sparse-checkout: |
+            files/assets/Common/SRPG/Person
+            files/assets/Common/SRPG/Skill
+            files/assets/USEN/Message/Data
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          working-directory: feh-skill-effects
+          bundler-cache: true
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+          working-directory: feh-data
+          bundler-cache: true
+
+      - name: Configure git
+        working-directory: feh-data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+      - name: Export the effects
+        working-directory: feh-skill-effects
+        env:
+          FEH_ASSETS_JSON: ${{ github.workspace }}/feh-assets-json
+        run: bundle exec bin/export
+
+      - name: Update data/skills-effects.json
+        id: update
+        working-directory: feh-data
+        run: |
+          git pull --ff-only origin main # Scrap may have pushed since the checkout
+          cp ../feh-skill-effects/out/skill-effects.min.json data/skills-effects.json
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "No changes in data/, stopping here."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push
+        if: steps.update.outputs.changed == 'true'
+        working-directory: feh-data
+        env:
+          COMMIT_MESSAGE: "${{ github.event.client_payload.message || 'chore: update the skills effects' }}"
+          DISPATCH_EVENT: ${{ github.event.action }}
+          DISPATCH_SHA: ${{ github.event.client_payload.sha }}
+        run: bundle exec bin/2_commit.sh
+
+      - name: Upload and update commit hash
+        if: steps.update.outputs.changed == 'true'
+        working-directory: feh-data
+        env:
+          S3_REGION: ${{ secrets.S3_REGION }}
+          S3_ACCESS_KEY_ID: ${{ secrets.S3_ACCESS_KEY_ID }}
+          S3_SECRET_ACCESS_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
+          S3_BUCKET_NAME: ${{ secrets.S3_BUCKET_NAME }}
+        run: bundle exec bin/4_upload_and_update_hash_commit.sh
