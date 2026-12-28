@@ -112486,6 +112486,34 @@
     ]
   },
   {
+    "id": "SSID_速さ魔防の遠影1",
+    "fandom_id": "S_R_Far_Trace",
+    "name": "S/R Far Trace 1",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a2/S_R_Far_Trace_1.png/revision/latest?cb=20210419071435",
+    "icon_id": 1338,
+    "sp": 60,
+    "tier": 1,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Cavalry",
+          "Flying"
+        ]
+      },
+      "weapons": {
+        "can_not_use": [
+          "All Melee",
+          "All Breath",
+          "All Beast"
+        ]
+      }
+    },
+    "upgrade_ids": [
+      "SSID_速さ魔防の遠影2"
+    ]
+  },
+  {
     "id": "SID_速さ魔防の遠影2",
     "game8_id": "328795",
     "fandom_id": "S_R_Far_Trace",
@@ -112517,6 +112545,37 @@
     ],
     "downgrade_ids": [
       "SID_速さ魔防の遠影1"
+    ]
+  },
+  {
+    "id": "SSID_速さ魔防の遠影2",
+    "fandom_id": "S_R_Far_Trace",
+    "name": "S/R Far Trace 2",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/c/cd/S_R_Far_Trace_2.png/revision/latest?cb=20210419071445",
+    "icon_id": 1339,
+    "sp": 120,
+    "tier": 2,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Cavalry",
+          "Flying"
+        ]
+      },
+      "weapons": {
+        "can_not_use": [
+          "All Melee",
+          "All Breath",
+          "All Beast"
+        ]
+      }
+    },
+    "upgrade_ids": [
+      "SSID_速さ魔防の遠影3"
+    ],
+    "downgrade_ids": [
+      "SSID_速さ魔防の遠影1"
     ]
   },
   {
@@ -112552,6 +112611,34 @@
     ],
     "downgrade_ids": [
       "SID_速さ魔防の遠影2"
+    ]
+  },
+  {
+    "id": "SSID_速さ魔防の遠影3",
+    "fandom_id": "S_R_Far_Trace",
+    "name": "S/R Far Trace 3",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b5/S_R_Far_Trace_3.png/revision/latest?cb=20210419071455",
+    "icon_id": 1340,
+    "sp": 240,
+    "tier": 3,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Cavalry",
+          "Flying"
+        ]
+      },
+      "weapons": {
+        "can_not_use": [
+          "All Melee",
+          "All Breath",
+          "All Beast"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SSID_速さ魔防の遠影2"
     ]
   },
   {
@@ -148576,6 +148663,29 @@
     ]
   },
   {
+    "id": "SSID_始まりの鼓動・刃",
+    "fandom_id": "Time_Pulse_Edge",
+    "name": "Time Pulse Edge",
+    "category": "sacredseal",
+    "image_url": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/5/57/Time_Pulse_Edge.png/revision/latest?cb=20250117162835",
+    "icon_id": 2376,
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Infantry"
+        ]
+      },
+      "weapons": {
+        "none": true
+      }
+    },
+    "downgrade_ids": [
+      "SSID_始まりの鼓動3"
+    ]
+  },
+  {
     "id": "SID_始まりの鼓動・兜",
     "game8_id": "505093",
     "fandom_id": "Time_Pulse_Helm",
@@ -148766,6 +148876,9 @@
         "none": true
       }
     },
+    "upgrade_ids": [
+      "SSID_始まりの鼓動・刃"
+    ],
     "downgrade_ids": [
       "SSID_始まりの鼓動2"
     ]
