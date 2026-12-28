@@ -10,6 +10,11 @@ require 'json'
 
 Dotenv.load(File.expand_path('../.env', __dir__))
 
+# both folders are published in the same one, so that the URLs do not depend on where the files come from
+filenames = Dir['{data,scraped}/*.json']
+duplicates = filenames.map { |filename| File.basename(filename) }.tally.select { |_, count| count > 1 }.keys
+abort "in both data/ and scraped/: #{duplicates.join(', ')}" if duplicates.any?
+
 Aws.config[:region] = ENV.fetch('S3_REGION')
 Aws.config[:credentials] = Aws::Credentials.new(
   ENV.fetch('S3_ACCESS_KEY_ID'),
@@ -18,8 +23,8 @@ Aws.config[:credentials] = Aws::Credentials.new(
 
 bucket_name = ENV.fetch('S3_BUCKET_NAME')
 tm = Aws::S3::TransferManager.new
-Dir['data/*.json'].each do |filename|
-  key = "commits/#{hash}/#{filename.gsub(%r{\Adata/}, '')}"
+filenames.each do |filename|
+  key = "commits/#{hash}/#{File.basename(filename)}"
   tm.upload_stream(bucket: bucket_name, key:, content_type: 'application/json') do |write_stream|
     write_stream << JSON.dump(JSON.parse(File.read(filename)))
   end

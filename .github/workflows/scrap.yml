@@ -79,11 +79,11 @@ jobs:
         run: |
           echo "Download exports (bin/1_download.sh)" > "$LOG_DIR/current_step"
           bundle exec bin/1_download.sh 2>&1 | tee "$LOG_DIR/1_download.log"
-          if [ -z "$(git status --porcelain -- data)" ]; then
-            echo "No changes in data/, stopping here."
+          if [ -z "$(git status --porcelain -- data scraped)" ]; then
+            echo "No changes in data/ and scraped/, stopping here."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git status --short -- data
+            git status --short -- data scraped
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
