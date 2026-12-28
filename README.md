@@ -4,4 +4,8 @@ Files were served directly from Github and Github does not deliver files over HT
 
 Nowadays files are uploaded to S3 and served via Cloudfront but I never stopped using those obfuscated keys.
 
-`data/skills-effects.json` is the compact export of [feh-skill-effects](https://github.com/matxx/feh-skill-effects), read by the battle simulator of feh-peeler. It is written by the `Skills effects` workflow, after each update of feh-skill-effects or of feh-assets-json.
+These files only need the files of the game. [feh-data-builder](https://github.com/matxx/feh-data-builder) makes them, in the `Build data` workflow, after each update of feh-data-builder or of feh-assets-json:
+
+- `data/skills-effects.json`: the effects of the skills, read by the battle simulator of feh-peeler;
+- `data/maps.json`: the maps of the game with their enemies;
+- `data/enemies.json`: the enemies and the skills of these maps that no hero has.

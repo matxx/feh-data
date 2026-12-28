@@ -31,7 +31,7 @@ end
 
 s3 = Aws::S3::Client.new
 
-# two workflows publish, Scrap and Skills effects: do not go back to an older commit when the other one was faster
+# two workflows publish, Scrap and Build data: do not go back to an older commit when the other one was faster
 published =
   begin
     JSON.parse(s3.get_object(bucket: bucket_name, key: 'commits/latest.json').body.read)['commit_hash']

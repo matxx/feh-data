@@ -1,17 +1,18 @@
-name: Skills effects
+name: Build data
 
-# Writes data/skills-effects.json with feh-skill-effects, then publishes it with the other files of data/.
+# Writes the files of data/ which only need the files of the game, with feh-data-builder, then publishes them with the
+# others: skills-effects.json, maps.json and enemies.json.
 # Independent from the Scrap workflow: it scraps nothing, and changes no other file.
 
 on:
   workflow_dispatch:
   repository_dispatch:
     types:
-      - feh-skill-effects-updated # sent by matxx/feh-skill-effects on pushes to main that change the parser
+      - feh-data-builder-updated # sent by matxx/feh-data-builder on pushes to main that change its exports
       - feh-assets-json-updated # sent by matxx/feh-assets-json on pushes to its default branch that change files/
 
 concurrency:
-  group: skills-effects
+  group: build-data
   cancel-in-progress: false # a run in progress may be publishing ; only the last of the waiting runs is kept
 
 permissions:
@@ -34,23 +35,25 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: matxx/feh-skill-effects
+          repository: matxx/feh-data-builder
           ref: main
-          path: feh-skill-effects
+          path: feh-data-builder
 
       - uses: actions/checkout@v4 # the default branch: it changes with each book
         with:
           repository: matxx/feh-assets-json
           path: feh-assets-json
           sparse-checkout: |
-            files/assets/Common/SRPG/Person
-            files/assets/Common/SRPG/Skill
+            extras/SRPGMap
+            files/assets/Common/SRPG
+            files/assets/Common/SRPGMap
             files/assets/USEN/Message/Data
+            files/assets/USEN/Message/Menu
 
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.4'
-          working-directory: feh-skill-effects
+          working-directory: feh-data-builder
           bundler-cache: true
 
       - uses: ruby/setup-ruby@v1
@@ -65,18 +68,19 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-      - name: Export the effects
-        working-directory: feh-skill-effects
+      - name: Build the files
+        working-directory: feh-data-builder
         env:
           FEH_ASSETS_JSON: ${{ github.workspace }}/feh-assets-json
         run: bundle exec bin/export
 
-      - name: Update data/skills-effects.json
+      - name: Update data/
         id: update
         working-directory: feh-data
         run: |
           git pull --ff-only origin main # Scrap may have pushed since the checkout
-          cp ../feh-skill-effects/out/skill-effects.min.json data/skills-effects.json
+          cp ../feh-data-builder/out/skill-effects.min.json data/skills-effects.json
+          cp ../feh-data-builder/out/{maps,enemies}.json data/
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "No changes in data/, stopping here."
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -88,7 +92,7 @@ jobs:
         if: steps.update.outputs.changed == 'true'
         working-directory: feh-data
         env:
-          COMMIT_MESSAGE: "${{ github.event.client_payload.message || 'chore: update the skills effects' }}"
+          COMMIT_MESSAGE: "${{ github.event.client_payload.message || 'chore: update the data of the game' }}"
           DISPATCH_EVENT: ${{ github.event.action }}
           DISPATCH_SHA: ${{ github.event.client_payload.sha }}
         run: bundle exec bin/2_commit.sh
