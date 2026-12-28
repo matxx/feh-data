@@ -14700,6 +14700,10 @@
       {
         "start_time": "2026-03-08 07:00:00",
         "end_time": "2026-03-15 06:59:59"
+      },
+      {
+        "start_time": "2027-01-03 07:00:00",
+        "end_time": "2027-01-10 06:59:59"
       }
     ],
     "unit_ids": [
@@ -16122,6 +16126,11 @@
         "name": "NY: ω Special Heroes 2 (4★SHSR)",
         "start_time": "2025-01-01 07:00:00",
         "end_time": "2025-02-01 06:59:59"
+      },
+      {
+        "name": "New Year: ω Special Heroes 3",
+        "start_time": "2027-01-01 07:00:00",
+        "end_time": "2027-02-01 06:59:59"
       }
     ],
     "unit_ids": [
@@ -19056,7 +19065,7 @@
   },
   {
     "name": "New Year: ω Special Heroes 1",
-    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_1_%282024%29",
+    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_%282024%29",
     "start_time": "2024-01-01 07:00:00",
     "end_time": "2024-02-01 06:59:59",
     "reruns": [
@@ -21945,6 +21954,10 @@
       {
         "start_time": "2025-11-16 07:00:00",
         "end_time": "2025-11-23 06:59:59"
+      },
+      {
+        "start_time": "2027-01-03 07:00:00",
+        "end_time": "2027-01-10 06:59:59"
       }
     ],
     "unit_ids": [
@@ -22245,9 +22258,16 @@
   },
   {
     "name": "New Year: ω Special Heroes 1",
-    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_1_%282025%29",
+    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_%282025%29",
     "start_time": "2025-01-01 07:00:00",
     "end_time": "2025-02-01 06:59:59",
+    "reruns": [
+      {
+        "name": "New Year: ω Special Heroes 2",
+        "start_time": "2027-01-01 07:00:00",
+        "end_time": "2027-02-01 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_年明アシュ",
       "PID_年明エルム",
@@ -23356,6 +23376,13 @@
     "fandom_id": "Focus%3A_Hall_of_Forms_%28Apr_2025%29",
     "start_time": "2025-04-21 07:00:00",
     "end_time": "2025-05-12 06:59:59",
+    "reruns": [
+      {
+        "name": "Focus: Hall of Forms Revival",
+        "start_time": "2027-01-04 07:00:00",
+        "end_time": "2027-01-19 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_忍者カミラ",
       "PID_愛の祭タクミ",
@@ -25309,7 +25336,7 @@
   },
   {
     "name": "New Year: ω Special Heroes 1",
-    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_1_%282026%29",
+    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_%282026%29",
     "start_time": "2026-01-01 07:00:00",
     "end_time": "2026-02-01 06:59:59",
     "unit_ids": [
@@ -27529,6 +27556,12 @@
     "fandom_id": "Focus%3A_Weekly_Revival_134",
     "start_time": "2026-10-18 07:00:00",
     "end_time": "2026-10-25 06:59:59",
+    "reruns": [
+      {
+        "start_time": "2027-01-03 07:00:00",
+        "end_time": "2027-01-10 06:59:59"
+      }
+    ],
     "unit_ids": [
       "PID_サフィ",
       "PID_ファバル",
@@ -27987,6 +28020,56 @@
       "PID_風光ディートリヒ",
       "PID_風光レダ",
       "PID_魔器リュール女"
+    ]
+  },
+  {
+    "name": "Focus: Weekly Revival 139",
+    "fandom_id": "Focus%3A_Weekly_Revival_139",
+    "start_time": "2026-12-27 07:00:00",
+    "end_time": "2027-01-03 06:59:59",
+    "unit_ids": [
+      "PID_ロサード",
+      "PID_闇ヴェイル",
+      "PID_響心アイビー"
+    ]
+  },
+  {
+    "name": "Focus: Tempest Trials",
+    "fandom_id": "Focus%3A_Tempest_Trials_%28Dec_31%2C_2026%29",
+    "start_time": "2026-12-31 07:00:00",
+    "end_time": "2027-01-11 06:59:59",
+    "unit_ids": [
+      "PID_フィヨルム",
+      "PID_レーギャルン味方",
+      "PID_神階エイル"
+    ]
+  },
+  {
+    "name": "New Warmth",
+    "fandom_id": "New_Warmth_%28Focus%29",
+    "start_time": "2027-01-01 07:00:00",
+    "end_time": "2027-02-01 06:59:59",
+    "unit_ids": [
+      "PID_年明アンバー",
+      "PID_年明ヨルムンガンド",
+      "PID_比翼フィンブル",
+      "PID_魔器年明ミカエラ"
+    ]
+  },
+  {
+    "name": "New Year: ω Special Heroes 1",
+    "fandom_id": "New_Year%3A_%CF%89_Special_Heroes_%282027%29",
+    "start_time": "2027-01-01 07:00:00",
+    "end_time": "2027-02-01 06:59:59",
+    "unit_ids": [
+      "PID_年明ザガロ",
+      "PID_年明ターナ",
+      "PID_年明ニーズヘッグ",
+      "PID_年明フレスベルグ",
+      "PID_年明ヘイムダル",
+      "PID_年明ヴァーリ",
+      "PID_比翼バルドル",
+      "PID_比翼ヘイズルーン"
     ]
   }
 ]

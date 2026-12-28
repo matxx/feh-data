@@ -45,6 +45,7 @@
     "【Atk Liberate】<br>Grants bonus to Atk during combat = number of Bonus effects active on unit, excluding stat bonuses, + 4 (max 8).",
     "【Atk Liberate】<br>Grants bonus to Atk during combat = number of【Bonus】effects active on unit, excluding stat bonuses, + 4 (max 8).",
     "【Atk Shackle】<br>Inflicts penalty on unit's Atk during combat = number of Penalty effects active on unit + 4, excluding stat penalties (max 8).",
+    "【Beast (Armored)】<br>At start of turn, if unit is adjacent to only beast or dragon allies or if unit is not adjacent to any ally, unit transforms (otherwise, unit reverts). If unit transforms, grants Atk+2, and unit can counterattack regardless of foe's range.",
     "【Beast (Cavalry 2)】<br>At start of turn, if unit is adjacent to only beast or dragon allies or if unit is not adjacent to any ally, unit transforms (otherwise, unit reverts). If unit transforms, grants Atk+2 to unit, inflicts Atk/Def-X on foe during combat (X = number of spaces from start position to end position of whoever initiated combat + 3; max 6), and also, if X ≥ 5, reduces damage from foe's first attack by 30% during combat.",
     "【Beast (Cavalry)】<br>At start of turn, if unit is adjacent to only beast or dragon allies or if unit is not adjacent to any ally, unit transforms (otherwise, unit reverts). If unit transforms, grants Atk+2, and if unit initiates combat, inflicts Atk/Def-4 on foe during combat and foe cannot make a follow-up attack.",
     "【Bonded】<br>Grants a status that can trigger certain skill effects to unit for 1 turn.",
@@ -118,6 +119,7 @@
     "【Divine Vein (Stone)】<br>Applies the following effects on space for unit and allies: Grants Def/Res+6 during combat, reduces damage from foe's Specials by 10 during combat (excluding area-of-effect Specials), and reduces damage from area-of-effect Specials by 50% (excluding Røkkr area-of-effect Specials). (Divine Vein effects do not stack; replaces any existing Divine Vein effect; Divine Vein effects applied simultaneously cancel each other out. Does not count as defensive terrain.)",
     "【Divine Vein (Vert)】<br>Applies the following effects on space for foes: Foe cannot warp from this space or into this space (does not affect units with Pass skills or warp effects from structures like camps and fortresses in Rival Domains). Inflicts【Canto Control】on foes that trigger Canto in this space through their next action. Inflicts Atk/Spd-5 and Special cooldown charge -1 on foe per attack during combat (only highest value applied; does not stack), and also, if foe's attack can trigger foe's Special, inflicts Special cooldown count+1 on foe before foe's first attack during combat (cannot exceed the foe's maximum Special cooldown).",
     "【Divine Vein (Vert)】<br>Applies the following effects on space for foes:<br><br>Foe cannot warp from this space or into this space (does not affect units with Pass skills or warp effects from structures like camps and fortresses in Rival Domains).<br><br>Inflicts【Canto Control】on foes that trigger Canto in this space through their next action.<br><br>Inflicts Atk/Spd-5 and Special cooldown charge -1 on foe per attack during combat (only highest value applied; does not stack), and also, if foe's attack can trigger foe's Special, inflicts Special cooldown count+1 on foe before foe's first attack during combat (cannot exceed the foe's maximum Special cooldown).<br><br>(Divine Vein effects do not stack; replaces any existing Divine Vein effect; Divine Vein effects applied simultaneously cancel each other out.)",
+    "【Divine Vein (Water)】<br>Applies the following effects on space: Acts as difficult terrain for foes with Range = 2 (moving over this space costs +1 movement; does not apply to \"cannot be slowed by terrain\" effects; movement cost cannot exceed unit's allowed movement). Inflicts Spd-5 on foe and reduces the percentage of non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials).",
     "【Divine Vein (Water)】<br>Applies the following effects on space: Acts as difficult terrain for foes with Range = 2 (moving over this space costs +1 movement; does not apply to \"cannot be slowed by terrain\" effects; movement cost cannot exceed unit's allowed movement). Inflicts Spd-5 on foe and reduces the percentage of non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials). (Divine Vein effects do not stack; replaces any existing Divine Vein effect; Divine Vein effects applied simultaneously cancel each other out. Does not count as defensive terrain.)",
     "【Divinely Inspiring】<br>Grants bonus to unit's Atk/Spd/Def/Res = X × 3 (X = number of allies with the Divinely Inspiring effect within 3 spaces of unit, excluding unit; max 2), grants Special cooldown count-X to unit before foe's first attack, and when unit deals damage to foe during combat, restores X × 4 HP to unit during combat.",
     "【Dodge】<br>If unit's Spd > foe's Spd, reduces damage from attacks during combat and from area-of-effect Specials (excluding Røkkr area-of-effect Specials) by percentage = difference between stats × 4 (max 40%).",
@@ -244,7 +246,7 @@
     "【Vantage】<br>If foe initiates combat, unit can counterattack before foe's first attack.",
     "【Warp Bubble】<br>Foes cannot warp into spaces within 4 spaces of unit. (Does not affect foes with Pass skills or warp effects from structures, like camps and fortresses in Rival Domains.)"
   ],
-  "units_count": 1447,
+  "units_count": 1451,
   "units_max_hp": 60,
   "units_max_hp_ids": [
     "PID_アーダン"
@@ -255,8 +257,10 @@
     "PID_フィンブル味方",
     "PID_ムウ",
     "PID_伝承ディアマンド",
+    "PID_年明アンバー",
     "PID_愛の祭エーデル",
     "PID_救世リーヴ味方",
+    "PID_比翼フィンブル",
     "PID_比翼総選挙エーデル",
     "PID_比翼総選挙ディミ",
     "PID_獣人エーデルガルト",
@@ -285,6 +289,8 @@
   "units_max_def": 50,
   "units_max_def_ids": [
     "PID_マロン",
+    "PID_年明ヨルムンガンド",
+    "PID_比翼フィンブル",
     "PID_獣人エーデルガルト",
     "PID_紋章ヘクトル",
     "PID_総選挙エイクス",

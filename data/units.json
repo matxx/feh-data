@@ -1038,6 +1038,33 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_年明アンバー",
+    "fandom_id": "Amber%3A_Blazing_Sunrise",
+    "name": "Amber",
+    "title": "Blazing Sunrise",
+    "full_name": "Amber: Blazing Sunrise",
+    "abbreviated_name": "NY!Amber",
+    "theme": "new_year",
+    "gender": "M",
+    "move_type": "Cavalry",
+    "weapon_type": "Green Axe",
+    "games": [
+      "Fire Emblem Engage"
+    ],
+    "id_int": 1450,
+    "origin": "140000300300",
+    "book": 11,
+    "max_df": 5,
+    "is_special": true,
+    "release_date": "2027-01-01",
+    "version": "11.0",
+    "guide_id": "14003003001450-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/4/40/Amber_Blazing_Sunrise_Face_FC.webp/revision/latest?cb=20261228063209",
+    "bst": 200,
+    "max_score": 768,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_開花アメリア",
     "fandom_id": "Amelia%3A_Blossoming_Talent",
     "name": "Amelia",
@@ -12202,6 +12229,35 @@
     "skills_max_sp": 2600
   },
   {
+    "id": "PID_比翼フィンブル",
+    "fandom_id": "Fimbulvetr%3A_Frigid_Tidings",
+    "name": "Fimbulvetr",
+    "title": "Frigid Tidings",
+    "full_name": "Fimbulvetr: Frigid Tidings",
+    "abbreviated_name": "NY!Fimbulvetr",
+    "theme": "new_year",
+    "gender": "FF",
+    "move_type": "Infantry",
+    "weapon_type": "Blue Tome",
+    "games": [
+      "Fire Emblem Heroes"
+    ],
+    "id_int": 1448,
+    "origin": "000001000100",
+    "book": 11,
+    "max_df": 5,
+    "is_special": true,
+    "is_duo": true,
+    "release_date": "2027-01-01",
+    "version": "11.0",
+    "guide_id": "00010001001448-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/7/77/Fimbulvetr_Frigid_Tidings_Face_FC.webp/revision/latest?cb=20261228063059",
+    "bst": 198,
+    "duel_score": 225,
+    "max_score": 778,
+    "skills_max_sp": 2600
+  },
+  {
     "id": "PID_フィンブル味方",
     "fandom_id": "Fimbulvetr%3A_The_Bitter_End",
     "name": "Fimbulvetr",
@@ -18710,6 +18766,33 @@
     "image_url_for_icon_mythic": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a0/Mythic_Effect_Astra_03.png/revision/latest?cb=20260330040010",
     "bst": 212,
     "max_score": 774,
+    "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_年明ヨルムンガンド",
+    "fandom_id": "J%C3%B6rmungandr%3A_Sleepy_Celebrant",
+    "name": "Jörmungandr",
+    "title": "Sleepy Celebrant",
+    "full_name": "Jörmungandr: Sleepy Celebrant",
+    "abbreviated_name": "NY!Jörmungandr",
+    "theme": "new_year",
+    "gender": "F",
+    "move_type": "Armored",
+    "weapon_type": "Red Beast",
+    "games": [
+      "Fire Emblem Heroes"
+    ],
+    "id_int": 1451,
+    "origin": "000001000200",
+    "book": 11,
+    "max_df": 5,
+    "is_special": true,
+    "release_date": "2027-01-01",
+    "version": "11.0",
+    "guide_id": "00010002001451-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2c/Jormungandr_Sleepy_Celebrant_Face_FC.webp/revision/latest?cb=20261228063134",
+    "bst": 217,
+    "max_score": 776,
     "skills_max_sp": 2600
   },
   {
@@ -26204,6 +26287,32 @@
     "bst": 200,
     "max_score": 768,
     "skills_max_sp": 2600
+  },
+  {
+    "id": "PID_魔器年明ミカエラ",
+    "fandom_id": "Micaela%3A_Nurturing_Spark",
+    "name": "Micaela",
+    "title": "Nurturing Spark",
+    "full_name": "Micaela: Nurturing Spark",
+    "abbreviated_name": "R!Micaela",
+    "gender": "F",
+    "move_type": "Infantry",
+    "weapon_type": "Colorless Staff",
+    "games": [
+      "Fire Emblem Shadows"
+    ],
+    "id_int": 1449,
+    "origin": "150000200200",
+    "book": 11,
+    "max_df": 5,
+    "is_rearmed": true,
+    "release_date": "2027-01-01",
+    "version": "11.0",
+    "guide_id": "15002002001449-2",
+    "image_url_for_portrait": "https://vignette.wikia.nocookie.net/feheroes_gamepedia_en/images/1/1d/Micaela_Nurturing_Spark_Face_FC.webp/revision/latest?cb=20261228063244",
+    "bst": 199,
+    "max_score": 766,
+    "skills_max_sp": 2550
   },
   {
     "id": "PID_双界総選挙ミカヤ",

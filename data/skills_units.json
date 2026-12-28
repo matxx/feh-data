@@ -70806,6 +70806,84 @@
     "unlock": 3
   },
   {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_助走1",
+    "default": 0,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_助走2",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_助走3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_攻守突破・対抗",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_攻撃守備の激突1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_攻撃守備の激突2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_攻撃守備の激突3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_新年の和筆",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_華炎",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_蛍火",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_鉄の斧",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_銀の斧",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明アンバー",
+    "skill_id": "SID_鋼の斧",
+    "default": 2,
+    "unlock": 2
+  },
+  {
     "unit_id": "PID_年明エイル",
     "skill_id": "SID_体当たり",
     "default": 4,
@@ -72736,6 +72814,102 @@
     "skill_id": "SID_陽影",
     "default": 4,
     "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_寝正月の神牙",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_幼獣の化身・重装",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_成獣の化身・重装",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_抑止隊形1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_抑止隊形2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_抑止隊形3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_抑止隊形・切り返し",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_真のんびりだらーん",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_若獣の化身・重装",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_華炎",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_蛍火",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_重装の炎紋",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_鎧の護り手・近・茨",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_鎧の護り手・近間1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_鎧の護り手・近間2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_年明ヨルムンガンド",
+    "skill_id": "SID_鎧の護り手・近間3",
+    "default": 0,
+    "unlock": 4
   },
   {
     "unit_id": "PID_年明リィレ",
@@ -89121,6 +89295,108 @@
     "unit_id": "PID_比翼フィヨルム",
     "skill_id": "SID_鋼の槍",
     "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "DUO_PID_比翼フィンブル",
+    "default": 0,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_エルサンダー",
+    "default": 2,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_サンダー",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_トロン",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_人の心を",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_冬と氷の新年の白椿",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_始まりの鼓動1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_始まりの鼓動2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_始まりの鼓動3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_始鼓動・見切り",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_彗星",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_星影",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_流星",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_速さ魔防封じ1",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_速さ魔防封じ2",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_魔の呪縛・鬼没",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_比翼フィンブル",
+    "skill_id": "SID_魔防封じ1",
+    "default": 0,
     "unlock": 2
   },
   {
@@ -124590,6 +124866,120 @@
   {
     "unit_id": "PID_魔器冬祭コウカ",
     "skill_id": "SID_魔器・冬祭のケーキ",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ご奉仕の喜び1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ご奉仕の喜び2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ご奉仕の喜び3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_アサルト",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ガーディアン",
+    "default": 4,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ガーディアン＋",
+    "default": 5,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_ライブ",
+    "default": 1,
+    "unlock": 1
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_リライブ",
+    "default": 3,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_大地静水の招福",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_大地静水の祝福",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_慈母の献身",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_治癒",
+    "default": 4,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_激励・初撃の鼓動",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_盾のセッション1",
+    "default": 0,
+    "unlock": 2
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_盾のセッション2",
+    "default": 0,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_盾のセッション3",
+    "default": 0,
+    "unlock": 4
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_賛美歌・布教",
+    "default": 0,
+    "unlock": 5
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_静水の祝福",
+    "default": 5,
+    "unlock": 3
+  },
+  {
+    "unit_id": "PID_魔器年明ミカエラ",
+    "skill_id": "SID_魔器・羊年の杖",
     "default": 5,
     "unlock": 5
   },
