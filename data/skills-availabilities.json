@@ -62361,6 +62361,30 @@
     }
   },
   {
+    "id": "SID_大地静水の招福",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 2,
+      "hg": 3,
+      "hg4": 3,
+      "hg5": 3,
+      "dc": 1,
+      "sh4": 3,
+      "gsr": 1,
+      "shsr": 1,
+      "g5": 3,
+      "sh5": 3
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
     "id": "SID_大地静水の祝福",
     "owner_ids": [
       "PID_ロキ味方",
@@ -95253,6 +95277,30 @@
           "cost": 300
         }
       ]
+    }
+  },
+  {
+    "id": "SID_抑止隊形・切り返し",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {
@@ -191247,6 +191295,30 @@
     }
   },
   {
+    "id": "SID_賛美歌・布教",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 4,
+      "hg": 4,
+      "hg4": 4,
+      "hg5": 4,
+      "dc": 4,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 4,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
     "id": "SID_賢王の斧",
     "owner_ids": [
       "PID_紋章リーフ"
@@ -243058,6 +243130,30 @@
     }
   },
   {
+    "id": "SID_魔の呪縛・鬼没",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 3,
+      "hg": 3,
+      "hg4": 3,
+      "hg5": 4,
+      "dc": 3,
+      "sh4": 1,
+      "gsr": 1,
+      "shsr": 3,
+      "g5": 4,
+      "sh5": 4
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
+    }
+  },
+  {
     "id": "SID_魔の守備隊形",
     "owner_ids": [
       "PID_愛の祭ミルラ"
@@ -244783,6 +244879,30 @@
     },
     "olrwo": {
       "foc": 5
+    }
+  },
+  {
+    "id": "SID_魔器・羊年の杖",
+    "owner_ids": [],
+    "required_slots": {
+      "g4": 1,
+      "hg": 1,
+      "hg4": 1,
+      "hg5": 2,
+      "dc": 1,
+      "sh4": 1,
+      "gsr": 2,
+      "shsr": 2,
+      "g5": 2,
+      "sh5": 2
+    },
+    "is_in": {
+      "gsp": false,
+      "ssp": false,
+      "hg": false,
+      "dc": false,
+      "ldc": false,
+      "foc": false
     }
   },
   {

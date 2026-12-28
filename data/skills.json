@@ -2686,6 +2686,7 @@
       "SID_世界蛇の神牙",
       "SID_冬氷の魔拳",
       "SID_双紋章の力",
+      "SID_寝正月の神牙",
       "SID_巳年の毒の牙",
       "SID_心の葬り手の枝",
       "SID_心身の鍛錬の角",
@@ -6477,6 +6478,34 @@
     ]
   },
   {
+    "id": "SID_魔器・羊年の杖",
+    "fandom_id": "Arcane_Sheep",
+    "name": "Arcane Sheep",
+    "category": "weapon",
+    "weapon_type": "Colorless Staff",
+    "icon_id": 1,
+    "is_arcane": true,
+    "sp": 300,
+    "tier": 2,
+    "range": 2,
+    "might": 14,
+    "has_refine": true,
+    "refines_max_sp": 350,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "Colorless Staff"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SID_アサルト"
+    ]
+  },
+  {
     "id": "SID_魔器・銀雹の書",
     "game8_id": "648068",
     "fandom_id": "Arcane_Silverhail",
@@ -8642,6 +8671,7 @@
       "SID_軍師の諫言の杖",
       "SID_雪だるまの雪杖",
       "SID_魔器・愛らしい雪杖",
+      "SID_魔器・羊年の杖",
       "SID_魔器・聖杖ラトナ"
     ]
   },
@@ -23868,7 +23898,8 @@
     "version": "4.1",
     "upgrade_ids": [
       "SID_ジャムセッション",
-      "SID_リズムセッション"
+      "SID_リズムセッション",
+      "SID_賛美歌・布教"
     ],
     "downgrade_ids": [
       "SID_刃のセッション2"
@@ -37600,8 +37631,33 @@
     },
     "release_date": "2020-09-18",
     "version": "4.9",
+    "upgrade_ids": [
+      "SID_抑止隊形・切り返し"
+    ],
     "downgrade_ids": [
       "SID_抑止隊形2"
+    ]
+  },
+  {
+    "id": "SID_抑止隊形・切り返し",
+    "fandom_id": "Crafty_Riposte",
+    "name": "Crafty Riposte",
+    "category": "passiveb",
+    "icon_id": 2942,
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "can_use": [
+          "Armored"
+        ]
+      },
+      "weapons": {
+        "none": true
+      }
+    },
+    "downgrade_ids": [
+      "SID_抑止隊形3"
     ]
   },
   {
@@ -46566,6 +46622,28 @@
     ]
   },
   {
+    "id": "SID_魔の呪縛・鬼没",
+    "fandom_id": "Demonic_Specter",
+    "name": "Demonic Specter",
+    "category": "passiveb",
+    "icon_id": 2943,
+    "sp": 400,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "All Tome"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SID_速さ魔防封じ2"
+    ]
+  },
+  {
     "id": "SID_魔獣の書",
     "game8_id": "342527",
     "fandom_id": "Demonic_Tome",
@@ -53129,6 +53207,7 @@
     "release_date": "2018-10-23",
     "version": "2.10",
     "upgrade_ids": [
+      "SID_大地静水の招福",
       "SID_大地静水の祝福＋"
     ],
     "downgrade_ids": [
@@ -66527,6 +66606,29 @@
     "tier": 1,
     "release_date": "2023-07-18",
     "version": "7.7"
+  },
+  {
+    "id": "SID_大地静水の招福",
+    "fandom_id": "Geyser_Charm",
+    "name": "Geyser Charm",
+    "category": "special",
+    "icon_id": 3,
+    "sp": 500,
+    "tier": 3,
+    "cd": 5,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "Colorless Staff"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SID_大地静水の祝福"
+    ]
   },
   {
     "id": "SID_大地静水の舞い1",
@@ -116002,7 +116104,8 @@
     "release_date": "2020-06-18",
     "version": "4.6",
     "upgrade_ids": [
-      "SID_速さ魔防封じ3"
+      "SID_速さ魔防封じ3",
+      "SID_魔の呪縛・鬼没"
     ],
     "downgrade_ids": [
       "SID_速さ魔防封じ1"
@@ -118301,7 +118404,8 @@
     "version": "4.1",
     "upgrade_ids": [
       "SID_ジャムセッション",
-      "SID_リズムセッション"
+      "SID_リズムセッション",
+      "SID_賛美歌・布教"
     ],
     "downgrade_ids": [
       "SID_盾のセッション2"
@@ -118372,6 +118476,7 @@
       "SID_仄暗き邪竜の松明",
       "SID_八神アーリアル",
       "SID_円環の力",
+      "SID_冬と氷の新年の白椿",
       "SID_古の変身の書",
       "SID_可憐に色づく飾り卵",
       "SID_吹き渡る雪書",
@@ -119247,6 +119352,7 @@
       "SID_戦神の護斧",
       "SID_戦神の闇夜の斧",
       "SID_打ち砕くもの",
+      "SID_新年の和筆",
       "SID_春に跳ぶ白兎の斧",
       "SID_暗き妖艶の斧",
       "SID_朱傭兵の戦斧",
@@ -143752,6 +143858,29 @@
     ]
   },
   {
+    "id": "SID_賛美歌・布教",
+    "fandom_id": "Sway_Hymn",
+    "name": "Sway Hymn",
+    "category": "passivea",
+    "icon_id": 2941,
+    "sp": 300,
+    "tier": 4,
+    "restrictions": {
+      "moves": {
+        "none": true
+      },
+      "weapons": {
+        "can_use": [
+          "Colorless Staff"
+        ]
+      }
+    },
+    "downgrade_ids": [
+      "SID_刃のセッション3",
+      "SID_盾のセッション3"
+    ]
+  },
+  {
     "id": "SID_あまいゆめ",
     "game8_id": "297568",
     "fandom_id": "Sweet_Dreams",
@@ -146693,6 +146822,7 @@
       "SID_仄暗き邪竜の松明",
       "SID_八神アーリアル",
       "SID_円環の力",
+      "SID_冬と氷の新年の白椿",
       "SID_古の変身の書",
       "SID_可憐に色づく飾り卵",
       "SID_吹き渡る雪書",
