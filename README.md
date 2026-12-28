@@ -4,7 +4,16 @@ Files were served directly from Github and Github does not deliver files over HT
 
 Nowadays files are uploaded to S3 and served via Cloudfront but I never stopped using those obfuscated keys.
 
-These files only need the files of the game. [feh-data-builder](https://github.com/matxx/feh-data-builder) makes them, in the `Build data` workflow, after each update of feh-data-builder or of feh-assets-json:
+## Folders
+
+- `data/`: the files made from the files of the game. Some of them still have fields read from the websites (`units.json` and `skills.json` for example);
+- `scraped/`: the files made from the websites (Fandom and Game8).
+
+Both are published in the same folder (`commits/<hash>/`), so a filename can not be in both.
+
+[feh-scrapper](https://github.com/matxx/feh-scrapper) makes the files of `scraped/` and most of the ones of `data/`, in the `Scrap` workflow.
+
+The following files only need the files of the game. [feh-data-builder](https://github.com/matxx/feh-data-builder) makes them, in the `Build data` workflow, after each update of feh-data-builder or of feh-assets-json:
 
 - `data/skills-effects.json`: the effects of the skills, read by the battle simulator of feh-peeler;
 - `data/maps.json`: the maps of the game with their enemies;

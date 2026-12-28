@@ -2,12 +2,14 @@
 
 require 'date'
 
+FOLDERS = %w[data scraped].freeze
+
 def run!(*cmd)
   system(*cmd, exception: true)
 end
 
-if `git status --porcelain -- data`.strip.empty?
-  puts 'no changes in data/, nothing to commit'
+if `git status --porcelain -- #{FOLDERS.join(' ')}`.strip.empty?
+  puts 'no changes in data/ and scraped/, nothing to commit'
   exit
 end
 
@@ -23,6 +25,6 @@ if repo
   message = message.sub(/$/, " (#{commit})")
 end
 
-run!('git', 'add', 'data')
+run!('git', 'add', *FOLDERS)
 run!('git', 'commit', '-m', message)
 run!('git', 'push', 'origin', 'HEAD:main')

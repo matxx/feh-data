@@ -3,6 +3,17 @@
 require 'aws-sdk-s3'
 require 'dotenv'
 
+# the files made from the websites, the other ones go in data/
+SCRAPED = %w[
+  accents.json
+  banners.json
+  skills-availabilities.json
+  skills-ratings-game8.json
+  units-availabilities.json
+  units-heroic_grails.json
+  units-ratings-game8.json
+].freeze
+
 Dotenv.load(File.expand_path('../.env', __dir__))
 
 # get the latest commits first, so that bin/2_commit.sh can push without conflicts
@@ -20,5 +31,7 @@ bucket = Aws::S3::Bucket.new(bucket_name)
 bucket.objects(prefix: 'exports').each do |obj|
   next if obj.key.include?('errors')
 
-  tm.download_file("data/#{File.basename(obj.key)}", bucket: bucket_name, key: obj.key)
+  filename = File.basename(obj.key)
+  folder = SCRAPED.include?(filename) ? 'scraped' : 'data'
+  tm.download_file("#{folder}/#{filename}", bucket: bucket_name, key: obj.key)
 end
