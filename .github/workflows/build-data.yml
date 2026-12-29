@@ -26,19 +26,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: matxx/feh-data
           ref: main
           path: feh-data
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: matxx/feh-data-builder
           ref: main
           path: feh-data-builder
 
-      - uses: actions/checkout@v4 # the default branch: it changes with each book
+      - uses: actions/checkout@v7 # the default branch: it changes with each book
         with:
           repository: matxx/feh-assets-json
           path: feh-assets-json
