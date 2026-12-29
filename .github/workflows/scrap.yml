@@ -1,11 +1,12 @@
 name: Scrap
 
+# Writes the files of scraped/ with feh-scrapper, from the websites, then publishes them with those of data/.
+# A game update does not need it: the Build data workflow writes the files of data/.
+
 on:
   schedule:
     - cron: '17 3 * * *' # every day at 3:17am (UTC), off the top of the hour when GitHub delays scheduled runs most
   workflow_dispatch:
-  repository_dispatch:
-    types: [feh-assets-json-updated] # sent by matxx/feh-assets-json on pushes to its default branch that change files/
 
 concurrency:
   group: scrap
@@ -79,11 +80,11 @@ jobs:
         run: |
           echo "Download exports (bin/1_download.sh)" > "$LOG_DIR/current_step"
           bundle exec bin/1_download.sh 2>&1 | tee "$LOG_DIR/1_download.log"
-          if [ -z "$(git status --porcelain -- data scraped)" ]; then
-            echo "No changes in data/ and scraped/, stopping here."
+          if [ -z "$(git status --porcelain -- scraped)" ]; then
+            echo "No changes in scraped/, stopping here."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git status --short -- data scraped
+            git status --short -- scraped
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -91,19 +92,10 @@ jobs:
         if: steps.download.outputs.changed == 'true'
         working-directory: feh-data
         env:
-          COMMIT_MESSAGE: ${{ github.event.client_payload.message }} # empty unless sent by feh-assets-json
-          DISPATCH_EVENT: ${{ github.event.action }}
-          DISPATCH_SHA: ${{ github.event.client_payload.sha }}
+          COMMIT_SCOPE: ${{ github.event_name == 'schedule' && 'daily-scrape' || 'manual-scrape' }}
         run: |
           echo "Commit and push (bin/2_commit.sh)" > "$LOG_DIR/current_step"
           bundle exec bin/2_commit.sh 2>&1 | tee "$LOG_DIR/2_commit.log"
-
-      - name: Fix weapons restrictions
-        if: steps.download.outputs.changed == 'true'
-        working-directory: feh-data
-        run: |
-          echo "Fix weapons restrictions (bin/3_fix_weapons_restrictions.sh)" > "$LOG_DIR/current_step"
-          bundle exec bin/3_fix_weapons_restrictions.sh 2>&1 | tee "$LOG_DIR/3_fix_weapons_restrictions.log"
 
       - name: Upload and update commit hash
         if: steps.download.outputs.changed == 'true'

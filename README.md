@@ -6,19 +6,20 @@ Nowadays files are uploaded to S3 and served via Cloudfront but I never stopped 
 
 ## Folders
 
-- `data/`: the files made from the files of the game. Some of them still have fields read from the websites (`units.json` and `skills.json` for example);
-- `scraped/`: the files made from the websites (Fandom and Game8).
+| Folder | Source | Made by | Workflow |
+|---|---|---|---|
+| `data/` | the files of the game ([feh-assets-json](https://github.com/matxx/feh-assets-json)) | [feh-data-builder](https://github.com/matxx/feh-data-builder) | `Build data`, after each update of feh-assets-json or of feh-data-builder |
+| `scraped/` | the websites (Fandom, Game8...) | [feh-scrapper](https://github.com/matxx/feh-scrapper) | `Scrap`, once a day |
 
-`scraped/units-extras.json` and `scraped/skills-extras.json` have the fields that only the websites know, or know better than the files of the game (release dates, seasonal units...). They override the ones of `data/units.json` and `data/skills.json`, which can be missing or guessed for the units just added to the game.
+The two workflows are independent: a game update is published without any scrape. Both folders are published in the same one (`commits/<hash>/`), so a filename can not be in both.
 
-`scraped/units-links.json` and `scraped/skills-links.json` have the IDs of their pages on Fandom, Game8, the official guide and the FEH pass. They are never guessed.
+### `scraped/` completes `data/`
 
-Both are published in the same folder (`commits/<hash>/`), so a filename can not be in both.
+- `units-extras.json` and `skills-extras.json` have the fields that only the websites know, or know better than the files of the game (release dates, seasonal units...). They override the ones of `data/units.json` and `data/skills.json`, which can be missing or guessed.
+- `units-links.json` and `skills-links.json` have the IDs of their pages on Fandom, Game8, the official guide and the FEH pass. They are never guessed.
 
-[feh-scrapper](https://github.com/matxx/feh-scrapper) makes the files of `scraped/` and most of the ones of `data/`, in the `Scrap` workflow.
+A unit just added to the game is in `data/` before it is in `scraped/`.
 
-The following files only need the files of the game. [feh-data-builder](https://github.com/matxx/feh-data-builder) makes them, in the `Build data` workflow, after each update of feh-data-builder or of feh-assets-json:
+## Commits
 
-- `data/skills-effects.json`: the effects of the skills, read by the battle simulator of feh-peeler;
-- `data/maps.json`: the maps of the game with their enemies;
-- `data/enemies.json`: the enemies and the skills of these maps that no hero has.
+The scope of the commits made by `bin/2_commit.sh` tells where the changes come from: `ingame` (feh-assets-json), `feh-data-builder`, `daily-scrape` or `manual-scrape`.
