@@ -8,9 +8,13 @@ SCRAPED = %w[
   accents.json
   banners.json
   skills-availabilities.json
+  skills-extras.json
+  skills-links.json
   skills-ratings-game8.json
   units-availabilities.json
+  units-extras.json
   units-heroic_grails.json
+  units-links.json
   units-ratings-game8.json
 ].freeze
 
