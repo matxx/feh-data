@@ -38,7 +38,7 @@ jobs:
           mkdir -p "$LOG_DIR"
           echo "Setup" > "$LOG_DIR/current_step"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: matxx/feh-data
           ref: main
@@ -50,7 +50,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: matxx/feh-scraper
           ref: main
@@ -130,7 +130,7 @@ jobs:
 
       - name: Upload logs
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: logs
           path: ${{ env.LOG_DIR }}/*.log
