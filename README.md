@@ -9,7 +9,7 @@ Nowadays files are uploaded to S3 and served via Cloudfront but I never stopped 
 | Folder | Source | Made by | Workflow |
 |---|---|---|---|
 | `data/` | the files of the game ([feh-assets-json](https://github.com/matxx/feh-assets-json)) | [feh-data-builder](https://github.com/matxx/feh-data-builder) | `Build data`, after each update of feh-assets-json or of feh-data-builder |
-| `scraped/` | the websites (Fandom, Game8...) | [feh-scrapper](https://github.com/matxx/feh-scrapper) | `Scrap`, once a day |
+| `scraped/` | the websites (Fandom, Game8...) | [feh-scraper](https://github.com/matxx/feh-scraper) | `Scrape`, once a day |
 
 The two workflows are independent: a game update is published without any scrape. Both folders are published in the same one (`commits/<hash>/`), so a filename can not be in both.
 

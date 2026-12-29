@@ -30,13 +30,13 @@ filenames.each do |filename|
   end
 end
 
-# point feh-peeler and feh-scrapper to this commit: they read the hash from commits/latest.json
+# point feh-peeler and feh-scraper to this commit: they read the hash from commits/latest.json
 # (feh-peeler caches it 5 minutes)
 # uploaded last, once every file of the commit is available
 
 s3 = Aws::S3::Client.new
 
-# two workflows publish, Scrap and Build data: do not go back to an older commit when the other one was faster
+# two workflows publish, Scrape and Build data: do not go back to an older commit when the other one was faster
 published =
   begin
     JSON.parse(s3.get_object(bucket: bucket_name, key: 'commits/latest.json').body.read)['commit_hash']

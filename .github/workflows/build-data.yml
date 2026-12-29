@@ -1,7 +1,7 @@
 name: Build data
 
 # Writes the files of data/ with feh-data-builder, from the files of the game, then publishes them with those of scraped/.
-# Independent from the Scrap workflow: it scraps nothing, and does not read scraped/.
+# Independent from the Scrape workflow: it scrapes nothing, and does not read scraped/.
 
 on:
   workflow_dispatch:
@@ -81,7 +81,7 @@ jobs:
         id: update
         working-directory: feh-data
         run: |
-          git pull --ff-only origin main # Scrap may have pushed since the checkout
+          git pull --ff-only origin main # Scrape may have pushed since the checkout
           cp ../feh-data-builder/out/skill-effects.min.json data/skills-effects.json
           cp ../feh-data-builder/out/{maps,enemies,constants}.json data/
           cp ../feh-data-builder/out/{units,units-arts,units-stats,units-stats-ranks}.json data/

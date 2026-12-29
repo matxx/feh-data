@@ -1,6 +1,6 @@
-name: Scrap
+name: Scrape
 
-# Writes the files of scraped/ with feh-scrapper, from the websites, then publishes them with those of data/.
+# Writes the files of scraped/ with feh-scraper, from the websites, then publishes them with those of data/.
 # A game update does not need it: the Build data workflow writes the files of data/.
 
 on:
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: scrap
+  group: scrape
   cancel-in-progress: true
 
 permissions:
@@ -20,7 +20,7 @@ defaults:
     shell: bash # implies -eo pipefail, so `script | tee` fails when the script fails
 
 jobs:
-  scrap:
+  scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
@@ -52,14 +52,14 @@ jobs:
 
       - uses: actions/checkout@v4
         with:
-          repository: matxx/feh-scrapper
+          repository: matxx/feh-scraper
           ref: main
-          path: feh-scrapper
+          path: feh-scraper
 
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.4'
-          working-directory: feh-scrapper
+          working-directory: feh-scraper
           bundler-cache: true
 
       - uses: ruby/setup-ruby@v1
@@ -68,11 +68,11 @@ jobs:
           working-directory: feh-data
           bundler-cache: true
 
-      - name: Scrap everything
-        working-directory: feh-scrapper
+      - name: Scrape everything
+        working-directory: feh-scraper
         run: |
-          echo "Scrap everything (feh-scrapper bin/1_scrap_all.sh)" > "$LOG_DIR/current_step"
-          bundle exec bin/1_scrap_all.sh 2>&1 | tee "$LOG_DIR/1_scrap_all.log"
+          echo "Scrape everything (feh-scraper bin/1_scrape_all.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/1_scrape_all.sh 2>&1 | tee "$LOG_DIR/1_scrape_all.log"
 
       - name: Download exports
         id: download
@@ -126,7 +126,7 @@ jobs:
             cat "$LOG_DIR/report.txt"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-          echo "::error title=Scrap failed::$step"
+          echo "::error title=Scrape failed::$step"
 
       - name: Upload logs
         if: failure()
