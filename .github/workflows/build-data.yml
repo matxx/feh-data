@@ -1,8 +1,7 @@
 name: Build data
 
-# Writes the files of data/ which only need the files of the game, with feh-data-builder, then publishes them with the
-# others: skills-effects.json, maps.json and enemies.json.
-# Independent from the Scrap workflow: it scraps nothing, and changes no other file.
+# Writes the files of data/ with feh-data-builder, from the files of the game, then publishes them with those of scraped/.
+# Independent from the Scrap workflow: it scraps nothing, and does not read scraped/.
 
 on:
   workflow_dispatch:
@@ -47,6 +46,7 @@ jobs:
             extras/SRPGMap
             files/assets/Common/SRPG
             files/assets/Common/SRPGMap
+            files/assets/Common/SubscriptionCostume
             files/assets/USEN/Message/Data
             files/assets/USEN/Message/Menu
 
@@ -72,7 +72,10 @@ jobs:
         working-directory: feh-data-builder
         env:
           FEH_ASSETS_JSON: ${{ github.workspace }}/feh-assets-json
-        run: bundle exec bin/export
+        run: |
+          bundle exec bin/export
+          bundle exec bin/export_units
+          bundle exec bin/export_skills
 
       - name: Update data/
         id: update
@@ -80,7 +83,9 @@ jobs:
         run: |
           git pull --ff-only origin main # Scrap may have pushed since the checkout
           cp ../feh-data-builder/out/skill-effects.min.json data/skills-effects.json
-          cp ../feh-data-builder/out/{maps,enemies}.json data/
+          cp ../feh-data-builder/out/{maps,enemies,constants}.json data/
+          cp ../feh-data-builder/out/{units,units-arts,units-stats,units-stats-ranks}.json data/
+          cp ../feh-data-builder/out/{skills,skills-descriptions,skills_units}.json data/
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "No changes in data/, stopping here."
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -92,7 +97,8 @@ jobs:
         if: steps.update.outputs.changed == 'true'
         working-directory: feh-data
         env:
-          COMMIT_MESSAGE: "${{ github.event.client_payload.message || 'chore: update the data of the game' }}"
+          COMMIT_SCOPE: ${{ github.event.action == 'feh-data-builder-updated' && 'feh-data-builder' || 'ingame' }}
+          COMMIT_MESSAGE: ${{ github.event.client_payload.message }} # empty when started manually
           DISPATCH_EVENT: ${{ github.event.action }}
           DISPATCH_SHA: ${{ github.event.client_payload.sha }}
         run: bundle exec bin/2_commit.sh

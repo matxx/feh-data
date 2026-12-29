@@ -3,7 +3,7 @@
 require 'aws-sdk-s3'
 require 'dotenv'
 
-# the files made from the websites, the other ones go in data/
+# the files made from the websites. Those of data/ come from feh-data-builder (`Build data` workflow).
 SCRAPED = %w[
   accents.json
   banners.json
@@ -33,9 +33,8 @@ tm = Aws::S3::TransferManager.new
 bucket_name = ENV.fetch('S3_BUCKET_NAME')
 bucket = Aws::S3::Bucket.new(bucket_name)
 bucket.objects(prefix: 'exports').each do |obj|
-  next if obj.key.include?('errors')
-
   filename = File.basename(obj.key)
-  folder = SCRAPED.include?(filename) ? 'scraped' : 'data'
-  tm.download_file("#{folder}/#{filename}", bucket: bucket_name, key: obj.key)
+  next unless SCRAPED.include?(filename)
+
+  tm.download_file("scraped/#{filename}", bucket: bucket_name, key: obj.key)
 end
