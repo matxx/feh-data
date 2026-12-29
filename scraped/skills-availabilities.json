@@ -3952,7 +3952,7 @@
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": true,
       "dc": true,
       "ldc": true,
@@ -3960,6 +3960,7 @@
     },
     "olrwo": {
       "gsp": 3,
+      "ssp": 5,
       "hg": 4,
       "dc": 5,
       "ldc": 4,
@@ -4004,11 +4005,11 @@
       "gsr": 2,
       "shsr": 2,
       "g5": 2,
-      "sh5": 2
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": true,
       "dc": true,
       "ldc": true,
@@ -4016,6 +4017,7 @@
     },
     "olrwo": {
       "gsp": 3,
+      "ssp": 5,
       "hg": 4,
       "dc": 5,
       "ldc": 4,
@@ -4060,11 +4062,11 @@
       "gsr": 3,
       "shsr": 3,
       "g5": 3,
-      "sh5": 3
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": true,
       "dc": true,
       "ldc": true,
@@ -4072,6 +4074,7 @@
     },
     "olrwo": {
       "gsp": 3,
+      "ssp": 5,
       "hg": 4,
       "dc": 5,
       "ldc": 4,
@@ -13154,12 +13157,11 @@
       "hg": false,
       "dc": true,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "ssp": 5,
-      "dc": 5,
-      "foc": 5
+      "dc": 5
     },
     "divine_codes": {
       "normal": [
@@ -13195,12 +13197,11 @@
       "hg": false,
       "dc": true,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "ssp": 5,
-      "dc": 5,
-      "foc": 5
+      "dc": 5
     },
     "divine_codes": {
       "normal": [
@@ -39365,7 +39366,7 @@
       "gsr": 1,
       "shsr": 4,
       "g5": 1,
-      "sh5": 4
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
@@ -62439,18 +62440,18 @@
       "gsr": 1,
       "shsr": 1,
       "g5": 3,
-      "sh5": 3
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -62478,13 +62479,12 @@
       "hg": false,
       "dc": true,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "gsp": 4.5,
       "ssp": 4.5,
-      "dc": 5,
-      "foc": 5
+      "dc": 5
     },
     "divine_codes": {
       "normal": [
@@ -93001,14 +93001,14 @@
     },
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -146155,17 +146155,18 @@
       "gsr": 4,
       "shsr": 4,
       "g5": 4,
-      "sh5": 4
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": true,
       "ldc": false,
       "foc": true
     },
     "olrwo": {
+      "ssp": 5,
       "dc": 5,
       "foc": 5
     },
@@ -146194,7 +146195,7 @@
       "gsr": 4,
       "shsr": 4,
       "g5": 4,
-      "sh5": 4
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
@@ -159784,15 +159785,15 @@
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "gsp": 4.5,
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -159812,19 +159813,19 @@
       "gsr": 1,
       "shsr": 2,
       "g5": 2,
-      "sh5": 2
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "gsp": 4.5,
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -159844,19 +159845,19 @@
       "gsr": 1,
       "shsr": 3,
       "g5": 3,
-      "sh5": 3
+      "sh5": 1
     },
     "is_in": {
       "gsp": true,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "gsp": 4.5,
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -191531,18 +191532,18 @@
       "gsr": 1,
       "shsr": 4,
       "g5": 4,
-      "sh5": 4
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
-      "foc": 5
+      "ssp": 5
     }
   },
   {
@@ -235048,14 +235049,13 @@
       "hg": false,
       "dc": true,
       "ldc": true,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
       "gsp": 3,
       "ssp": 4.5,
       "dc": 5,
-      "ldc": 4,
-      "foc": 5
+      "ldc": 4
     },
     "divine_codes": {
       "normal": [
@@ -245142,18 +245142,18 @@
       "gsr": 2,
       "shsr": 2,
       "g5": 2,
-      "sh5": 2
+      "sh5": 1
     },
     "is_in": {
       "gsp": false,
-      "ssp": false,
+      "ssp": true,
       "hg": false,
       "dc": false,
       "ldc": false,
-      "foc": true
+      "foc": false
     },
     "olrwo": {
-      "foc": 5
+      "ssp": 5
     }
   },
   {
