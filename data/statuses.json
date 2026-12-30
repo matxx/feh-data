@@ -1,0 +1,571 @@
+{
+  "After start-of-turn skills trigger, action ends immediately": {
+    "icon": 66,
+    "help": "Action ends after start-of-turn effects trigger"
+  },
+  "Air Orders": {
+    "icon": 8,
+    "help": "Can move to space next to ally within 2 spaces"
+  },
+  "Anathema": {
+    "icon": 77,
+    "help": "Spd/Def/Res-4 on foes within 3 spaces"
+  },
+  "Assign Decoy": {
+    "icon": 55,
+    "help": "Foe Range = unit Range: Savior on nearby allies"
+  },
+  "Assign Decoy Twin": {
+    "icon": 103,
+    "help": "Triggers Savior against same-Range attacks; Special damage reduction effects trigger twice"
+  },
+  "Atk Liberate": {
+    "icon": 106,
+    "help": "Grants Atk bonus = number of Bonuses on unit + 4 (max 8)"
+  },
+  "Atk Shackle": {
+    "icon": 115,
+    "help": "Inflicts Atk penalty = number of Penalties on foe + 4 (max 8)"
+  },
+  "Bonded": {
+    "icon": 72,
+    "help": "Status effect that can trigger other skill effects"
+  },
+  "Bonus Doubler": {
+    "icon": 12,
+    "help": "Doubles stat bonuses"
+  },
+  "Bulwark": {
+    "icon": 71,
+    "help": "Foe cannot move through spaces within X spaces of unit (X = foe's Range)"
+  },
+  "Cancel Affinity": {
+    "icon": 30,
+    "help": "Unit has weapon disadvantage: reverse foe adv."
+  },
+  "Canto (1)": {
+    "icon": 44,
+    "help": "Can move 1 space after action"
+  },
+  "Canto Control": {
+    "icon": 37,
+    "help": "Limits Canto to 1 for Range = 1, 0 for Range = 2"
+  },
+  "Change of Fate": {
+    "icon": 100,
+    "help": "Canto 2; Atk/Spd/Def/Res+5; increase damage based on number of status effects"
+  },
+  "Charge": {
+    "icon": 42,
+    "help": "Can move up to 3 spaces in cardinal directions"
+  },
+  "Coax": {
+    "icon": 108,
+    "help": "Status effect that can trigger other skill effects"
+  },
+  "Collapsed Star": {
+    "icon": 114,
+    "help": "Sets foe first-attack damage to max of 1 (including second attacks)"
+  },
+  "Creation Pulse": {
+    "icon": 97,
+    "help": "Inflicts Special cooldown count - number of foe's Penalties before attacking"
+  },
+  "Dark Emblem": {
+    "icon": 116,
+    "help": "Atk/Spd/Def/Res+5 during combat"
+  },
+  "Deep Star": {
+    "icon": 57,
+    "help": "First combat, foe initiates: foe's first-attack damage -80% (including second attacks)"
+  },
+  "Deep Wounds": {
+    "icon": 22,
+    "help": "Cannot recover HP"
+  },
+  "Def Liberate": {
+    "icon": 117,
+    "help": "Grants Def bonus = number of Bonuses on unit + 4 (max 8)"
+  },
+  "Def Shackle": {
+    "icon": 101,
+    "help": "Inflicts Def penalty = number of Penalties on foe + 4 (max 8)"
+  },
+  "Desperation": {
+    "icon": 18,
+    "help": "Unit initiates: follow up before foe's counter"
+  },
+  "Discord": {
+    "icon": 54,
+    "help": "Inflicts Atk/Spd/Def/Res-X (X = 2 + allies within 2 spaces)"
+  },
+  "Divine Nectar": {
+    "icon": 73,
+    "help": "Restores HP as combat begins, neutralizes Deep Wounds, reduces damage conditionally"
+  },
+  "Divinely Inspiring": {
+    "icon": 81,
+    "help": "Grants bonuses, HP, and lower cooldown count based on number of allies with this effect"
+  },
+  "Dodge": {
+    "icon": 26,
+    "help": "Unit Spd > foe Spd: reduces damage by % = difference × 4"
+  },
+  "Dominance": {
+    "icon": 16,
+    "help": "Adds damage = total penalties on foe"
+  },
+  "Dosage": {
+    "icon": 78,
+    "help": "Neutralizes foes' effects that grant unit's Bonuses to foe and remove unit's Bonuses"
+  },
+  "Draconic Hex": {
+    "icon": 86,
+    "help": "Atk/Spd/Def/Res-5 on foe, plus additional 5 - foe's current penalties during combat"
+  },
+  "Drain Cancel": {
+    "icon": 113,
+    "help": "Neutralizes foes' effects that grant unit's Bonuses to foe and remove unit's Bonuses"
+  },
+  "Dual Strike": {
+    "icon": 48,
+    "help": "Next to ally with this effect: unit attacks twice"
+  },
+  "Effective against dragons": {
+    "icon": 11,
+    "help": "Effective against dragons"
+  },
+  "Empathy": {
+    "icon": 80,
+    "help": "Grants bonuses based on total types of Bonus and Penalty effects active on allies and foes"
+  },
+  "En Garde": {
+    "icon": 38,
+    "help": "Nullifies out-of-combat damage"
+  },
+  "Essence Drain": {
+    "icon": 68,
+    "help": "Steals foe Bonus effects after combat and restores 10 HP to unit when unit defeats foe"
+  },
+  "Exposure": {
+    "icon": 43,
+    "help": "Foe attacks deal +10 damage"
+  },
+  "Fallen Star": {
+    "icon": 23,
+    "help": "First-combat, first-attack damage taken -80%"
+  },
+  "False Start": {
+    "icon": 34,
+    "help": "Cannot activate start-of-turn effects"
+  },
+  "Fell Spirit": {
+    "icon": 88,
+    "help": "Neutralizes counter prevention; reduce-damage effects from Special trigger twice per combat"
+  },
+  "Feud": {
+    "icon": 47,
+    "help": "Cancels ally effects in combat"
+  },
+  "Fire Emblem": {
+    "icon": 87,
+    "help": "Neutralizes \"effective against\" bonuses, buffs Atk/Spd/Def/Res, reduces first-attack damage"
+  },
+  "Foe Penalty Doubler": {
+    "icon": 45,
+    "help": "Doubles foe stat penalties"
+  },
+  "Foe cannot make a follow-up attack": {
+    "icon": 24,
+    "help": "Foes cannot follow up"
+  },
+  "Foresight Snare": {
+    "icon": 92,
+    "help": "If no combat instances on the current turn, can cancel foe's attack, ending their action"
+  },
+  "Fringe Bonus": {
+    "icon": 94,
+    "help": "Increase Atk/Spd/Def/Res = highest bonus on unit and nearby allies"
+  },
+  "Frozen": {
+    "icon": 70,
+    "help": "Modifies Spd difference for follow-ups: increase for unit, decrease for foe"
+  },
+  "Future Witness": {
+    "icon": 76,
+    "help": "Canto, Atk/Spd/Def/Res+5, damage -7, hinders foe's Special activation"
+  },
+  "Gallop": {
+    "icon": 75,
+    "help": "Movement+2 (Only highest value applied; does not stack)"
+  },
+  "Goddess of Fate": {
+    "icon": 127,
+    "help": "Once per turn, sets foe first-attack damage to 1 (including second attacks)"
+  },
+  "Grand Strategy": {
+    "icon": 36,
+    "help": "Grants stat bonuses = stat penalties × 2"
+  },
+  "Grants Special cooldown charge +1 per attack (only highest value applied; does not stack)": {
+    "icon": 39,
+    "help": "Special cooldown charge +1"
+  },
+  "Grants Special cooldown charge +1 per attack during combat (only highest value applied; does not stack)": {
+    "icon": 39,
+    "help": "Special cooldown charge +1"
+  },
+  "Gravity": {
+    "icon": 2,
+    "help": "Movement = 1 space"
+  },
+  "Guard": {
+    "icon": 7,
+    "help": "Special cooldown charge -1"
+  },
+  "Hexblade": {
+    "icon": 52,
+    "help": "Damage uses the lower of foe's Def/Res"
+  },
+  "Hush Spectrum": {
+    "icon": 67,
+    "help": "Atk/Spd/Def/Res-5 during combat, Special cooldown count +1 to unit, -1 to foe"
+  },
+  "If unit has weapon-triangle advantage, boosts Atk by 20%. If unit has weapon-triangle disadvantage, reduces Atk by 20%": {
+    "icon": 6,
+    "help": "With weapon-triangle advantage, Atk +20%; with disadvantage, Atk -20%"
+  },
+  "If unit has weapon-triangle advantage, boosts Atk by 20%. If unit has weapon-triangle disadvantage, reduces Atk by 20%.": {
+    "icon": 6,
+    "help": "With weapon-triangle advantage, Atk +20%; with disadvantage, Atk -20%"
+  },
+  "If unit initiates combat, reduces damage from foe's first attack by 40%": {
+    "icon": 63,
+    "help": "Unit initiates: foe's first attack damage -40%"
+  },
+  "If unit initiates combat, reduces damage from foe's first attack during combat by 40%": {
+    "icon": 63,
+    "help": "Unit initiates: foe's first attack damage -40%"
+  },
+  "If unit initiates combat, unit makes a guaranteed follow-up attack": {
+    "icon": 27,
+    "help": "Unit initiates: guaranteed follow-up"
+  },
+  "Imbue": {
+    "icon": 90,
+    "help": "Reduces Deep Wounds by 50%, restores 40% of max HP as combat begins"
+  },
+  "Incited": {
+    "icon": 61,
+    "help": "Unit initiates: Atk/Spd/Def/Res+X (X = spaces moved)"
+  },
+  "Increases Spd difference necessary for foe to make a follow-up attack by 10 during combat": {
+    "icon": 83,
+    "help": "Increases Spd difference necessary for foe to make a follow-up attack by 10 during combat"
+  },
+  "Inevitable Death": {
+    "icon": 123,
+    "help": "Foes within 5 spaces of unit can move to a space from which they can attack unit"
+  },
+  "Inflicts Special cooldown charge -1 per attack during combat. (Only highest value applied. Does not stack.)": {
+    "icon": 7,
+    "help": "Special cooldown charge -1"
+  },
+  "Isolation": {
+    "icon": 10,
+    "help": "Cannot use or be target of Assist skills"
+  },
+  "Laws of Sacae": {
+    "icon": 124,
+    "help": "Gains power as more allies share this status; inflicts Share Spoils after combat"
+  },
+  "Magic Twin Save": {
+    "icon": 95,
+    "help": "\"Savior\" triggers for magic attacks; Special damage reduction can trigger twice"
+  },
+  "Mobility increased": {
+    "icon": 5,
+    "text": "Unit can move 1 extra space",
+    "help": "Movement+1"
+  },
+  "Neutralizes \"effective against armored\" bonuses": {
+    "icon": 15,
+    "help": "Neutralizes effectiveness against armored"
+  },
+  "Neutralizes \"effective against dragons\" bonuses": {
+    "icon": 14,
+    "help": "Neutralizes effectiveness against dragons"
+  },
+  "Neutralizes \"effective against dragons\" bonuses and \"effective against armored\" bonuses": {
+    "icon": 14,
+    "help": "Neutralizes effectiveness against dragons"
+  },
+  "Neutralizes \"effective against flying\" bonuses": {
+    "icon": 25,
+    "help": "Neutralizes effectiveness against flying"
+  },
+  "Neutralizes foe's bonuses (from skills like Fortify, Rally, etc.) during combat": {
+    "icon": 35,
+    "help": "Neutralizes bonuses on foe"
+  },
+  "Neutralizes foe's bonuses during combat": {
+    "icon": 35,
+    "help": "Neutralizes bonuses on foe"
+  },
+  "Neutralizes non-Special \"if foe would reduce unit's HP to 0, unit survives with 1 HP\" effects": {
+    "icon": 60,
+    "help": "Neutralizes unit's non-Special \"survive with 1 HP\" effects"
+  },
+  "Neutralizes penalties on unit during combat": {
+    "icon": 51,
+    "help": "Neutralizes penalties"
+  },
+  "Neutralizes penalties on unit during combat.": {
+    "icon": 51,
+    "help": "Neutralizes penalties"
+  },
+  "Neutralizes unit's penalties during combat": {
+    "icon": 51,
+    "help": "Neutralizes penalties"
+  },
+  "Null Follow-Up": {
+    "icon": 32,
+    "help": "Unit Spd > foe Spd: cancel foe follow-up effects"
+  },
+  "Null Foresight Snare": {
+    "icon": 120,
+    "help": "Neutralizes effects of foe's Foresight Snare"
+  },
+  "Null Panic": {
+    "icon": 29,
+    "help": "Cancels \"stat bonuses → penalties\" from Panic"
+  },
+  "Null Undefended": {
+    "icon": 126,
+    "help": "Neutralizes effects of Undefended"
+  },
+  "Panic": {
+    "icon": 3,
+    "help": "Stat bonuses → penalties"
+  },
+  "Paranoia": {
+    "icon": 74,
+    "help": "If unit's HP ≤ 99%, grants Atk+5 and enables Desperation and Vantage"
+  },
+  "Pathfinder": {
+    "icon": 33,
+    "help": "Allies move through unit at 0 cost"
+  },
+  "Perform": {
+    "icon": 121,
+    "help": "After unit acts, grants another action"
+  },
+  "Physical Twin Save": {
+    "icon": 111,
+    "help": "\"Savior\" triggers for physical attacks; Special damage reduction can trigger twice"
+  },
+  "Ploy": {
+    "icon": 58,
+    "help": "NO Bonus Doubler, Treachery, Grand Strategy"
+  },
+  "Potent Follow": {
+    "icon": 84,
+    "help": "Can trigger an immediate additional follow-up attack"
+  },
+  "Preempt Pulse": {
+    "icon": 82,
+    "help": "Grants Special cooldown count-1 to unit before unit's first attack"
+  },
+  "Prof's Guidance": {
+    "icon": 96,
+    "help": "2× SP; Special damage reduction can trigger twice; Special cooldown count-1 after combat"
+  },
+  "Prof's Guidance Skill": {
+    "icon": 119,
+    "help": "2× SP; gains combat power; Special cooldown count-1 after combat"
+  },
+  "Pulse Follow": {
+    "icon": 112,
+    "help": "Grants Special cooldown count-2 to unit before unit's first follow-up attack"
+  },
+  "Radiant Hero": {
+    "icon": 104,
+    "help": "Can counter regardless of foe's range; deals Special damage based on max cooldown"
+  },
+  "Rally Spectrum": {
+    "icon": 56,
+    "help": "Atk/Spd/Def/Res+5, Special cooldown count -1 or -2 during combat"
+  },
+  "Range: 2 Style": {
+    "icon": 102,
+    "help": "Enables Range: 2 Style"
+  },
+  "Reduces damage from area-of-effect Specials by 80% (excluding Røkkr area-of-effect Specials)": {
+    "icon": 50,
+    "help": "Area-of-effect Special damage taken -80%"
+  },
+  "Reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% (excluding area-of-effect Specials)": {
+    "icon": 64,
+    "help": "Halves value of foe's non-Special \"reduce damage by X%\" effects"
+  },
+  "Reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials)": {
+    "icon": 64,
+    "help": "Halves value of foe's non-Special \"reduce damage by X%\" effects"
+  },
+  "Reflex": {
+    "icon": 91,
+    "help": "-7 damage from first attacks, and unit's next attack deals damage = total damage reduction"
+  },
+  "Relax": {
+    "icon": 118,
+    "help": "Stats increase based on stat penalties of nearby allies; neutralizes penalties on unit"
+  },
+  "Res Liberate": {
+    "icon": 107,
+    "help": "Grants Res bonus = number of Bonuses on unit + 4 (max 8)"
+  },
+  "Res Shackle": {
+    "icon": 99,
+    "help": "Inflicts Res penalty = number of Penalties on foe + 4 (max 8)"
+  },
+  "Resonance: Blades": {
+    "icon": 17,
+    "help": "Atk/Spd+4 during combat"
+  },
+  "Resonance: Shields": {
+    "icon": 19,
+    "help": "Def/Res+4 during combat; foe can't follow up in unit's first combat"
+  },
+  "Sabotage": {
+    "icon": 53,
+    "help": "Inflicts penalties = highest penalties on stats of allies in 2 spaces"
+  },
+  "Salvage": {
+    "icon": 85,
+    "help": "Enables Canto 2 and relaxes Canto Control effects"
+  },
+  "Schism": {
+    "icon": 59,
+    "help": "NO Triangle Attack, Dual Strike, Pathfinder"
+  },
+  "Share Spoils": {
+    "icon": 69,
+    "help": "Neutralizes unit's damage reduction effects and if defeated, grants foe another action"
+  },
+  "Share Spoils+": {
+    "icon": 93,
+    "help": "If unit is defeated, foe gets another action (once per turn for the entire map)"
+  },
+  "Spd Liberate": {
+    "icon": 110,
+    "help": "Grants Spd bonus = number of Bonuses on unit + 4 (max 8)"
+  },
+  "Spd Shackle": {
+    "icon": 98,
+    "help": "Inflicts Spd penalty = number of Penalties on foe + 4 (max 8)"
+  },
+  "Special cooldown charge +1 per attack during combat": {
+    "icon": 39,
+    "help": "Special cooldown charge +1"
+  },
+  "Special cooldown charge +1 per attack during combat (only highest value applied; does not stack)": {
+    "icon": 39,
+    "help": "Special cooldown charge +1"
+  },
+  "Special cooldown charge +1 to unit per attack during combat (only highest value applied; does not stack)": {
+    "icon": 39,
+    "help": "Special cooldown charge +1"
+  },
+  "Stall": {
+    "icon": 31,
+    "help": "If unit has Movement+1: Movement = 1 space"
+  },
+  "Time Dilation": {
+    "icon": 125,
+    "help": "Enables Cadenza against surrounding foes (once per turn for the entire map)"
+  },
+  "Time's Gate": {
+    "icon": 62,
+    "help": "Allies within 4 spaces can move next to unit"
+  },
+  "Time's Grip": {
+    "icon": 65,
+    "help": "Inflicts Atk/Spd/Def/Res-4 during combat & neutralizes unit skills during ally combat"
+  },
+  "Treachery": {
+    "icon": 40,
+    "help": "Adds damage = total stat bonuses"
+  },
+  "Triangle Adept": {
+    "icon": 6,
+    "help": "With weapon-triangle advantage, Atk +20%; with disadvantage, Atk -20%"
+  },
+  "Triangle Attack": {
+    "icon": 28,
+    "help": "2+ allies with this effect within 2 spaces: unit attacks twice"
+  },
+  "True Charge": {
+    "icon": 105,
+    "help": "Can move up to 3 spaces in cardinal directions (without movement obstruction)"
+  },
+  "Truly Incited": {
+    "icon": 109,
+    "help": "Bonus to Atk/Spd/Def/Res = spaces moved by attacker × 2 (max 8)"
+  },
+  "Undefended": {
+    "icon": 46,
+    "help": "Cannot be protected by Savior"
+  },
+  "Union": {
+    "icon": 122,
+    "help": "Grants Union to allies and increases stats based on number of allies with Union"
+  },
+  "Unit can move 1 extra space": {
+    "icon": 5,
+    "help": "Movement+1"
+  },
+  "Unit can move 1 extra space (does not stack)": {
+    "icon": 5,
+    "help": "Movement+1"
+  },
+  "Unit can move 1 extra space (that turn only, does not stack)": {
+    "icon": 5,
+    "help": "Movement+1"
+  },
+  "Unit can move 1 extra space (that turn only; does not stack)": {
+    "icon": 5,
+    "help": "Movement+1"
+  },
+  "Unit can move to a space adjacent to an ally within 2 spaces": {
+    "icon": 8,
+    "help": "Can move to space next to ally within 2 spaces"
+  },
+  "Unit can move to a space adjacent to any ally within 2 spaces": {
+    "icon": 8,
+    "help": "Can move to space next to ally within 2 spaces"
+  },
+  "Unit cannot be slowed by terrain": {
+    "icon": 49,
+    "help": "Prevents being slowed by terrain"
+  },
+  "Unit cannot be slowed by terrain (does not apply to impassable terrain)": {
+    "icon": 49,
+    "help": "Prevents being slowed by terrain"
+  },
+  "Unit cannot counterattack": {
+    "icon": 4,
+    "help": "Cannot counter"
+  },
+  "Unit makes a guaranteed follow-up attack during combat": {
+    "icon": 89,
+    "help": "Guaranteed follow-up attack during combat"
+  },
+  "Vantage": {
+    "icon": 21,
+    "help": "Foe initiates: counter before foe attacks"
+  },
+  "Warp Bubble": {
+    "icon": 41,
+    "help": "Foes cannot warp into spaces within 4 spaces"
+  }
+}
