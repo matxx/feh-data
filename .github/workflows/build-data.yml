@@ -84,7 +84,7 @@ jobs:
           git pull --ff-only origin main # Scrape may have pushed since the checkout
           cp ../feh-data-builder/out/skill-effects.min.json data/skills-effects.json
           cp ../feh-data-builder/out/{maps,enemies,constants}.json data/
-          cp ../feh-data-builder/out/{units,units-arts,units-stats,units-stats-ranks}.json data/
+          cp ../feh-data-builder/out/{units,units-arts,units-stats,units-stats-ranks,growth-vectors}.json data/
           cp ../feh-data-builder/out/{skills,skills-descriptions,skills_units}.json data/
           if [ -z "$(git status --porcelain -- data)" ]; then
             echo "No changes in data/, stopping here."
