@@ -101,8 +101,8 @@ jobs:
         if: steps.download.outputs.changed == 'true'
         working-directory: feh-data
         run: |
-          echo "Upload and update commit hash (bin/4_upload_and_update_hash_commit.sh)" > "$LOG_DIR/current_step"
-          bundle exec bin/4_upload_and_update_hash_commit.sh 2>&1 | tee "$LOG_DIR/4_upload.log"
+          echo "Upload and update commit hash (bin/3_upload_and_update_hash_commit.sh)" > "$LOG_DIR/current_step"
+          bundle exec bin/3_upload_and_update_hash_commit.sh 2>&1 | tee "$LOG_DIR/3_upload.log"
 
       - name: Report failure
         if: failure()
