@@ -9135,7 +9135,7 @@
     "recommended_plus10": null
   },
   {
-    "id": "PID_シャロン22025味方",
+    "id": "PID_シャロン2味方",
     "game8_rating": "9.5",
     "recommended_boon": "spd",
     "recommended_bane": "res",
@@ -10125,6 +10125,34 @@
     "id": "PID_紋章カミラ",
     "game8_rating": "9.9",
     "recommended_boon": "spd",
+    "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_年明ヨルムンガンド",
+    "game8_rating": "9.5",
+    "recommended_boon": "def",
+    "recommended_bane": "spd",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_年明アンバー",
+    "game8_rating": "9.0",
+    "recommended_boon": "atk",
+    "recommended_bane": "res",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_魔器年明ミカエラ",
+    "game8_rating": "9.5",
+    "recommended_boon": "res",
+    "recommended_bane": "spd",
+    "recommended_plus10": null
+  },
+  {
+    "id": "PID_比翼フィンブル",
+    "game8_rating": "9.9",
+    "recommended_boon": null,
     "recommended_bane": "res",
     "recommended_plus10": null
   }
