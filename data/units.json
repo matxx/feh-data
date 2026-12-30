@@ -134,6 +134,10 @@
     "max_df": 20,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2026-10-06",
     "remix_date": "2026-10-06",
     "version": "7.8",
@@ -231,6 +235,10 @@
     "max_df": 20,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "version": "8.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_00_Lueue_M_Legend01/Face_FC.png",
     "bst": 198,
@@ -280,6 +288,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リュール男",
     "version": "9.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_00_Lueue_MF_Pair/Face_FC.png",
     "bst": 204,
@@ -356,6 +365,7 @@
     "book": 10,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アレキサンドラ",
     "version": "10.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch20_66_Alexandra_FF_Pair/Face_FC.png",
     "bst": 205,
@@ -382,6 +392,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "9.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_66_Woden_M_Normal/Face_FC.png",
     "bst": 189,
@@ -406,6 +420,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アルフォンス",
     "refine_date": "2023-04-06",
     "version": "4.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_01_Alfons_MF_Pair/Face_FC.png",
@@ -630,6 +645,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙刃",
     "version": "10.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_00_Arum_MM_Pair/Face_FC.png",
     "bst": 204,
@@ -704,6 +720,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アルム",
     "refine_date": "2023-05-08",
     "version": "4.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_00_Arum_MF_Pair/Face_FC.png",
@@ -755,6 +772,9 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2022-08-08",
     "remix_date": "2022-08-08",
     "version": "3.4",
@@ -807,6 +827,7 @@
     "book": 5,
     "max_df": 35,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃自待",
     "refine_date": "2023-01-10",
     "version": "5.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch11_16_Ortina_FF_Pair/Face_FC.png",
@@ -833,6 +854,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2023-01-10",
     "remix_date": "2023-01-10",
     "version": "3.11",
@@ -1106,6 +1131,7 @@
     "book": 7,
     "max_df": 20,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界アンナ",
     "version": "7.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_29_Annas_FF_Pair/Face_FC.png",
     "bst": 189,
@@ -1416,6 +1442,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2025-10-06",
     "remix_date": "2025-10-06",
     "version": "6.10",
@@ -1489,6 +1519,10 @@
     "book": 9,
     "max_df": 10,
     "is_entwined": true,
+    "ally_boost": {
+      "atk": 2,
+      "def": 2
+    },
     "version": "9.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_39_Ash2_F_Normal/Face_FC.png",
     "bst": 204,
@@ -1515,6 +1549,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アシュ",
     "version": "10.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_39_Ash_FF_Pair/Face_FC.png",
     "bst": 193,
@@ -1566,6 +1601,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2025-02-06",
     "remix_date": "2025-02-06",
     "version": "6.0",
@@ -1667,6 +1706,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2024-07-04",
     "remix_date": "2024-07-04",
     "version": "5.5",
@@ -1718,6 +1761,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2025-09-04",
     "remix_date": "2025-09-04",
     "version": "6.7",
@@ -1769,6 +1816,7 @@
     "book": 7,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アスク",
     "version": "7.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_42_Ask_MF_Pair/Face_FC.png",
     "bst": 177,
@@ -1867,6 +1915,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "9.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_43_Athos_M_God01/Face_FC.png",
     "bst": 188,
@@ -1987,6 +2039,10 @@
     "max_df": 15,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "version": "9.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_06_Ira_F_Legend01/Face_FC.png",
     "bst": 199,
@@ -2013,6 +2069,7 @@
     "book": 7,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃アイラ",
     "version": "7.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_06_Ira_FF_Pair/Face_FC.png",
     "bst": 179,
@@ -2110,6 +2167,7 @@
     "max_df": 30,
     "is_refresher": true,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃再",
     "version": "6.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_07_Aqua_FF_Pair/Face_FC.png",
     "bst": 152,
@@ -2255,6 +2313,10 @@
     "is_refresher": true,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2022-03-07",
     "remix_date": "2022-03-07",
     "version": "3.0",
@@ -2306,6 +2368,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "version": "9.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_63_Baldr_F_Normal/Face_FC.png",
     "bst": 194,
@@ -2332,6 +2398,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼バルドル2",
     "version": "10.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_63_Baldr2_FF_Pair/Face_FC.png",
     "bst": 189,
@@ -2359,6 +2426,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼バルドル",
     "version": "10.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_63_Baldr_FF_Pair/Face_FC.png",
     "bst": 200,
@@ -2836,6 +2904,10 @@
     "max_df": 15,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "version": "9.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_08_BlackNight_M_God01/Face_FC.png",
     "bst": 207,
@@ -3050,6 +3122,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2023-07-06",
     "remix_date": "2023-07-06",
     "version": "4.3",
@@ -3312,6 +3388,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界ベレス",
     "version": "10.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_01_Beleth2_FF_Pair/Face_FC.png",
     "bst": 203,
@@ -3336,6 +3413,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ベレス",
     "refine_date": "2024-08-06",
     "version": "4.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_01_Beleth_FF_Pair/Face_FC.png",
@@ -3385,6 +3463,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ベレト",
     "version": "8.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_00_Byleth_MF_Pair/Face_FC.png",
     "bst": 202,
@@ -3410,6 +3489,7 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章ベレト",
     "version": "10.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_00_Byleth_M_Emblem01/Face_FC.png",
     "bst": 193,
@@ -3508,6 +3588,9 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-09-05",
     "remix_date": "2024-09-05",
     "version": "6.0",
@@ -3535,6 +3618,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-05-07",
     "remix_date": "2024-05-07",
     "version": "5.6",
@@ -3586,6 +3672,10 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2025-03-06",
     "remix_date": "2025-03-06",
     "version": "6.2",
@@ -3687,6 +3777,7 @@
     "book": 5,
     "max_df": 35,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃再",
     "version": "5.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_17_Sheeda_FF_Pair/Face_FC.png",
     "bst": 168,
@@ -3806,6 +3897,10 @@
     "book": 10,
     "max_df": 5,
     "is_entwined": true,
+    "ally_boost": {
+      "def": 2,
+      "res": 2
+    },
     "version": "10.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch20_14_Kai_M_Normal/Face_FC.png",
     "bst": 201,
@@ -3877,6 +3972,10 @@
     "max_df": 20,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "version": "8.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_28_Camilla_F_Legend01/Face_FC.png",
     "bst": 178,
@@ -4026,6 +4125,7 @@
     "book": 11,
     "max_df": 5,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章カミラ",
     "version": "11.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_28_Camilla_F_Emblem01/Face_FC.png",
     "bst": 205,
@@ -4384,6 +4484,7 @@
     "book": 5,
     "max_df": 35,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃カチュア",
     "refine_date": "2026-06-04",
     "version": "5.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_20_Katua_FF_Pair/Face_FC.png",
@@ -4677,6 +4778,7 @@
     "book": 8,
     "max_df": 20,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章セリカ",
     "version": "8.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_08_Cellica_F_Emblem01/Face_FC.png",
     "bst": 182,
@@ -4701,6 +4803,9 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-03-06",
     "remix_date": "2023-03-06",
     "version": "4.0",
@@ -4729,6 +4834,7 @@
     "book": 9,
     "max_df": 15,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界セリカ",
     "version": "9.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_08_Cellica_FF_Pair/Face_FC.png",
     "bst": 179,
@@ -4802,6 +4908,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙刃",
     "version": "10.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_08_Cellica2_FF_Pair/Face_FC.png",
     "bst": 204,
@@ -5093,6 +5200,7 @@
     "book": 8,
     "max_df": 20,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界クロエ",
     "version": "8.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_10_Chloe_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -5117,6 +5225,9 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-07-06",
     "remix_date": "2023-07-06",
     "version": "4.2",
@@ -5168,6 +5279,7 @@
     "book": 6,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼クロム",
     "version": "6.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_00_Chrom_MM_Pair/Face_FC.png",
     "bst": 177,
@@ -5647,6 +5759,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-08-06",
     "remix_date": "2024-08-06",
     "version": "5.2",
@@ -5941,6 +6056,7 @@
     "book": 7,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃ティアモ",
     "version": "7.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_17_Tiamo_FF_Pair/Face_FC.png",
     "bst": 183,
@@ -6060,6 +6176,10 @@
     "max_df": 20,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "version": "8.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_00_Kamui_M_Legend01/Face_FC.png",
     "bst": 199,
@@ -6085,6 +6205,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-01-09",
     "remix_date": "2024-01-09",
     "version": "4.8",
@@ -6258,6 +6381,7 @@
     "book": 5,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リン",
     "version": "5.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_19_Kamui_FF_Pair/Face_FC.png",
     "bst": 162,
@@ -6308,6 +6432,7 @@
     "book": 9,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章カムイ女",
     "version": "9.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_19_Kamui_F_Emblem01/Face_FC.png",
     "bst": 213,
@@ -6406,6 +6531,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼カムイ男",
     "version": "9.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_00_Kamui_MF_Pair/Face_FC.png",
     "bst": 212,
@@ -6521,6 +6647,7 @@
     "book": 6,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ダグ",
     "version": "6.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_34_Dagr_FF_Pair/Face_FC.png",
     "bst": 172,
@@ -6547,6 +6674,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2024-03-06",
     "remix_date": "2024-03-06",
     "version": "5.3",
@@ -6737,6 +6868,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2025-05-07",
     "remix_date": "2025-05-07",
     "version": "6.8",
@@ -6911,6 +7046,10 @@
     "max_df": 10,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "version": "9.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_11_Diamand_M_Legend01/Face_FC.png",
     "bst": 204,
@@ -7057,6 +7196,7 @@
     "book": 10,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼総選挙刃",
     "version": "10.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_03_Dimitri_MM_Pair/Face_FC.png",
     "bst": 209,
@@ -7084,6 +7224,10 @@
     "max_df": 5,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "version": "10.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_03_Dimitri_M_Beast01/Face_FC.png",
     "bst": 209,
@@ -7158,6 +7302,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-11-06",
     "remix_date": "2023-11-06",
     "version": "4.10",
@@ -7450,6 +7597,7 @@
     "max_df": 35,
     "is_refresher": true,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・盾再",
     "version": "5.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_11_Dorothea_FF_Pair/Face_FC.png",
     "bst": 152,
@@ -7594,6 +7742,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2022-05-09",
     "remix_date": "2022-05-09",
     "version": "3.1",
@@ -7620,6 +7772,7 @@
     "book": 6,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ドーマ",
     "version": "6.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_18_Duma_MF_Pair/Face_FC.png",
     "bst": 195,
@@ -7765,6 +7918,7 @@
     "book": 10,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼総選挙盾",
     "version": "10.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_02_Edelgardr2_FF_Pair/Face_FC.png",
     "bst": 217,
@@ -7790,6 +7944,9 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-05-08",
     "remix_date": "2023-05-08",
     "version": "4.4",
@@ -7841,6 +7998,7 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章エーデル",
     "version": "10.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_02_Edelgardr_F_Emblem01/Face_FC.png",
     "bst": 212,
@@ -7865,6 +8023,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ルキナ",
     "version": "10.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_02_Edelgardr_FM_Pair/Face_FC.png",
     "bst": 207,
@@ -7892,6 +8051,10 @@
     "max_df": 5,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "version": "10.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_02_Edelgardr_F_Beast01/Face_FC.png",
     "bst": 218,
@@ -7943,6 +8106,7 @@
     "book": 6,
     "max_df": 30,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・盾エーデル",
     "version": "6.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_02_Edelgardr_FF_Pair/Face_FC.png",
     "bst": 190,
@@ -8134,6 +8298,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "8.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_57_Eikthyrnir_M_Normal/Face_FC.png",
     "bst": 185,
@@ -8206,6 +8374,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2022-02-07",
     "remix_date": "2022-02-07",
     "version": "3.0",
@@ -8354,6 +8526,10 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2022-01-06",
     "remix_date": "2022-01-06",
     "version": "2.10",
@@ -8380,6 +8556,7 @@
     "book": 9,
     "max_df": 15,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章エイリーク",
     "version": "9.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_01_Eirik_F_Emblem01/Face_FC.png",
     "bst": 190,
@@ -8480,6 +8657,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界エイリーク",
     "version": "10.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_01_Eirik_FF_Pair/Face_FC.png",
     "bst": 185,
@@ -8504,6 +8682,7 @@
     "book": 5,
     "max_df": 35,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼エイリーク",
     "refine_date": "2026-05-07",
     "version": "5.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_01_Eirik_FM_Pair/Face_FC.png",
@@ -8579,6 +8758,9 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-09-05",
     "remix_date": "2024-09-05",
     "version": "5.11",
@@ -8726,6 +8908,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2025-03-06",
     "remix_date": "2025-03-06",
     "version": "6.1",
@@ -8800,6 +8986,7 @@
     "book": 9,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼エリンシア",
     "version": "9.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_06_Erincia_FF_Pair/Face_FC.png",
     "bst": 204,
@@ -8898,6 +9085,10 @@
     "max_df": 20,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2026-09-08",
     "remix_date": "2026-09-08",
     "version": "7.9",
@@ -8974,6 +9165,10 @@
     "max_df": 10,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "version": "10.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_25_Elise_F_Legend01/Face_FC.png",
     "bst": 185,
@@ -9022,6 +9217,7 @@
     "book": 7,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼エリーゼ",
     "version": "7.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_25_Elise_FF_Pair/Face_FC.png",
     "bst": 169,
@@ -9073,6 +9269,9 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2022-11-07",
     "remix_date": "2022-11-07",
     "version": "3.6",
@@ -9245,6 +9444,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "version": "9.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_40_Elm_M_Normal/Face_FC.png",
     "bst": 195,
@@ -9294,6 +9497,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2025-07-07",
     "remix_date": "2025-07-07",
     "version": "6.11",
@@ -9414,6 +9621,7 @@
     "book": 3,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼エフラム",
     "refine_date": "2022-12-05",
     "version": "3.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_00_Ephraim_MM_Pair/Face_FC.png",
@@ -9440,6 +9648,10 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2021-09-06",
     "remix_date": "2021-09-06",
     "version": "2.2",
@@ -9637,6 +9849,10 @@
     "max_df": 5,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "version": "10.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch20_13_Ishmal_F_Legend01/Face_FC.png",
     "bst": 209,
@@ -9874,6 +10090,9 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2025-01-06",
     "remix_date": "2025-01-06",
     "version": "5.10",
@@ -10403,6 +10622,7 @@
     "book": 11,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼フィンブル",
     "version": "11.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_70_Fimbulvetr_FF_Pair/Face_FC.png",
     "bst": 198,
@@ -10429,6 +10649,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "10.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_70_Fimbulvetr_F_Normal/Face_FC.png",
     "bst": 199,
@@ -10547,6 +10771,7 @@
     "book": 9,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界フィル",
     "version": "9.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch02_01_Fir_FF_Pair/Face_FC.png",
     "bst": 195,
@@ -10671,6 +10896,7 @@
     "book": 8,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼フィヨルム",
     "version": "8.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_06_Fjorm_FF_Pair/Face_FC.png",
     "bst": 207,
@@ -10771,6 +10997,10 @@
     "max_df": 45,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2021-07-06",
     "remix_date": "2021-02-04",
     "version": "2.0",
@@ -11137,6 +11367,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2026-01-05",
     "remix_date": "2026-01-05",
     "version": "7.1",
@@ -11235,6 +11469,7 @@
     "book": 11,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼フォトナ",
     "version": "11.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch20_08_Fotona_FM_Pair/Face_FC.png",
     "bst": 210,
@@ -11405,6 +11640,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2023-08-07",
     "remix_date": "2023-08-07",
     "version": "4.11",
@@ -11431,6 +11670,7 @@
     "book": 9,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼フレイヤ",
     "version": "9.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_27_Freya_FF_Pair/Face_FC.png",
     "bst": 194,
@@ -11457,6 +11697,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2026-05-07",
     "remix_date": "2026-05-07",
     "version": "7.7",
@@ -12029,6 +12273,7 @@
     "book": 8,
     "max_df": 20,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界ゴルドマリー",
     "version": "8.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_22_Goldmary_FF_Pair/Face_FC.png",
     "bst": 193,
@@ -12149,6 +12394,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2026-05-07",
     "remix_date": "2026-05-07",
     "version": "7.1",
@@ -12317,6 +12566,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "10.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_72_Groa_F_Normal/Face_FC.png",
     "bst": 189,
@@ -12387,6 +12640,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2026-07-06",
     "remix_date": "2026-07-06",
     "version": "7.6",
@@ -12414,6 +12671,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リン",
     "version": "8.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_47_Gullveig_FF_Pair/Face_FC.png",
     "bst": 174,
@@ -12440,6 +12698,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2026-11-05",
     "remix_date": "2026-11-05",
     "version": "7.11",
@@ -12466,6 +12728,7 @@
     "book": 9,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼グルヴェイグ2",
     "version": "9.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_47_Gullveig2_FF_Pair/Face_FC.png",
     "bst": 185,
@@ -12564,6 +12827,10 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2021-07-06",
     "remix_date": "2021-05-06",
     "version": "2.0",
@@ -12922,6 +13189,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ハピ",
     "version": "9.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_63_Hapi_FF_Pair/Face_FC.png",
     "bst": 184,
@@ -13184,6 +13452,7 @@
     "book": 3,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ヘクトル",
     "refine_date": "2022-11-07",
     "version": "3.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_05_Hector_MF_Pair/Face_FC.png",
@@ -13233,6 +13502,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙盾",
     "version": "10.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_05_Hector2_MM_Pair/Face_FC.png",
     "bst": 212,
@@ -13284,6 +13554,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2021-11-04",
     "remix_date": "2021-09-06",
     "version": "2.6",
@@ -13310,6 +13584,7 @@
     "book": 10,
     "max_df": 5,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章ヘクトル",
     "version": "10.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_05_Hector_M_Emblem01/Face_FC.png",
     "bst": 217,
@@ -13382,6 +13657,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2026-07-06",
     "remix_date": "2026-07-06",
     "version": "7.6",
@@ -13409,6 +13688,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "version": "8.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_58_Heidrun_F_Normal/Face_FC.png",
     "bst": 193,
@@ -13458,6 +13741,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ヘイズルーン",
     "version": "9.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_58_Heidrun_FF_Pair/Face_FC.png",
     "bst": 188,
@@ -13484,6 +13768,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "9.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_67_Heimdall_F_Normal/Face_FC.png",
     "bst": 185,
@@ -13534,6 +13822,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2023-09-06",
     "remix_date": "2023-09-06",
     "version": "4.7",
@@ -13731,6 +14023,7 @@
     "book": 5,
     "max_df": 35,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ヒルダ",
     "refine_date": "2026-10-06",
     "version": "5.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_25_Hilda_FF_Pair/Face_FC.png",
@@ -13854,6 +14147,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界ヒルダ",
     "version": "10.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_25_Hilda2_FF_Pair/Face_FC.png",
     "bst": 194,
@@ -13948,6 +14242,7 @@
     "book": 5,
     "max_df": 35,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ヒノカ",
     "version": "5.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_26_Hinoka_FF_Pair/Face_FC.png",
     "bst": 166,
@@ -13998,6 +14293,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2026-03-05",
     "remix_date": "2026-03-05",
     "version": "7.5",
@@ -14074,6 +14373,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "version": "9.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_64_Hez_F_Normal/Face_FC.png",
     "bst": 189,
@@ -14271,6 +14574,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "8.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_55_Hresvelg_F_Normal/Face_FC.png",
     "bst": 194,
@@ -14345,6 +14652,10 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2022-02-07",
     "remix_date": "2022-02-07",
     "version": "2.11",
@@ -14564,6 +14875,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼イドゥン",
     "refine_date": "2023-07-06",
     "version": "4.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch02_14_Idenn_FF_Pair/Face_FC.png",
@@ -14686,6 +14998,7 @@
     "book": 8,
     "max_df": 20,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界イグレーヌ",
     "version": "8.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch02_23_Igrene_FF_Pair/Face_FC.png",
     "bst": 188,
@@ -14735,6 +15048,7 @@
     "book": 6,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼アイク",
     "version": "6.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_00_Ike_MF_Pair/Face_FC.png",
     "bst": 182,
@@ -14806,6 +15120,7 @@
     "book": 8,
     "max_df": 20,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章アイク",
     "refine_date": "2026-10-06",
     "remix_date": "2026-10-06",
     "version": "8.3",
@@ -14858,6 +15173,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2021-05-06",
     "remix_date": "2021-02-04",
     "version": "2.1",
@@ -14935,6 +15254,7 @@
     "book": 9,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙盾",
     "version": "9.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_00_Ike2_MM_Pair/Face_FC.png",
     "bst": 204,
@@ -15081,6 +15401,7 @@
     "book": 9,
     "max_df": 15,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界イングリット",
     "version": "9.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_19_Ingrid_FF_Pair/Face_FC.png",
     "bst": 190,
@@ -15497,6 +15818,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界アイビー",
     "version": "10.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_17_Ivy_FF_Pair/Face_FC.png",
     "bst": 189,
@@ -15947,6 +16269,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "10.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_71_Jomun_F_Normal/Face_FC.png",
     "bst": 212,
@@ -16069,6 +16395,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ユリア",
     "version": "9.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_03_Yuria_FF_Pair/Face_FC.png",
     "bst": 188,
@@ -16095,6 +16422,9 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2022-09-06",
     "remix_date": "2022-09-06",
     "version": "3.8",
@@ -16367,6 +16697,7 @@
     "book": 7,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼カゲロウ",
     "version": "7.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_13_Kagerou_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -16633,6 +16964,7 @@
     "book": 7,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃ソニア",
     "version": "7.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_19_Karla_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -17134,6 +17466,7 @@
     "book": 10,
     "max_df": 5,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼クルト",
     "version": "10.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch51_00_Kult_FF_Pair/Face_FC.png",
     "bst": 199,
@@ -17185,6 +17518,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "version": "7.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_48_Kvasir_F_Normal/Face_FC.png",
     "bst": 174,
@@ -17504,6 +17841,7 @@
     "book": 6,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リン",
     "version": "6.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_11_Laegjarn_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -17628,6 +17966,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "8.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_59_Lerazr_M_Normal/Face_FC.png",
     "bst": 207,
@@ -18158,6 +18500,7 @@
     "book": 5,
     "max_df": 30,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃カチュア",
     "version": "5.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch07_02_Leaf_MM_pair/Face_FC.png",
     "bst": 168,
@@ -18182,6 +18525,7 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章リーフ",
     "version": "10.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch07_02_Leaf_M_Emblem01/Face_FC.png",
     "bst": 204,
@@ -18257,6 +18601,9 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-01-10",
     "remix_date": "2023-01-10",
     "version": "3.10",
@@ -18886,6 +19233,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2023-05-08",
     "remix_date": "2023-05-08",
     "version": "4.1",
@@ -18912,6 +19263,7 @@
     "book": 5,
     "max_df": 35,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リーヴ",
     "refine_date": "2025-10-06",
     "version": "5.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_17_Lif_MF_Pair/Face_FC.png",
@@ -19084,6 +19436,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-01-09",
     "remix_date": "2024-01-09",
     "version": "5.0",
@@ -19184,6 +19539,7 @@
     "book": 7,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃リンダ",
     "version": "7.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_07_Rinda_FF_Pair/Face_FC.png",
     "bst": 169,
@@ -19560,6 +19916,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "version": "8.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_08_Loki_F_God01/Face_FC.png",
     "bst": 179,
@@ -19918,6 +20278,10 @@
     "max_df": 45,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2022-01-06",
     "remix_date": "2022-01-06",
     "version": "2.7",
@@ -19944,6 +20308,7 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章ルキナ",
     "version": "10.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_01_Lucina_F_Emblem01/Face_FC.png",
     "bst": 199,
@@ -19968,6 +20333,7 @@
     "book": 8,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ルキナ",
     "version": "8.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_01_Lucina_FM_Pair/Face_FC.png",
     "bst": 185,
@@ -20231,6 +20597,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "8.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_44_Lumiere_F_God01/Face_FC.png",
     "bst": 193,
@@ -20450,6 +20820,7 @@
     "book": 10,
     "max_df": 5,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界リン2",
     "version": "10.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_00_Lin3_FF_Pair/Face_FC.png",
     "bst": 196,
@@ -20475,6 +20846,7 @@
     "book": 9,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙刃",
     "version": "9.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_00_Lin2_FF_Pair/Face_FC.png",
     "bst": 190,
@@ -20550,6 +20922,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2021-09-06",
     "remix_date": "2021-07-06",
     "version": "2.4",
@@ -20576,6 +20952,7 @@
     "book": 4,
     "max_df": 35,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リン",
     "refine_date": "2025-04-03",
     "version": "4.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_00_Lin_FF_Pair/Face_FC.png",
@@ -20602,6 +20979,7 @@
     "book": 9,
     "max_df": 15,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章リン",
     "version": "9.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_00_Lin_F_Emblem01/Face_FC.png",
     "bst": 194,
@@ -20628,6 +21006,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "version": "9.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_00_Lin_F_Beast01/Face_FC.png",
     "bst": 195,
@@ -20702,6 +21084,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リオン",
     "version": "8.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_12_Lyon_MF_Pair/Face_FC.png",
     "bst": 174,
@@ -20802,6 +21185,10 @@
     "max_df": 10,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "version": "10.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_12_Lyon_M_Legend01/Face_FC.png",
     "bst": 193,
@@ -20926,6 +21313,7 @@
     "book": 6,
     "max_df": 30,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃リシテア",
     "version": "6.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_23_Lysithea_FF_Pair/Face_FC.png",
     "bst": 162,
@@ -21485,6 +21873,7 @@
     "book": 9,
     "max_df": 15,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界マリカ",
     "version": "9.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_11_Marica_FF_Pair/Face_FC.png",
     "bst": 189,
@@ -21509,6 +21898,7 @@
     "book": 7,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼軍師マーク",
     "version": "7.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_38_Mark_NF_Pair/Face_FC.png",
     "bst": 177,
@@ -21649,6 +22039,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2021-11-04",
     "remix_date": "2021-11-04",
     "version": "2.8",
@@ -21699,6 +22093,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼マルス2",
     "version": "9.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_00_Marth35_MF_Pair/Face_FC.png",
     "bst": 194,
@@ -21747,6 +22142,7 @@
     "book": 8,
     "max_df": 20,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章マルス",
     "version": "8.1",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_00_Marth_M_Emblem01/Face_FC.png",
     "bst": 193,
@@ -21795,6 +22191,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼マルス",
     "refine_date": "2022-12-05",
     "version": "4.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_00_Marth_MF_Pair/Face_FC.png",
@@ -21824,6 +22221,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界マルス",
     "version": "10.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_00_Marth3_MF_Pair/Face_FC.png",
     "bst": 204,
@@ -21942,6 +22340,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2025-11-05",
     "remix_date": "2025-11-05",
     "version": "6.4",
@@ -22251,6 +22653,7 @@
     "book": 4,
     "max_df": 40,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃",
     "refine_date": "2024-05-07",
     "version": "4.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_09_Wayu_FF_Pair/Face_FC.png",
@@ -22399,6 +22802,7 @@
     "book": 10,
     "max_df": 10,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界総選挙刃",
     "version": "10.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch11_01_Micaiah_FF_Pair/Face_FC.png",
     "bst": 189,
@@ -22423,6 +22827,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ミカヤ",
     "refine_date": "2024-03-06",
     "version": "4.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch11_01_Micaiah_FM_Pair/Face_FC.png",
@@ -22473,6 +22878,7 @@
     "book": 9,
     "max_df": 15,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章ミカヤ",
     "version": "9.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch11_01_Micaiah_F_Emblem01/Face_FC.png",
     "bst": 188,
@@ -22547,6 +22953,9 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2025-01-06",
     "remix_date": "2025-01-06",
     "version": "5.8",
@@ -22766,6 +23175,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2023-03-06",
     "remix_date": "2023-03-06",
     "version": "4.5",
@@ -22889,6 +23302,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2023-09-06",
     "remix_date": "2023-09-06",
     "version": "4.6",
@@ -23492,6 +23909,10 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2025-05-07",
     "remix_date": "2025-05-07",
     "version": "6.5",
@@ -23546,6 +23967,7 @@
     "book": 5,
     "max_df": 35,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃ミルラ",
     "refine_date": "2025-12-05",
     "version": "5.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_09_Myrrh_FF_Pair/Face_FC.png",
@@ -23622,6 +24044,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2022-08-08",
     "remix_date": "2022-08-08",
     "version": "3.5",
@@ -23724,6 +24150,7 @@
     "book": 8,
     "max_df": 15,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界ナギ",
     "version": "8.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_32_Nagi_FF_Pair/Face_FC.png",
     "bst": 207,
@@ -23870,6 +24297,10 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2025-07-07",
     "remix_date": "2025-07-07",
     "version": "6.3",
@@ -24183,6 +24614,7 @@
     "book": 8,
     "max_df": 20,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃アイラ",
     "version": "8.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch09_07_Nepenee_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -24330,6 +24762,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2026-02-04",
     "remix_date": "2026-02-04",
     "version": "7.4",
@@ -24430,6 +24866,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "version": "8.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_56_Nidhogg_F_Normal/Face_FC.png",
     "bst": 207,
@@ -24671,6 +25111,7 @@
     "book": 6,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼エポニーヌ",
     "version": "6.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_43_Eponine_FF_Pair/Face_FC.png",
     "bst": 168,
@@ -24745,6 +25186,10 @@
     "max_df": 10,
     "is_refresher": true,
     "is_entwined": true,
+    "ally_boost": {
+      "spd": 2,
+      "res": 2
+    },
     "version": "10.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch03_16_Ninian_F_SS01/Face_FC.png",
     "bst": 185,
@@ -24770,6 +25215,10 @@
     "is_refresher": true,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "refine_date": "2025-10-06",
     "remix_date": "2025-10-06",
     "version": "6.9",
@@ -25133,6 +25582,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2024-07-04",
     "remix_date": "2024-07-04",
     "version": "5.6",
@@ -25802,6 +26255,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2024-11-05",
     "remix_date": "2024-11-05",
     "version": "5.9",
@@ -25949,6 +26406,7 @@
     "book": 4,
     "max_df": 40,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼パオラ",
     "refine_date": "2023-12-06",
     "version": "4.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_18_Paora_FF_Pair/Face_FC.png",
@@ -26190,6 +26648,7 @@
     "max_df": 35,
     "is_refresher": true,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ピアニー",
     "version": "5.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_23_Peony_FF_Pair/Face_FC.png",
     "bst": 151,
@@ -26291,6 +26750,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2023-02-06",
     "remix_date": "2023-02-06",
     "version": "4.0",
@@ -26506,6 +26969,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2023-11-06",
     "remix_date": "2023-11-06",
     "version": "4.9",
@@ -26558,6 +27025,7 @@
     "max_df": 15,
     "is_refresher": true,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界プルメリア",
     "version": "9.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_25_Plumeria_FF_Pair/Face_FC.png",
     "bst": 184,
@@ -26894,6 +27362,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2026-11-05",
     "remix_date": "2026-11-05",
     "version": "8.0",
@@ -27065,6 +27537,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2024-02-06",
     "remix_date": "2024-02-06",
     "version": "5.0",
@@ -27334,6 +27810,7 @@
     "book": 9,
     "max_df": 15,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼レア",
     "version": "9.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_37_Rare_FF_Pair/Face_FC.png",
     "bst": 207,
@@ -27405,6 +27882,10 @@
     "max_df": 5,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "version": "10.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_37_Rare_F_Legend01/Face_FC.png",
     "bst": 210,
@@ -27644,6 +28125,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2026-03-05",
     "remix_date": "2026-03-05",
     "version": "7.2",
@@ -27820,6 +28305,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2021-07-06",
     "remix_date": "2021-07-06",
     "version": "2.3",
@@ -28018,6 +28507,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ルフレ女",
     "version": "8.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_08_Reflet_FM_Pair/Face_FC.png",
     "bst": 183,
@@ -28208,6 +28698,7 @@
     "book": 6,
     "max_df": 30,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・盾ロイ",
     "version": "6.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch02_00_Roy_MM_Pair/Face_FC.png",
     "bst": 174,
@@ -28233,6 +28724,9 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2022-07-05",
     "remix_date": "2022-07-05",
     "version": "3.2",
@@ -28285,6 +28779,7 @@
     "book": 10,
     "max_df": 10,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章ロイ",
     "version": "10.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch02_00_Roy_M_Emblem01/Face_FC.png",
     "bst": 204,
@@ -28385,6 +28880,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "version": "9.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_62_Rune_M_Normal/Face_FC.png",
     "bst": 188,
@@ -28506,6 +29005,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Water",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2021-05-06",
     "remix_date": "2021-05-06",
     "version": "2.5",
@@ -28768,6 +29271,10 @@
     "max_df": 15,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "res": 4
+    },
     "version": "9.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_18_Sakura_F_Legend01/Face_FC.png",
     "bst": 184,
@@ -28912,6 +29419,7 @@
     "book": 7,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼リン",
     "version": "7.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch11_33_Sanaki_FF_Pair/Face_FC.png",
     "bst": 174,
@@ -29202,6 +29710,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2026-01-05",
     "remix_date": "2026-01-05",
     "version": "7.0",
@@ -29229,6 +29741,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "10.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_46_Seith2_F_Normal/Face_FC.png",
     "bst": 190,
@@ -29253,6 +29769,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼セイズ",
     "version": "8.0",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_46_Seith_FF_Pair/Face_FC.png",
     "bst": 179,
@@ -29279,6 +29796,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "atk": 3
+    },
     "refine_date": "2024-03-06",
     "remix_date": "2024-03-06",
     "version": "5.1",
@@ -29478,6 +29999,9 @@
     "max_df": 40,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2023-08-07",
     "remix_date": "2023-08-07",
     "version": "4.6",
@@ -29771,6 +30295,7 @@
     "book": 7,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼シャミア",
     "version": "7.6",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_34_Shamir_FF_Pair/Face_FC.png",
     "bst": 174,
@@ -29916,6 +30441,10 @@
     "book": 9,
     "max_df": 10,
     "is_entwined": true,
+    "ally_boost": {
+      "atk": 2,
+      "spd": 2
+    },
     "version": "9.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_02_Sharon2_F_Normal/Face_FC.png",
     "bst": 195,
@@ -29963,6 +30492,7 @@
     "book": 8,
     "max_df": 20,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼シャロン",
     "version": "8.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_02_Sharon_FF_Pair/Face_FC.png",
     "bst": 184,
@@ -30138,6 +30668,10 @@
     "max_df": 15,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "version": "8.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_67_Sheds_M_Legend01/Face_FC.png",
     "bst": 194,
@@ -30280,6 +30814,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2025-11-05",
     "remix_date": "2025-11-05",
     "version": "7.0",
@@ -30550,6 +31088,7 @@
     "max_df": 35,
     "is_refresher": true,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼シグルド",
     "version": "4.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_04_Siglud_MF_Pair/Face_FC.png",
     "bst": 147,
@@ -30575,6 +31114,9 @@
     "max_df": 35,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3
+    },
     "refine_date": "2024-05-07",
     "remix_date": "2024-05-07",
     "version": "5.4",
@@ -30627,6 +31169,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼シグルド2",
     "version": "10.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_04_Siglud_MM_Pair/Face_FC.png",
     "bst": 196,
@@ -30675,6 +31218,7 @@
     "book": 8,
     "max_df": 15,
     "is_emblem": true,
+    "emblem_skill_id": "SID_紋章シグルド",
     "version": "8.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch06_04_Siglud_M_Emblem01/Face_FC.png",
     "bst": 190,
@@ -30940,6 +31484,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "version": "10.4",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_45_Sombre_M_God01/Face_FC.png",
     "bst": 212,
@@ -31012,6 +31560,7 @@
     "book": 6,
     "max_df": 30,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃ソニア",
     "version": "6.3",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch10_10_Sonya_FF_Pair/Face_FC.png",
     "bst": 166,
@@ -31376,6 +31925,7 @@
     "book": 5,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ソティス",
     "version": "5.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch17_05_Sothis_FM_Pair/Face_FC.png",
     "bst": 183,
@@ -31402,6 +31952,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "res": 5
+    },
     "refine_date": "2022-09-06",
     "remix_date": "2022-09-06",
     "version": "3.7",
@@ -31808,6 +32362,10 @@
     "book": 10,
     "max_df": 5,
     "is_entwined": true,
+    "ally_boost": {
+      "spd": 2,
+      "def": 2
+    },
     "version": "10.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch05_09_Takumi_M_Saka/Face_FC.png",
     "bst": 204,
@@ -32080,6 +32638,7 @@
     "book": 6,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃再",
     "version": "6.9",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch08_05_Turner_FF_Pair/Face_FC.png",
     "bst": 178,
@@ -32590,6 +33149,7 @@
     "book": 6,
     "max_df": 30,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼トール",
     "version": "6.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_22_Tor_FF_Pair/Face_FC.png",
     "bst": 167,
@@ -32616,6 +33176,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2024-11-05",
     "remix_date": "2024-11-05",
     "version": "5.11",
@@ -32643,6 +33207,10 @@
     "is_mythic": true,
     "element": "Anima",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2023-02-06",
     "remix_date": "2023-02-06",
     "version": "3.9",
@@ -32796,6 +33364,7 @@
     "book": 7,
     "max_df": 25,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・盾チキ覚醒",
     "version": "7.5",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_12_Tiki_FF_Pair/Face_FC.png",
     "bst": 195,
@@ -32869,6 +33438,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "10.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch04_12_Tiki_F_God01/Face_FC.png",
     "bst": 212,
@@ -32918,6 +33491,7 @@
     "book": 4,
     "max_df": 35,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・刃再",
     "refine_date": "2025-02-06",
     "version": "4.10",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch01_10_Tiki_FF_Pair/Face_FC.png",
@@ -32944,6 +33518,10 @@
     "has_respl": true,
     "is_legendary": true,
     "element": "Earth",
+    "ally_boost": {
+      "hp": 3,
+      "def": 4
+    },
     "refine_date": "2021-11-04",
     "remix_date": "2021-11-04",
     "version": "2.9",
@@ -33284,6 +33862,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2024-02-06",
     "remix_date": "2024-02-06",
     "version": "4.11",
@@ -33406,6 +33988,10 @@
     "is_mythic": true,
     "element": "Light",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2024-08-06",
     "remix_date": "2024-08-06",
     "version": "5.7",
@@ -33646,6 +34232,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 3,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "version": "9.11",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_65_Vali_F_Normal/Face_FC.png",
     "bst": 188,
@@ -33909,6 +34499,7 @@
     "book": 4,
     "max_df": 40,
     "is_harmonized": true,
+    "duo_skill_id": "SID_双界・盾",
     "refine_date": "2024-10-03",
     "version": "4.8",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_04_Veronica_FM_Pair/Face_FC.png",
@@ -33934,6 +34525,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "spd": 3
+    },
     "refine_date": "2025-09-04",
     "remix_date": "2025-09-04",
     "version": "6.11",
@@ -34036,6 +34631,10 @@
     "is_mythic": true,
     "element": "Astra",
     "mythic_icon": 2,
+    "ally_boost": {
+      "hp": 5,
+      "def": 5
+    },
     "refine_date": "2026-09-08",
     "remix_date": "2026-09-08",
     "version": "7.10",
@@ -34064,6 +34663,7 @@
     "book": 10,
     "max_df": 10,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ヴェイル",
     "version": "10.2",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch19_35_Veyre_FF_Pair/Face_FC.png",
     "bst": 185,
@@ -34440,6 +35040,10 @@
     "max_df": 30,
     "is_legendary": true,
     "element": "Fire",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2025-02-06",
     "remix_date": "2025-02-06",
     "version": "6.6",
@@ -34774,6 +35378,7 @@
     "book": 7,
     "max_df": 25,
     "is_duo": true,
+    "duo_skill_id": "SID_比翼ユーミル",
     "version": "7.7",
     "image_url_for_portrait": "https://data.feh-peeler.com/assets/high/Common/Face/ch00_44_Ymir_FF_Pair/Face_FC.png",
     "bst": 177,
@@ -34920,6 +35525,10 @@
     "is_mythic": true,
     "element": "Dark",
     "mythic_icon": 1,
+    "ally_boost": {
+      "hp": 5,
+      "spd": 4
+    },
     "refine_date": "2022-11-07",
     "remix_date": "2022-11-07",
     "version": "3.3",
@@ -35020,6 +35629,10 @@
     "max_df": 25,
     "is_legendary": true,
     "element": "Wind",
+    "ally_boost": {
+      "hp": 3,
+      "atk": 2
+    },
     "refine_date": "2026-02-04",
     "remix_date": "2026-02-04",
     "version": "7.3",

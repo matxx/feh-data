@@ -22177,6 +22177,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 1,
     "restrictions": {
       "moves": {
         "none": true
@@ -22204,6 +22205,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 7,
     "restrictions": {
       "moves": {
         "none": true
@@ -22267,6 +22269,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 5,
     "restrictions": {
       "moves": {
         "none": true
@@ -22291,6 +22294,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 3,
     "restrictions": {
       "moves": {
         "none": true
@@ -33812,6 +33816,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 4,
+    "area_shape": 9,
     "tier": 3,
     "version": "10.8",
     "downgrade_ids": [
@@ -35430,6 +35435,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 3,
+    "area_shape": 4,
     "tier": 3,
     "version": "11.0",
     "downgrade_ids": [
@@ -59222,6 +59228,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 2,
+    "area_shape": 3,
     "tier": 3,
     "release_date": "2024-11-15",
     "version": "8.11",
@@ -59294,6 +59301,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 2,
+    "area_shape": 3,
     "tier": 3,
     "version": "5.0",
     "upgrade_ids": [
@@ -59311,6 +59319,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 2,
+    "area_shape": 3,
     "tier": 4,
     "release_date": "2024-01-09",
     "version": "8.1",
@@ -62232,6 +62241,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 2,
     "restrictions": {
       "moves": {
         "none": true
@@ -62258,6 +62268,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 8,
     "restrictions": {
       "moves": {
         "none": true
@@ -62282,6 +62293,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 6,
     "restrictions": {
       "moves": {
         "none": true
@@ -62305,6 +62317,7 @@
     "icon_id": 3,
     "sp": 300,
     "cd": 4,
+    "area_shape": 4,
     "restrictions": {
       "moves": {
         "none": true
@@ -66522,6 +66535,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 4,
+    "area_shape": 9,
     "tier": 3,
     "release_date": "2026-04-17",
     "version": "10.4",
@@ -82325,6 +82339,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 4,
+    "area_shape": 4,
     "tier": 3,
     "version": "10.9",
     "downgrade_ids": [
@@ -85463,6 +85478,7 @@
     "is_prf": true,
     "sp": 500,
     "cd": 3,
+    "area_shape": 9,
     "tier": 3,
     "version": "8.9",
     "downgrade_ids": [
@@ -97299,6 +97315,7 @@
     "icon_id": 3,
     "sp": 150,
     "cd": 4,
+    "area_shape": 1,
     "restrictions": {
       "moves": {
         "none": true
@@ -97323,6 +97340,7 @@
     "icon_id": 3,
     "sp": 150,
     "cd": 4,
+    "area_shape": 7,
     "restrictions": {
       "moves": {
         "none": true
@@ -97348,6 +97366,7 @@
     "icon_id": 3,
     "sp": 150,
     "cd": 4,
+    "area_shape": 5,
     "restrictions": {
       "moves": {
         "none": true
@@ -97373,6 +97392,7 @@
     "icon_id": 3,
     "sp": 150,
     "cd": 4,
+    "area_shape": 3,
     "restrictions": {
       "moves": {
         "none": true
