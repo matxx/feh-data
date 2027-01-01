@@ -2343,6 +2343,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_竜跳虎臥",
+    "name": "Adroit Captain",
+    "category": "captain",
+    "icon_id": 3,
+    "tier": 1
+  },
+  {
     "id": "SID_戦神の戦術書",
     "name": "Adroit War Tome",
     "category": "weapon",
@@ -20547,6 +20554,15 @@
     ]
   },
   {
+    "id": "CAPTAIN_移風易俗",
+    "name": "Betterment",
+    "category": "captain",
+    "icon_id": 26,
+    "tier": 1,
+    "release_date": "2025-12-05",
+    "version": "10.0"
+  },
+  {
     "id": "SID_妖艶なる夜の書",
     "name": "Bewitching Tome",
     "category": "weapon",
@@ -36078,6 +36094,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_剛毅果断",
+    "name": "Dauntless",
+    "category": "captain",
+    "icon_id": 14,
+    "tier": 1
+  },
+  {
     "id": "SID_義勇の槍",
     "name": "Dauntless Lance",
     "category": "weapon",
@@ -36882,6 +36905,15 @@
     "release_date": "2017-11-28",
     "version": "2.0",
     "release_date_verified": "manually"
+  },
+  {
+    "id": "CAPTAIN_速戦即決",
+    "name": "Decisive",
+    "category": "captain",
+    "icon_id": 24,
+    "tier": 1,
+    "release_date": "2024-12-05",
+    "version": "9.0"
   },
   {
     "id": "SID_後始末1",
@@ -47045,6 +47077,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_震天動地",
+    "name": "Earth Rendering",
+    "category": "captain",
+    "icon_id": 2,
+    "tier": 1
+  },
+  {
     "id": "SID_業火大地の祝福",
     "name": "Earthfire Balm",
     "category": "special",
@@ -47472,6 +47511,13 @@
     "release_date": "2020-10-07",
     "version": "4.10",
     "release_date_verified": "manually"
+  },
+  {
+    "id": "CAPTAIN_光輝燦然",
+    "name": "Effulgence",
+    "category": "captain",
+    "icon_id": 9,
+    "tier": 1
   },
   {
     "id": "EMBLEM_PID_紋章エイリーク",
@@ -48034,6 +48080,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_天地万有",
+    "name": "Eminence",
+    "category": "captain",
+    "icon_id": 6,
+    "tier": 1
+  },
+  {
     "id": "SID_魅惑の奏者の弓",
     "name": "Enchanting Bow",
     "category": "weapon",
@@ -48213,6 +48266,15 @@
     ]
   },
   {
+    "id": "CAPTAIN_進取果敢",
+    "name": "Enterprising",
+    "category": "captain",
+    "icon_id": 28,
+    "tier": 1,
+    "release_date": "2026-08-06",
+    "version": "10.8"
+  },
+  {
     "id": "SID_毒の葬り手の妖牙",
     "name": "Enticing Dose",
     "category": "weapon",
@@ -48311,6 +48373,13 @@
     "downgrade_ids": [
       "SID_レクスカリバー"
     ]
+  },
+  {
+    "id": "CAPTAIN_水滴石穿",
+    "name": "Erosion",
+    "category": "captain",
+    "icon_id": 7,
+    "tier": 1
   },
   {
     "id": "SID_離脱の行路1",
@@ -50583,6 +50652,15 @@
     "release_date": "2023-07-06",
     "version": "7.7",
     "release_date_verified": "manually"
+  },
+  {
+    "id": "CAPTAIN_寸鉄殺人",
+    "name": "Fault",
+    "category": "captain",
+    "icon_id": 19,
+    "tier": 1,
+    "release_date": "2022-12-05",
+    "version": "7.0"
   },
   {
     "id": "SID_響・共感",
@@ -53297,6 +53375,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_紫電一閃",
+    "name": "Flash of Steel",
+    "category": "captain",
+    "icon_id": 10,
+    "tier": 1
+  },
+  {
     "id": "SID_鬼神飛燕の柔撃3",
     "name": "Flash Sparrow",
     "category": "passivea",
@@ -55184,6 +55269,15 @@
     "upgrade_ids": [
       "SID_ルイン"
     ]
+  },
+  {
+    "id": "CAPTAIN_七歩之才",
+    "name": "Flyting Talent",
+    "category": "captain",
+    "icon_id": 23,
+    "tier": 1,
+    "release_date": "2024-12-05",
+    "version": "9.0"
   },
   {
     "id": "SID_フォルクヴァング",
@@ -64493,6 +64587,15 @@
     ]
   },
   {
+    "id": "CAPTAIN_猪突猛進",
+    "name": "Headlong Rush",
+    "category": "captain",
+    "icon_id": 17,
+    "tier": 1,
+    "release_date": "2022-12-05",
+    "version": "7.0"
+  },
+  {
     "id": "SID_死斧グリトニル",
     "name": "Headsman Glitnir",
     "category": "weapon",
@@ -64977,6 +65080,15 @@
     "downgrade_ids": [
       "SID_剛剣3"
     ]
+  },
+  {
+    "id": "CAPTAIN_禍重乎地",
+    "name": "Heavy Burden",
+    "category": "captain",
+    "icon_id": 21,
+    "tier": 1,
+    "release_date": "2023-12-06",
+    "version": "8.0"
   },
   {
     "id": "SID_貫きの槍",
@@ -69377,6 +69489,15 @@
     "downgrade_ids": [
       "SID_助走3"
     ]
+  },
+  {
+    "id": "CAPTAIN_堅塞固塁",
+    "name": "Impregnable",
+    "category": "captain",
+    "icon_id": 20,
+    "tier": 1,
+    "release_date": "2023-12-06",
+    "version": "8.0"
   },
   {
     "id": "SID_即興",
@@ -78780,6 +78901,13 @@
     "release_date_verified": "manually"
   },
   {
+    "id": "CAPTAIN_空花乱墜",
+    "name": "Mass Confusion",
+    "category": "captain",
+    "icon_id": 12,
+    "tier": 1
+  },
+  {
     "id": "SID_自称怪盗の暗器",
     "name": "Master Dagger",
     "category": "weapon",
@@ -79663,6 +79791,13 @@
     "is_prf": true,
     "tier": 1,
     "version": "9.6"
+  },
+  {
+    "id": "CAPTAIN_一騎当千",
+    "name": "Might of Myriads",
+    "category": "captain",
+    "icon_id": 15,
+    "tier": 1
   },
   {
     "id": "SID_真肉体の咆哮",
@@ -87187,6 +87322,15 @@
     ]
   },
   {
+    "id": "CAPTAIN_秩序整然",
+    "name": "Perfect Order",
+    "category": "captain",
+    "icon_id": 27,
+    "tier": 1,
+    "release_date": "2026-04-06",
+    "version": "10.4"
+  },
+  {
     "id": "SID_真読み通りです！",
     "name": "Perfect Plan",
     "category": "passiveb",
@@ -87823,6 +87967,15 @@
     "downgrade_ids": [
       "SID_リブロー"
     ]
+  },
+  {
+    "id": "CAPTAIN_寒気凜烈",
+    "name": "Piercing Cold",
+    "category": "captain",
+    "icon_id": 22,
+    "tier": 1,
+    "release_date": "2023-12-06",
+    "version": "8.0"
   },
   {
     "id": "SID_角の睨み1",
@@ -90456,6 +90609,13 @@
     ]
   },
   {
+    "id": "CAPTAIN_先手必勝",
+    "name": "Quick Draw",
+    "category": "captain",
+    "icon_id": 5,
+    "tier": 1
+  },
+  {
     "id": "SID_颯弓ミュルグレ",
     "name": "Quick Mulagir",
     "category": "weapon",
@@ -92198,6 +92358,13 @@
     "downgrade_ids": [
       "SID_速さの大応援"
     ]
+  },
+  {
+    "id": "CAPTAIN_叱咤激励",
+    "name": "Rallying Cry",
+    "category": "captain",
+    "icon_id": 11,
+    "tier": 1
   },
   {
     "id": "SID_叱咤激励",
@@ -96564,6 +96731,15 @@
     "release_date": "2023-05-08",
     "version": "7.5",
     "release_date_verified": "manually"
+  },
+  {
+    "id": "CAPTAIN_冠履転倒",
+    "name": "Reversal",
+    "category": "captain",
+    "icon_id": 18,
+    "tier": 1,
+    "release_date": "2022-12-05",
+    "version": "7.0"
   },
   {
     "id": "SID_強化反転の斧",
@@ -103245,6 +103421,13 @@
     "tier": 1,
     "release_date": "2023-06-19",
     "version": "7.6"
+  },
+  {
+    "id": "CAPTAIN_暗中飛躍",
+    "name": "Secret Maneuver",
+    "category": "captain",
+    "icon_id": 4,
+    "tier": 1
   },
   {
     "id": "SID_セイズ",
@@ -125905,6 +126088,13 @@
     "release_date_verified": "manually"
   },
   {
+    "id": "CAPTAIN_雷轟電撃",
+    "name": "Storm of Blows",
+    "category": "captain",
+    "icon_id": 13,
+    "tier": 1
+  },
+  {
     "id": "SID_雷剣ジークリンデ",
     "name": "Storm Sieglinde",
     "category": "weapon",
@@ -129082,6 +129272,15 @@
     "version": "6.9"
   },
   {
+    "id": "CAPTAIN_二人三脚",
+    "name": "Tandem Form",
+    "category": "captain",
+    "icon_id": 16,
+    "tier": 1,
+    "release_date": "2022-12-05",
+    "version": "7.0"
+  },
+  {
     "id": "SID_冷涼な果の氷菓子",
     "name": "Tangy Sundae",
     "category": "weapon",
@@ -129823,6 +130022,15 @@
     "downgrade_ids": [
       "SID_踊る"
     ]
+  },
+  {
+    "id": "CAPTAIN_多情多感",
+    "name": "Tenderhearted",
+    "category": "captain",
+    "icon_id": 29,
+    "tier": 1,
+    "release_date": "2026-12-07",
+    "version": "11.0"
   },
   {
     "id": "SID_セイニー",
@@ -133152,6 +133360,15 @@
     ]
   },
   {
+    "id": "CAPTAIN_変毒為薬",
+    "name": "Toxic Remedy",
+    "category": "captain",
+    "icon_id": 25,
+    "tier": 1,
+    "release_date": "2024-12-05",
+    "version": "9.0"
+  },
+  {
     "id": "SID_殺しの技術",
     "name": "Trained to Kill",
     "category": "passivea",
@@ -133916,6 +134133,13 @@
     "tier": 1,
     "release_date": "2025-12-15",
     "version": "10.0"
+  },
+  {
+    "id": "CAPTAIN_疾風怒濤",
+    "name": "Turmoil",
+    "category": "captain",
+    "icon_id": 8,
+    "tier": 1
   },
   {
     "id": "SID_仕方がない子ね",

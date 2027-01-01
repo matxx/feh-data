@@ -1,5 +1,168 @@
 [
   {
+    "id": "CAPTAIN_一騎当千",
+    "full": "Grants Atk/Spd/Def/Res+6 to captain during combat (excluding when unit's Savior effect triggers). Captain can counterattack regardless of foe's range (excluding when unit's Savior effect triggers).",
+    "base": "Grants Atk/Spd/Def/Res+6 to captain during combat (excluding when unit's Savior effect triggers). Captain can counterattack regardless of foe's range (excluding when unit's Savior effect triggers)."
+  },
+  {
+    "id": "CAPTAIN_七歩之才",
+    "full": "At start of turns 2 through 5, grants【Rally Spectrum】to captain for 1 turn.<br><br>【Rally Spectrum】<br>Grants Atk/Spd/Def/Res+5 to unit during combat and if unit's attack can trigger unit's Special, grants Special cooldown count-X to unit before unit's first attack during combat (X = 1 if unit can trigger the \"unit attacks twice\" effect or if unit's maximum Special cooldown count is reduced (Special trigger is accelerated); otherwise, X = 2). (That turn only.)",
+    "base": "At start of turns 2 through 5, grants【Rally Spectrum】to captain for 1 turn.",
+    "base_keywords": [
+      "【Rally Spectrum】<br>Grants Atk/Spd/Def/Res+5 to unit during combat and if unit's attack can trigger unit's Special, grants Special cooldown count-X to unit before unit's first attack during combat (X = 1 if unit can trigger the \"unit attacks twice\" effect or if unit's maximum Special cooldown count is reduced (Special trigger is accelerated); otherwise, X = 2). (That turn only.)"
+    ]
+  },
+  {
+    "id": "CAPTAIN_二人三脚",
+    "full": "Grants Atk/Spd+4 to captain during combat.<br>At the start of turns 2 through 5, grants \"unit can move to a space adjacent to any ally within 2 spaces\" to captain and allies within 2 spaces of captain for 1 turn.",
+    "base": "Grants Atk/Spd+4 to captain during combat.<br>At the start of turns 2 through 5, grants \"unit can move to a space adjacent to any ally within 2 spaces\" to captain and allies within 2 spaces of captain for 1 turn."
+  },
+  {
+    "id": "CAPTAIN_先手必勝",
+    "full": "Attack first every turn (unless foe also has Quick Draw). At start of turns 2 and 4, reduces foe's number of actions by one.",
+    "base": "Attack first every turn (unless foe also has Quick Draw). At start of turns 2 and 4, reduces foe's number of actions by one."
+  },
+  {
+    "id": "CAPTAIN_光輝燦然",
+    "full": "Grants Atk/Spd+4 and neutralizes penalties to allies within 2 spaces of your captain during combat.",
+    "base": "Grants Atk/Spd+4 and neutralizes penalties to allies within 2 spaces of your captain during combat."
+  },
+  {
+    "id": "CAPTAIN_冠履転倒",
+    "full": "Grants Atk+5 to captain during combat. Grants the following effect to captain and allies within 2 spaces of captain: \"inflicts Atk/Spd/Def/Res-X on foe during combat (X = current bonus on each of foe's stats × 2; calculates each stat penalty independently).\"",
+    "base": "Grants Atk+5 to captain during combat. Grants the following effect to captain and allies within 2 spaces of captain: \"inflicts Atk/Spd/Def/Res-X on foe during combat (X = current bonus on each of foe's stats × 2; calculates each stat penalty independently).\""
+  },
+  {
+    "id": "CAPTAIN_剛毅果断",
+    "full": "At the start of turns 2 through 5, grants Special cooldown charge +1 per attack to captain and allies within 2 spaces of captain for 1 turn and inflicts【Guard】on foes in cardinal directions of captain through their next actions.<br><br>【Guard】<br>Inflicts Special cooldown charge -1 on unit per attack during combat through its next action. (Only highest value applied. Does not stack.)",
+    "base": "At the start of turns 2 through 5, grants Special cooldown charge +1 per attack to captain and allies within 2 spaces of captain for 1 turn and inflicts【Guard】on foes in cardinal directions of captain through their next actions.",
+    "base_keywords": [
+      "【Guard】<br>Inflicts Special cooldown charge -1 on unit per attack during combat through its next action. (Only highest value applied. Does not stack.)"
+    ]
+  },
+  {
+    "id": "CAPTAIN_叱咤激励",
+    "full": "At start of turns 2-5, grants Atk/Spd/Def/Res+6 to captain and allies within 2 spaces of captain for 1 turn.",
+    "base": "At start of turns 2-5, grants Atk/Spd/Def/Res+6 to captain and allies within 2 spaces of captain for 1 turn."
+  },
+  {
+    "id": "CAPTAIN_堅塞固塁",
+    "full": "At start of turns 2-5, grants Assign Decoy to captain for 1 turn. (If foe's Range = unit's Range and foe initiates combat against an ally within 2 spaces of unit, triggers Savior on unit; triggers only if unit is not equipped with a skill that can trigger the Savior effect.)",
+    "base": "At start of turns 2-5, grants Assign Decoy to captain for 1 turn. (If foe's Range = unit's Range and foe initiates combat against an ally within 2 spaces of unit, triggers Savior on unit; triggers only if unit is not equipped with a skill that can trigger the Savior effect.)"
+  },
+  {
+    "id": "CAPTAIN_変毒為薬",
+    "full": "At start of turns 2 through 5, grants Dosage and Bulwark to captain for 1 turn.<br><br>Dosage: Grants Atk/Spd/Def/Res+5 to unit during combat and restores 10 HP to unit after combat.<br><br>When a foe triggers both \"grants the Bonus effects active on foe\" and \"neutralizes any Bonus active on foe\" effects from skills such as Essence Drain on unit with this status active, prevents those effects on unit and other targets and neutralizes any Bonus effects active on that foe (does not neutralize Bonus effects applied at the same time).<br><br>Bulwark: Foes with Range = 1 cannot move through spaces adjacent to unit (does not affect foes with Pass skills).<br><br>Foes with Range = 2 cannot move through spaces within 2 spaces of unit (does not affect foes with Pass skills).",
+    "base": "At start of turns 2 through 5, grants Dosage and Bulwark to captain for 1 turn.<br><br>Dosage: Grants Atk/Spd/Def/Res+5 to unit during combat and restores 10 HP to unit after combat.<br><br>When a foe triggers both \"grants the Bonus effects active on foe\" and \"neutralizes any Bonus active on foe\" effects from skills such as Essence Drain on unit with this status active, prevents those effects on unit and other targets and neutralizes any Bonus effects active on that foe (does not neutralize Bonus effects applied at the same time).<br><br>Bulwark: Foes with Range = 1 cannot move through spaces adjacent to unit (does not affect foes with Pass skills).<br><br>Foes with Range = 2 cannot move through spaces within 2 spaces of unit (does not affect foes with Pass skills)."
+  },
+  {
+    "id": "CAPTAIN_多情多感",
+    "full": "At start of turns 2 through 5, grants【Perform】and【Empathy】to captain for 1 turn.<br><br>【Perform】<br>After unit acts (if Canto triggers, after Canto; including cases where action is ended due to Canto Control), grants another action to unit, and if Canto has already been triggered, re-enables Canto (does not trigger when another effect that grants another action to unit has been triggered).<br><br>After the above effect has been triggered, cancels Perform granted to your army (including Pair Up cohorts).<br><br>(This status cannot be granted to Heroes with Sing or Dance.)<br><br>【Empathy】<br>Grants bonus to unit's Atk/Spd/Def/Res = number of types of Bonus effects, excluding stat bonuses, and Penalty effects, excluding stat penalties, active on player team and enemy team during combat (max 7).",
+    "base": "At start of turns 2 through 5, grants【Perform】and【Empathy】to captain for 1 turn.",
+    "base_keywords": [
+      "【Perform】<br>After unit acts (if Canto triggers, after Canto; including cases where action is ended due to Canto Control), grants another action to unit, and if Canto has already been triggered, re-enables Canto (does not trigger when another effect that grants another action to unit has been triggered).<br><br>After the above effect has been triggered, cancels Perform granted to your army (including Pair Up cohorts).<br><br>(This status cannot be granted to Heroes with Sing or Dance.)",
+      "【Empathy】<br>Grants bonus to unit's Atk/Spd/Def/Res = number of types of Bonus effects, excluding stat bonuses, and Penalty effects, excluding stat penalties, active on player team and enemy team during combat (max 7)."
+    ]
+  },
+  {
+    "id": "CAPTAIN_天地万有",
+    "full": "Captain has【Pathfinder】effect.<br><br>Inflicts Def/Res-3 on foes within 3 spaces of your captain during combat.<br><br>【Pathfinder】<br>When an ally moves through unit's space, that space is counted as 0 spaces moved instead of 1 space. (Unit's space can be freely added to ally's normal movement. Applies only to allies with movement types that allow movement through unit's space.)",
+    "base": "Captain has【Pathfinder】effect.<br><br>Inflicts Def/Res-3 on foes within 3 spaces of your captain during combat.",
+    "base_keywords": [
+      "【Pathfinder】<br>When an ally moves through unit's space, that space is counted as 0 spaces moved instead of 1 space. (Unit's space can be freely added to ally's normal movement. Applies only to allies with movement types that allow movement through unit's space.)"
+    ]
+  },
+  {
+    "id": "CAPTAIN_寒気凜烈",
+    "full": "At start of turns 2 through 5, if captain is within 6 spaces of a foe, inflicts Spd-7 and【Frozen】on closest foes to captain and foes within 2 spaces of those foes.<br><br>【Frozen】<br>Reduces inflicted unit's follow-up ability and increases foe's follow-up ability through unit's next action:<br><br>Increases Spd difference necessary for unit to make a follow-up attack by X and decreases Spd difference necessary for foe to make a follow-up attack by X during combat (if foe's Def > unit's Def, X = 10 + difference between Def stats × 2; otherwise, X = 10). (For example, if Spd difference necessary increases by 10, Spd must be ≥ 15 more than foe's Spd to make a follow-up attack; stacks with similar skills.)",
+    "base": "At start of turns 2 through 5, if captain is within 6 spaces of a foe, inflicts Spd-7 and【Frozen】on closest foes to captain and foes within 2 spaces of those foes.",
+    "base_keywords": [
+      "【Frozen】<br>Reduces inflicted unit's follow-up ability and increases foe's follow-up ability through unit's next action:<br><br>Increases Spd difference necessary for unit to make a follow-up attack by X and decreases Spd difference necessary for foe to make a follow-up attack by X during combat (if foe's Def > unit's Def, X = 10 + difference between Def stats × 2; otherwise, X = 10). (For example, if Spd difference necessary increases by 10, Spd must be ≥ 15 more than foe's Spd to make a follow-up attack; stacks with similar skills.)"
+    ]
+  },
+  {
+    "id": "CAPTAIN_寸鉄殺人",
+    "full": "Captain deals damage = X during combat and allies within 3 spaces of captain deal damage = 50% of X during combat (X = highest total penalties among target and foes within 2 spaces of target; excluding area-of-effect Specials).",
+    "base": "Captain deals damage = X during combat and allies within 3 spaces of captain deal damage = 50% of X during combat (X = highest total penalties among target and foes within 2 spaces of target; excluding area-of-effect Specials)."
+  },
+  {
+    "id": "CAPTAIN_暗中飛躍",
+    "full": "During captain's combat, disables skills of all foes excluding foe in combat. At start of turns 2-5, grants Special cooldown count-1 to all allies.",
+    "base": "During captain's combat, disables skills of all foes excluding foe in combat. At start of turns 2-5, grants Special cooldown count-1 to all allies."
+  },
+  {
+    "id": "CAPTAIN_水滴石穿",
+    "full": "When a foe's Savior effect triggers, inflicts Def/Res-4 on that foe during combat and that foe cannot counterattack.",
+    "base": "When a foe's Savior effect triggers, inflicts Def/Res-4 on that foe during combat and that foe cannot counterattack."
+  },
+  {
+    "id": "CAPTAIN_猪突猛進",
+    "full": "At the start of turns 2 through 5, grants【Charge】and【Canto (１)】to captain for 1 turn.<br><br>【Charge】<br>Unit can move up to 3 spaces in any cardinal direction. (Cannot move through foes, terrain that blocks movement, or effects of skills like Obstruct. Granted movement treated as Warp movement.)<br><br>【Canto (１)】<br>After an attack, Assist skill, or structure destruction, unit can move １ space(s).<br><br>(Unit moves according to movement type. Once per turn. Cannot attack or assist. Only highest value applied. Does not stack. After moving, if a skill that grants another action would be triggered (like with Galeforce), Canto will trigger after the granted action. Unit's base movement has no effect on movement granted. Cannot warp (using skills like Wings of Mercy) a distance greater than unit would be able to move with normal Canto movement.)",
+    "base": "At the start of turns 2 through 5, grants【Charge】and【Canto (１)】to captain for 1 turn.",
+    "base_keywords": [
+      "【Charge】<br>Unit can move up to 3 spaces in any cardinal direction. (Cannot move through foes, terrain that blocks movement, or effects of skills like Obstruct. Granted movement treated as Warp movement.)",
+      "【Canto (１)】<br>After an attack, Assist skill, or structure destruction, unit can move １ space(s).<br><br>(Unit moves according to movement type. Once per turn. Cannot attack or assist. Only highest value applied. Does not stack. After moving, if a skill that grants another action would be triggered (like with Galeforce), Canto will trigger after the granted action. Unit's base movement has no effect on movement granted. Cannot warp (using skills like Wings of Mercy) a distance greater than unit would be able to move with normal Canto movement.)"
+    ]
+  },
+  {
+    "id": "CAPTAIN_疾風怒濤",
+    "full": "At the start of the turn, captain can move 1 extra space. (That turn only. Does not stack.) Captain counts as two Heroes for scoring purposes while in the Capture Area.",
+    "base": "At the start of the turn, captain can move 1 extra space. (That turn only. Does not stack.) Captain counts as two Heroes for scoring purposes while in the Capture Area."
+  },
+  {
+    "id": "CAPTAIN_禍重乎地",
+    "full": "If captain uses or is targeted by a Rally or movement Assist skill, inflicts Gravity (Movement = 1 space) on foes with Range = 2 in cardinal directions of captain and target ally or captain and targeting ally after movement (once per turn; triggers only when there are targets that can be inflicted with Gravity).",
+    "base": "If captain uses or is targeted by a Rally or movement Assist skill, inflicts Gravity (Movement = 1 space) on foes with Range = 2 in cardinal directions of captain and target ally or captain and targeting ally after movement (once per turn; triggers only when there are targets that can be inflicted with Gravity)."
+  },
+  {
+    "id": "CAPTAIN_秩序整然",
+    "full": "For captain and allies within 2 spaces of captain, grants Atk/Def+5 and disables their skills and their foe's skills that change attack priority during combat.",
+    "base": "For captain and allies within 2 spaces of captain, grants Atk/Def+5 and disables their skills and their foe's skills that change attack priority during combat."
+  },
+  {
+    "id": "CAPTAIN_移風易俗",
+    "full": "At the start of turns 2 through 5, grants【Range: 2 Style】and \"unit cannot be slowed by terrain (does not apply to impassable terrain)\" to captain for 1 turn.<br><br>【Range: 2 Style】<br>Unit can use the following Style:<br>―――――――― Range: 2 Style ――――――――<br>Unit can attack foes 2 spaces away (unit cannot attack adjacent foes).<br><br>Cannot move through spaces within 2 spaces of foe that has triggered the Bulwark effect (does not apply if unit has a Pass skill). Unit suffers a counterattack if any of the following conditions are met: foe is armored with Range = 1, foe can counterattack regardless of unit's range, or foe's Range is the same as the distance between unit and foe. After-combat movement effects do not occur. Skill effect's Range is treated as 1. This Style can only be used if unit has Range = 1.<br>―――――――――――――――――――――――――<br>This Style is disabled when unit has another Style.<br>After combat where this Style is used, removes this status.<br><br>Change Style using the Style button at the bottom of the screen. A unit's Style is only active when that unit is taking an action.",
+    "base": "At the start of turns 2 through 5, grants【Range: 2 Style】and \"unit cannot be slowed by terrain (does not apply to impassable terrain)\" to captain for 1 turn.",
+    "base_keywords": [
+      "【Range: 2 Style】<br>Unit can use the following Style:<br>―――――――― Range: 2 Style ――――――――<br>Unit can attack foes 2 spaces away (unit cannot attack adjacent foes).<br><br>Cannot move through spaces within 2 spaces of foe that has triggered the Bulwark effect (does not apply if unit has a Pass skill). Unit suffers a counterattack if any of the following conditions are met: foe is armored with Range = 1, foe can counterattack regardless of unit's range, or foe's Range is the same as the distance between unit and foe. After-combat movement effects do not occur. Skill effect's Range is treated as 1. This Style can only be used if unit has Range = 1.<br>―――――――――――――――――――――――――<br>This Style is disabled when unit has another Style.<br>After combat where this Style is used, removes this status.<br><br>Change Style using the Style button at the bottom of the screen. A unit's Style is only active when that unit is taking an action."
+    ]
+  },
+  {
+    "id": "CAPTAIN_空花乱墜",
+    "full": "Grants Atk+5 to captain during combat.<br>At start of turns 2-5, if any foe is adjacent to another foe, inflicts Atk/Def/Res-7 on that foe through its next action.",
+    "base": "Grants Atk+5 to captain during combat.<br>At start of turns 2-5, if any foe is adjacent to another foe, inflicts Atk/Def/Res-7 on that foe through its next action."
+  },
+  {
+    "id": "CAPTAIN_竜跳虎臥",
+    "full": "Grants Spd+5 to captain during combat.<br>Captain and allies within 2 spaces of captain receive: \"If Spd > foe's Spd, neutralizes effects that guarantee foe's follow-up attacks and prevent unit's follow-up attacks.\"",
+    "base": "Grants Spd+5 to captain during combat.<br>Captain and allies within 2 spaces of captain receive: \"If Spd > foe's Spd, neutralizes effects that guarantee foe's follow-up attacks and prevent unit's follow-up attacks.\""
+  },
+  {
+    "id": "CAPTAIN_紫電一閃",
+    "full": "If captain initiates combat, captain can make a follow-up attack before foe can counterattack. Grants the following to captain and allies within 2 spaces of captain during combat: \"neutralizes effects that grant 'Special cooldown charge +X' to foe or inflict 'Special cooldown charge -X' on unit.\"",
+    "base": "If captain initiates combat, captain can make a follow-up attack before foe can counterattack. Grants the following to captain and allies within 2 spaces of captain during combat: \"neutralizes effects that grant 'Special cooldown charge +X' to foe or inflict 'Special cooldown charge -X' on unit.\""
+  },
+  {
+    "id": "CAPTAIN_速戦即決",
+    "full": "If decreasing the Spd difference necessary to make a follow-up attack by 30 would allow captain to trigger a follow-up attack, triggers Potent Follow X% during combat (if captain cannot perform follow-up and attack twice, X = 100; otherwise, X = 50).",
+    "base": "If decreasing the Spd difference necessary to make a follow-up attack by 30 would allow captain to trigger a follow-up attack, triggers Potent Follow X% during combat (if captain cannot perform follow-up and attack twice, X = 100; otherwise, X = 50)."
+  },
+  {
+    "id": "CAPTAIN_進取果敢",
+    "full": "If captain initiates combat, grants bonus to captain's Atk/Spd/Def/Res during combat = number of Bonus effects active on target × 3, excluding stat bonuses.",
+    "base": "If captain initiates combat, grants bonus to captain's Atk/Spd/Def/Res during combat = number of Bonus effects active on target × 3, excluding stat bonuses."
+  },
+  {
+    "id": "CAPTAIN_雷轟電撃",
+    "full": "Neutralizes bonuses of captain's foes during combat. Captain and allies within 2 spaces of captain make guaranteed follow-up attacks.",
+    "base": "Neutralizes bonuses of captain's foes during combat. Captain and allies within 2 spaces of captain make guaranteed follow-up attacks."
+  },
+  {
+    "id": "CAPTAIN_震天動地",
+    "full": "At the start of turns 2-4, if your captain is in the Capture Area, the Capture Area will move one space closer to your team. (Red: moves up. Blue: moves down.)",
+    "base": "At the start of turns 2-4, if your captain is in the Capture Area, the Capture Area will move one space closer to your team. (Red: moves up. Blue: moves down.)"
+  },
+  {
     "id": "DUO_PID_比翼アイク",
     "full": "Inflicts Atk/Spd-7 and【Guard】on foes within 5 rows or 5 columns centered on unit through their next actions, and inflicts Special cooldown count+2 on those foes.<br><br>【Guard】<br>Inflicts Special cooldown charge -1 on unit per attack during combat through its next action. (Only highest value applied. Does not stack.)",
     "base": "Inflicts Atk/Spd-7 and【Guard】on foes within 5 rows or 5 columns centered on unit through their next actions, and inflicts Special cooldown count+2 on those foes.",
