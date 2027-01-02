@@ -2347,7 +2347,9 @@
     "name": "Adroit Captain",
     "category": "captain",
     "icon_id": 3,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2021-12-06",
+    "version": "6.0"
   },
   {
     "id": "SID_戦神の戦術書",
@@ -36098,7 +36100,9 @@
     "name": "Dauntless",
     "category": "captain",
     "icon_id": 14,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-08-08",
+    "version": "6.8"
   },
   {
     "id": "SID_義勇の槍",
@@ -36912,8 +36916,8 @@
     "category": "captain",
     "icon_id": 24,
     "tier": 1,
-    "release_date": "2024-12-05",
-    "version": "9.0"
+    "release_date": "2025-04-03",
+    "version": "9.4"
   },
   {
     "id": "SID_後始末1",
@@ -47081,7 +47085,9 @@
     "name": "Earth Rendering",
     "category": "captain",
     "icon_id": 2,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2021-12-06",
+    "version": "6.0"
   },
   {
     "id": "SID_業火大地の祝福",
@@ -47517,7 +47523,9 @@
     "name": "Effulgence",
     "category": "captain",
     "icon_id": 9,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-02-07",
+    "version": "6.2"
   },
   {
     "id": "EMBLEM_PID_紋章エイリーク",
@@ -48084,7 +48092,9 @@
     "name": "Eminence",
     "category": "captain",
     "icon_id": 6,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-01-06",
+    "version": "6.1"
   },
   {
     "id": "SID_魅惑の奏者の弓",
@@ -48379,7 +48389,9 @@
     "name": "Erosion",
     "category": "captain",
     "icon_id": 7,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-01-06",
+    "version": "6.1"
   },
   {
     "id": "SID_離脱の行路1",
@@ -50659,8 +50671,8 @@
     "category": "captain",
     "icon_id": 19,
     "tier": 1,
-    "release_date": "2022-12-05",
-    "version": "7.0"
+    "release_date": "2023-09-06",
+    "version": "7.9"
   },
   {
     "id": "SID_響・共感",
@@ -53379,7 +53391,9 @@
     "name": "Flash of Steel",
     "category": "captain",
     "icon_id": 10,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-03-07",
+    "version": "6.3"
   },
   {
     "id": "SID_鬼神飛燕の柔撃3",
@@ -64592,8 +64606,8 @@
     "category": "captain",
     "icon_id": 17,
     "tier": 1,
-    "release_date": "2022-12-05",
-    "version": "7.0"
+    "release_date": "2023-03-06",
+    "version": "7.3"
   },
   {
     "id": "SID_死斧グリトニル",
@@ -65087,8 +65101,8 @@
     "category": "captain",
     "icon_id": 21,
     "tier": 1,
-    "release_date": "2023-12-06",
-    "version": "8.0"
+    "release_date": "2024-04-04",
+    "version": "8.4"
   },
   {
     "id": "SID_貫きの槍",
@@ -78905,7 +78919,9 @@
     "name": "Mass Confusion",
     "category": "captain",
     "icon_id": 12,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-04-06",
+    "version": "6.4"
   },
   {
     "id": "SID_自称怪盗の暗器",
@@ -79797,7 +79813,9 @@
     "name": "Might of Myriads",
     "category": "captain",
     "icon_id": 15,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-10-05",
+    "version": "6.10"
   },
   {
     "id": "SID_真肉体の咆哮",
@@ -87974,8 +87992,8 @@
     "category": "captain",
     "icon_id": 22,
     "tier": 1,
-    "release_date": "2023-12-06",
-    "version": "8.0"
+    "release_date": "2024-08-06",
+    "version": "8.8"
   },
   {
     "id": "SID_角の睨み1",
@@ -90613,7 +90631,9 @@
     "name": "Quick Draw",
     "category": "captain",
     "icon_id": 5,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-01-06",
+    "version": "6.1"
   },
   {
     "id": "SID_颯弓ミュルグレ",
@@ -92364,7 +92384,9 @@
     "name": "Rallying Cry",
     "category": "captain",
     "icon_id": 11,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-03-07",
+    "version": "6.3"
   },
   {
     "id": "SID_叱咤激励",
@@ -96738,8 +96760,8 @@
     "category": "captain",
     "icon_id": 18,
     "tier": 1,
-    "release_date": "2022-12-05",
-    "version": "7.0"
+    "release_date": "2023-06-07",
+    "version": "7.6"
   },
   {
     "id": "SID_強化反転の斧",
@@ -103427,7 +103449,9 @@
     "name": "Secret Maneuver",
     "category": "captain",
     "icon_id": 4,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2021-12-06",
+    "version": "6.0"
   },
   {
     "id": "SID_セイズ",
@@ -126092,7 +126116,9 @@
     "name": "Storm of Blows",
     "category": "captain",
     "icon_id": 13,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-06-07",
+    "version": "6.6"
   },
   {
     "id": "SID_雷剣ジークリンデ",
@@ -133365,8 +133391,8 @@
     "category": "captain",
     "icon_id": 25,
     "tier": 1,
-    "release_date": "2024-12-05",
-    "version": "9.0"
+    "release_date": "2025-08-06",
+    "version": "9.8"
   },
   {
     "id": "SID_殺しの技術",
@@ -134139,7 +134165,9 @@
     "name": "Turmoil",
     "category": "captain",
     "icon_id": 8,
-    "tier": 1
+    "tier": 1,
+    "release_date": "2022-02-07",
+    "version": "6.2"
   },
   {
     "id": "SID_仕方がない子ね",
