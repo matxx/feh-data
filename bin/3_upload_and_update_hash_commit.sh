@@ -22,10 +22,18 @@ Aws.config[:credentials] = Aws::Credentials.new(
 )
 
 bucket_name = ENV.fetch('S3_BUCKET_NAME')
+# the files of a commit never change: cached one year
+COMMIT_CACHE_CONTROL = 'public, max-age=31536000'
+
 tm = Aws::S3::TransferManager.new
 filenames.each do |filename|
   key = "commits/#{hash}/#{File.basename(filename)}"
-  tm.upload_stream(bucket: bucket_name, key:, content_type: 'application/json') do |write_stream|
+  tm.upload_stream(
+    bucket: bucket_name,
+    key:,
+    content_type: 'application/json',
+    cache_control: COMMIT_CACHE_CONTROL,
+  ) do |write_stream|
     write_stream << JSON.dump(JSON.parse(File.read(filename)))
   end
 end
